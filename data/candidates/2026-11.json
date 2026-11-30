@@ -1,15 +1,15 @@
 {
   "month": "2026-11",
   "model": "claude-opus-5-5",
-  "collected_at": "2026-11-03",
-  "summary": "11/3 加跑：加入 CLAN、TRANZEND、MOOS、C.L.A.P（MONS 依 Robin 指示不加）。16 個 verified 品牌共 70 件候選。新品牌最值得看的是 C.L.A.P London 三釦長袖 XL（Sale NT$1,280，肩胸衣長幾乎全對上，但是 2021 年的長賣款）與 MOOS 竹節棉亨利領長袖 XL（NT$590，8/25 上架，布偏薄）；TRANZEND 拉鍊長袖 Polo 機能與領型都好，但 NT$4,880 超預算 63%，建議先到高雄門市試 XL／2XL。MOOS 的麂皮夾克、馬海毛開襟都是短版，CLAN 比例神褲是繭型錐形，都不推薦。因為執行日改為 11/3，季節判斷改看 12 月–2 月，原本 8 月底以前上架的單品多了「不是近 2 個月上架」注意。Gmail 10/25 後沒有新訂單（只有 10/24 那兩筆 MUSINSA 的出貨通知）。雙 12 已建日曆提醒。",
+  "collected_at": "2026-11-30",
+  "summary": "11/30 重跑：候選 95 件（新增 25 件 10–11 月新品）、入選 84、剔除 11。前三名仍是 GOOPi P1-S 黑褲 Size 2、JERSCY 長袖超級重磅 TEE L、JERSCY 厚磅紋理長袖 Polo L；11 月新品最高是 JERSCY 純棉內刷絨襯衫外套（11/11，NT$1,880，#10）與雙面羊毛襯衫外套（11/23，#12），但尺寸表是圖片、這次讀不到，要到貨試穿。Filter017 A.M.C. 長袖 T 三款 M 號幾乎全中，但要預購到 1/15 才出貨。衣櫥仍缺合格的雙向拉鍊輕夾克（CUBOX HARION 有雙向 YKK，但 L 衣長 63 偏短）。這次在雲端執行，沒有內建瀏覽器：Lativ 尺寸與評論、各 Shopline 品牌逐尺寸庫存與圖片尺寸表都沒讀到；plain-me 商品頁全部讀不到，價格沿用上期。",
   "fx": {
-    "date": "2026-10-22",
+    "date": "2026-11-30",
     "rates": {
-      "USD": 32.508
+      "USD": 32.927
     },
-    "note": "Professor.Ę 官網只顯示美元，依 2026-10-22 新台幣收盤 32.508 換算；台灣品牌不算代購溢價",
-    "source": "https://money.udn.com/money/story/5616/9831461"
+    "note": "Professor.Ę 官網只顯示美元，依 2026-11-30 Wise 中價 32.927 換算；台灣品牌不算代購溢價",
+    "source": "https://wise.com/gb/currency-converter/usd-to-twd-rate"
   },
   "items": [
     {
@@ -100,7 +100,8 @@
       "summary": "尺寸對、顏色（米色）也適合膚色，但短版是硬傷，只適合敞開當襯衫外搭。",
       "pairing": "敞開穿，內搭比它長 8cm 以上的深色 T（INSILENCE 黑 T），下身 ESPIONAGE 深色 Relaxed 牛仔。",
       "new_flag": true,
-      "listed_source": "官網新品分類"
+      "listed_source": "官網新品分類",
+      "stock_note": "plain-me 商品頁 WebFetch 全部回 client_error，讀不到價格與庫存，沿用上月資料"
     },
     {
       "id": "pm-WTNC9952",
@@ -188,7 +189,8 @@
       "summary": "黑色開領襯衫好打理，但布料悶、衣長偏短，優先度低。",
       "pairing": "敞開當外搭，內搭白 T，下身卡其西料畫家長褲。",
       "new_flag": true,
-      "listed_source": "官網新品分類"
+      "listed_source": "官網新品分類",
+      "stock_note": "plain-me 商品頁 WebFetch 全部回 client_error，讀不到價格與庫存，沿用上月資料"
     },
     {
       "id": "pm-PLN1191",
@@ -280,7 +282,8 @@
       "pairing": "真的要買就一律敞開，配直筒褲；不要拉上拉鍊。",
       "new_flag": true,
       "listed_source": "官網新品分類",
-      "image": "https://cdn-plain-me.shang-yu.com/upload_files/fonlego-rwd/prodpic/D_PLN1191-5.jpg"
+      "image": "https://cdn-plain-me.shang-yu.com/upload_files/fonlego-rwd/prodpic/D_PLN1191-5.jpg",
+      "stock_note": "plain-me 商品頁 WebFetch 全部回 client_error，讀不到價格與庫存，沿用上月資料"
     },
     {
       "id": "pm-PLN3573",
@@ -376,7 +379,8 @@
       },
       "summary": "腰長褲口都對，但加長褲襠＋錐形不是 35 歲感的線條。",
       "pairing": "只配蓋過褲頭的長版直筒上衣，避開短版上衣。",
-      "listed_source": "不在官網新品分類，官網沒有上架日"
+      "listed_source": "不在官網新品分類，官網沒有上架日",
+      "stock_note": "plain-me 商品頁 WebFetch 全部回 client_error，讀不到價格與庫存，沿用上月資料"
     },
     {
       "id": "pm-WTNC9953",
@@ -466,7 +470,8 @@
       "summary": "立領能修飾臉型與脖子，但束繩下擺要全放、別拉緊。",
       "pairing": "束繩全放，配深色直筒牛仔；外搭 ESPIONAGE Type 1 牛仔夾克敞開。",
       "new_flag": true,
-      "listed_source": "官網新品分類"
+      "listed_source": "官網新品分類",
+      "stock_note": "plain-me 商品頁 WebFetch 全部回 client_error，讀不到價格與庫存，沿用上月資料"
     },
     {
       "id": "pm-PLN0044",
@@ -556,7 +561,8 @@
       },
       "summary": "布料不錯，但版型是過度 Oversize，不推薦。",
       "pairing": "若已經有：只配直筒寬褲，不要塞進褲頭。",
-      "listed_source": "不在官網新品分類，官網沒有上架日"
+      "listed_source": "不在官網新品分類，官網沒有上架日",
+      "stock_note": "plain-me 商品頁 WebFetch 全部回 client_error，讀不到價格與庫存，沿用上月資料"
     },
     {
       "id": "gp-PC01X",
@@ -623,7 +629,8 @@
         "items": []
       },
       "listed_at": "2026-10-14",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "售價 NT$4,280（上月為 null，現補上）；Size 2 肩 55.5／胸 74.5，庫存頁面讀不到"
     },
     {
       "id": "gp-harrington",
@@ -710,7 +717,8 @@
       "summary": "質感好看，但拉克蘭袖＋短版不適合目前身形。",
       "pairing": "敞開，內搭黑色針織 Polo、下身 GOOPi P1-S 黑褲。",
       "listed_at": "2026-10-14",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "價格不變；聯名系列單筆滿 NT$5,000 送雲朵午睡枕；庫存讀不到"
     },
     {
       "id": "gp-zipshort",
@@ -802,7 +810,8 @@
       "summary": "少數有雙拉鍊的外套，但太短太寬。",
       "pairing": "敞開穿，內搭長版 T 蓋過褲頭。",
       "listed_at": "2026-02-26",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "價格不變；庫存讀不到"
     },
     {
       "id": "gp-plaidutility",
@@ -889,7 +898,8 @@
       "summary": "有雙頭拉鍊，但收口下擺＋連肩袖兩項都踩雷。",
       "pairing": "不建議。",
       "listed_at": "2026-06-10",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "價格不變；庫存讀不到"
     },
     {
       "id": "gp-P1S",
@@ -980,7 +990,8 @@
       "summary": "本期最穩的黑褲：直筒、腰圍可調、純棉防潑水，直接補上西裝感長褲。",
       "pairing": "白牛津（PRODESHIRT）＋黑色針織 Polo 上班；換成米白美麗諾針織就是休閒 35 歲感。",
       "listed_at": "2026-06-30",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "價格不變；庫存讀不到"
     },
     {
       "id": "gp-vero",
@@ -1075,7 +1086,8 @@
       "summary": "腰圍合，但褲口太寬，跟「微寬直筒」的規則不同方向。",
       "pairing": "配短一點的直筒上衣與厚底鞋，避免整體太拖。",
       "listed_at": "2026-08-06",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "價格不變；庫存讀不到"
     },
     {
       "id": "gp-mrbean",
@@ -1163,7 +1175,8 @@
       "pairing": "若喜歡：外搭敞開的白牛津，壓低印花存在感。",
       "listed_at": "2026-10-16",
       "listed_source": "商品 id 建立時間",
-      "image": "https://img.shoplineapp.com/media/image_clips/6ad97ccc9398951d49c4ffe3/original.jpg"
+      "image": "https://img.shoplineapp.com/media/image_clips/6ad97ccc9398951d49c4ffe3/original.jpg",
+      "stock_note": "價格不變；庫存讀不到"
     },
     {
       "id": "gp-parallelknit",
@@ -1246,7 +1259,8 @@
       "summary": "合身版＋拉克蘭袖，對有肚子的身形太貼。",
       "pairing": "不建議。",
       "listed_at": "2026-10-14",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "價格不變；聯名滿 5,000 送枕；庫存讀不到"
     },
     {
       "id": "wd-techwool",
@@ -1335,7 +1349,8 @@
       "summary": "設計感強，但拉格蘭袖＋價格高，性價比不如本期其他針織。",
       "pairing": "配 GOOPi P1-S 黑褲與深色外套，整身黑白灰。",
       "listed_at": "2026-10-08",
-      "listed_source": "官網 published_at"
+      "listed_source": "官網 published_at",
+      "stock_note": "S–XL 皆未標售完"
     },
     {
       "id": "wd-halfzip",
@@ -1385,7 +1400,7 @@
         30
       ],
       "gender": "men",
-      "in_stock": true,
+      "in_stock": false,
       "reviews": {
         "source": "官網沒有評論",
         "lang": "zh",
@@ -1419,7 +1434,8 @@
       "summary": "本期最適合高雄夏天的上衣之一，問題只在價格。",
       "pairing": "配卡其單打褶褲（ESPIONAGE Officer Pants），夏天上班或約會都好。",
       "listed_at": "2026-10-08",
-      "listed_source": "官網 published_at"
+      "listed_source": "官網 published_at",
+      "stock_note": "S/L/XL 售完，僅剩 M"
     },
     {
       "id": "wd-widepants",
@@ -1487,7 +1503,8 @@
         "items": []
       },
       "listed_at": "2026-10-08",
-      "listed_source": "官網 published_at"
+      "listed_source": "官網 published_at",
+      "stock_note": "M、L 有貨，S/XL 售完"
     },
     {
       "id": "wd-shell",
@@ -1573,7 +1590,8 @@
       "summary": "真正的三層防水殼，版型也合，但價格是預算的 1.7 倍。",
       "pairing": "雨天：黑色機能外套＋ Lativ 彈性西裝褲（深藏青），上班也得體。",
       "listed_at": "2025-11-02",
-      "listed_source": "官網 published_at"
+      "listed_source": "官網 published_at",
+      "stock_note": "S/M/L 有貨，XL 售完；仍 8 折"
     },
     {
       "id": "fl-countryman",
@@ -1669,7 +1687,8 @@
       "summary": "工裝質感好，但肩太寬；你已經有 ESPIONAGE Type 1，不必重複。",
       "pairing": "不建議。",
       "listed_at": "2025-11-03",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "價格不變；尺寸庫存為未渲染模板，讀不到"
     },
     {
       "id": "fl-hunting",
@@ -1763,7 +1782,8 @@
       "summary": "能補 Overshirt 缺口，但拉克蘭袖要靠內搭撐肩；季末 9 折到 11/2。",
       "pairing": "敞開，內搭黑色 T＋ GOOPi P1-S 黑褲或深色牛仔。",
       "listed_at": "2025-11-03",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "價格不變；庫存讀不到"
     },
     {
       "id": "fl-oxford",
@@ -1858,7 +1878,8 @@
       "summary": "NT$1,666 的好牛津，藍色或卡其都適合膚色，季末 7 折到 11/2。",
       "pairing": "藍色款單穿＋卡其西料畫家長褲；冬天內搭針織 Polo。",
       "listed_at": "2024-12-04",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "價格不變；庫存讀不到"
     },
     {
       "id": "fl-flannel",
@@ -1954,7 +1975,8 @@
       "summary": "版型 OK，但材質不是真法蘭絨，性價比不如同店的牛津與獵裝襯衫。",
       "pairing": "敞開，內搭白 T、下身深色牛仔。",
       "listed_at": "2024-12-23",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "價格不變；庫存讀不到"
     },
     {
       "id": "fl-logotee",
@@ -2047,7 +2069,8 @@
       "summary": "尺寸三項全中的白 T，Logo 小、價格低；唯一要確認的是厚度。",
       "pairing": "當夏天主力：配米色 Officer Pants 或深色牛仔；也能當白邊內搭。",
       "listed_at": "2026-07-30",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "價格不變；庫存讀不到（分類頁未標售完）"
     },
     {
       "id": "lv-75321",
@@ -2346,7 +2369,8 @@
       "summary": "NT$750 的單打褶寬牛仔，XL 腰圍剛好；大腿偏寬、褲長要修。",
       "pairing": "黑灰色配白牛津或米白美麗諾針織，鞋子選厚一點的德訓鞋。",
       "listed_at": "2026-09-04",
-      "listed_source": "首則評論日"
+      "listed_source": "首則評論日",
+      "stock_note": "官網頁列 S–XL；頁面文字沒有庫存標記，無法確認 L 是否有貨。價格不變。"
     },
     {
       "id": "lv-75097",
@@ -2459,7 +2483,8 @@
       "summary": "NT$590 就能補上衣櫥的 Overshirt；卡其色最適合你的膚色。",
       "pairing": "卡其款敞開，內搭黑重磅 T，下身 GOOPi P1-S 黑褲或深色牛仔。淺灰綠靠臉會顯暗，避開。",
       "listed_at": "2026-09-26",
-      "listed_source": "首則評論日"
+      "listed_source": "首則評論日",
+      "stock_note": "S–XL 皆列出，無售完標記；價格不變。"
     },
     {
       "id": "lv-74431",
@@ -2694,7 +2719,8 @@
       "pairing": "藏青款＋Filter017 藍牛津敞開＋深色牛仔；或內搭在 Lativ 刷毛機能外套裡。",
       "listed_at": "2026-09-12",
       "listed_source": "首則評論日",
-      "image": "https://cdx.lativ.com.tw/upload-v1/08000800ko0v1PKAS"
+      "image": "https://cdx.lativ.com.tw/upload-v1/08000800ko0v1PKAS",
+      "stock_note": "MEN 首頁列出；價格不變。"
     },
     {
       "id": "lv-74446",
@@ -2840,7 +2866,8 @@
       "pairing": "不建議；長 T 選粗紡口袋款。",
       "listed_at": "2026-09-22",
       "listed_source": "首則評論日",
-      "image": "https://cdx.lativ.com.tw/upload-v1/08000800Q31MpVQAH"
+      "image": "https://cdx.lativ.com.tw/upload-v1/08000800Q31MpVQAH",
+      "stock_note": "MEN 首頁列出；價格不變。"
     },
     {
       "id": "lv-74345",
@@ -3020,7 +3047,8 @@
       "pairing": "灰藍款＋卡其打褶褲；你已經有白牛津，這件補顏色。",
       "listed_at": "2026-09-07",
       "listed_source": "首則評論日",
-      "image": "https://cdx.lativ.com.tw/upload-v1/08000800-x0EbgVAS"
+      "image": "https://cdx.lativ.com.tw/upload-v1/08000800-x0EbgVAS",
+      "stock_note": "S–XL、6 色，無售完標記；價格不變。"
     },
     {
       "id": "lv-74632",
@@ -3118,7 +3146,8 @@
       "pairing": "酒紅或深棕當顏色亮點，配深色直筒褲。",
       "new_flag": true,
       "listed_source": "與 9–10 月新品同批編號（7463x），還沒有評論",
-      "image": "https://cdx.lativ.com.tw/upload-v1/08000800jT159z3AS"
+      "image": "https://cdx.lativ.com.tw/upload-v1/08000800jT159z3AS",
+      "stock_note": "MEN 首頁列出；價格不變。"
     },
     {
       "id": "lv-70655",
@@ -4813,7 +4842,8 @@
       "pairing": "黑色款＋ Lativ 彈性西裝褲，雨天上班；裡面可再加針織。",
       "listed_at": "2025-08-17",
       "listed_source": "首則評論日",
-      "image": "https://cdx.lativ.com.tw/upload-v1/08000800J10xI1ZAS"
+      "image": "https://cdx.lativ.com.tw/upload-v1/08000800J10xI1ZAS",
+      "stock_note": "頁面只出現灰卡其一色、只看得到 M，未列其他尺寸；可能已斷碼，L 是否有貨無法確認。"
     },
     {
       "id": "lv-72945",
@@ -5851,7 +5881,8 @@
       "pairing": "深藏青款＋白牛津＋黑針織 Polo；黑款配 Filter017 藍牛津。",
       "listed_at": "2026-02-12",
       "listed_source": "首則評論日",
-      "image": "https://cdx.lativ.com.tw/upload-v1/080008007_r2ewuPH"
+      "image": "https://cdx.lativ.com.tw/upload-v1/080008007_r2ewuPH",
+      "stock_note": "S–XL 列出，無售完標記；價格不變。"
     },
     {
       "id": "lv-72951",
@@ -7210,7 +7241,8 @@
       "pairing": "只配長版上衣。",
       "listed_at": "2026-02-19",
       "listed_source": "首則評論日",
-      "image": "https://cdx.lativ.com.tw/upload-v1/08000800-tLUNwuPS"
+      "image": "https://cdx.lativ.com.tw/upload-v1/08000800-tLUNwuPS",
+      "stock_note": "頁面只列 S、M，未見 L／XL，L 可能已售完；價格不變。"
     },
     {
       "id": "lv-74636",
@@ -7316,7 +7348,8 @@
       "pairing": "深棕款敞開，內搭白 T，下身 Officer Pants 米色。",
       "listed_at": "2026-10-20",
       "listed_source": "首則評論日",
-      "image": "https://cdx.lativ.com.tw/upload-v1/08000800fzngjJqAS"
+      "image": "https://cdx.lativ.com.tw/upload-v1/08000800fzngjJqAS",
+      "stock_note": "S–XL 列出，4 色；無折扣。"
     },
     {
       "id": "lv-70654",
@@ -7331,7 +7364,7 @@
         "灰藍"
       ],
       "price": {
-        "sale": 790,
+        "sale": 850,
         "original": 890,
         "currency": "TWD"
       },
@@ -9992,7 +10025,8 @@
       "pairing": "卡其款＋黑色針織 Polo＋深色牛仔；或內搭 Lativ 粗紡長 T。",
       "listed_at": "2025-08-19",
       "listed_source": "首則評論日",
-      "image": "https://cdx.lativ.com.tw/upload-v1/08000800r937w1ZPH"
+      "image": "https://cdx.lativ.com.tw/upload-v1/08000800r937w1ZPH",
+      "stock_note": "S–XL 列出，只見卡其色；售價由上月 790 調升為 850。"
     },
     {
       "id": "lv-74639",
@@ -10032,7 +10066,8 @@
       },
       "new_flag": true,
       "listed_source": "與 9–10 月新品同批編號（7463x），還沒有評論",
-      "image": "https://cdx.lativ.com.tw/upload-v1/08000800M49ee6IAS"
+      "image": "https://cdx.lativ.com.tw/upload-v1/08000800M49ee6IAS",
+      "stock_note": "MEN 首頁列出；價格不變。"
     },
     {
       "id": "yg-crewneck",
@@ -10132,7 +10167,8 @@
         "items": []
       },
       "listed_at": "2026-09-18",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "列表頁顯示可加入購物車；價格不變。SHOPLINE 商品頁讀不到各尺寸庫存。"
     },
     {
       "id": "yg-trousers",
@@ -10224,7 +10260,8 @@
         "items": []
       },
       "listed_at": "2026-02-12",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "列表第 2 頁顯示有貨；價格不變（8 折）。"
     },
     {
       "id": "yg-knitpolo",
@@ -10323,7 +10360,8 @@
         "items": []
       },
       "listed_at": "2026-02-12",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "列表顯示有貨；價格不變。"
     },
     {
       "id": "pe-slate",
@@ -10339,11 +10377,11 @@
         "Grey"
       ],
       "price": {
-        "sale": 3901,
-        "original": 3901,
+        "sale": 3951,
+        "original": 3951,
         "currency": "TWD",
         "usd": 120,
-        "basis": "官網美元價 US$120 × 32.508 換算（運費另計）"
+        "basis": "官網美元價 US$120 × 32.927 換算（運費另計）"
       },
       "fabric": {
         "composition": "棉 100%",
@@ -10414,7 +10452,8 @@
         "items": []
       },
       "listed_at": "2026-09-10",
-      "listed_source": "官網 published_at"
+      "listed_source": "官網 published_at",
+      "stock_note": "US$120 不變，46–52 全有貨；匯率 32.927（Wise 中價，2026-11-30），台幣換算由 3,901 變 3,951。"
     },
     {
       "id": "pe-henley",
@@ -10430,11 +10469,11 @@
         "Grey"
       ],
       "price": {
-        "sale": 5201,
-        "original": 5201,
+        "sale": 5268,
+        "original": 5268,
         "currency": "TWD",
         "usd": 160,
-        "basis": "官網美元價 US$160 × 32.508 換算（運費另計）"
+        "basis": "官網美元價 US$160 × 32.927 換算（運費另計）"
       },
       "fabric": {
         "composition": "大麻纖維 100%",
@@ -10512,7 +10551,8 @@
         "items": []
       },
       "listed_at": "2026-09-10",
-      "listed_source": "官網 published_at"
+      "listed_source": "官網 published_at",
+      "stock_note": "US$160 不變，46/48/50 有貨、52 售完；匯率 32.927（Wise 中價，2026-11-30）。"
     },
     {
       "id": "pe-denim",
@@ -10527,11 +10567,11 @@
         "Faded Black"
       ],
       "price": {
-        "sale": 8452,
-        "original": 8452,
+        "sale": 8561,
+        "original": 8561,
         "currency": "TWD",
         "usd": 260,
-        "basis": "官網美元價 US$260 × 32.508 換算（運費另計）"
+        "basis": "官網美元價 US$260 × 32.927 換算（運費另計）"
       },
       "fabric": {
         "composition": "棉 88%、聚酯 12%（另有 100% 棉版本）",
@@ -10578,7 +10618,8 @@
         "items": []
       },
       "listed_at": "2026-09-15",
-      "listed_source": "官網 published_at"
+      "listed_source": "官網 published_at",
+      "stock_note": "US$260 不變，46–52 全有貨；匯率 32.927（Wise 中價，2026-11-30）。"
     },
     {
       "id": "js-heavytee",
@@ -10593,7 +10634,7 @@
         "多色"
       ],
       "price": {
-        "sale": 760,
+        "sale": 790,
         "original": 850,
         "currency": "TWD"
       },
@@ -12311,7 +12352,8 @@
         "compacted": true
       },
       "listed_at": "2019-10-17",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "小漲：上月 760 → 790。SHOPLINE 頁面的尺寸／庫存欄位是未渲染模板，讀不到各尺寸庫存；頁面未顯示售完。 UGC 影片：177cm/71kg 穿 L、178cm/74kg 穿 L。"
     },
     {
       "id": "js-lsheavy",
@@ -12953,7 +12995,8 @@
         "compacted": true
       },
       "listed_at": "2026-10-10",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "價格不變。SHOPLINE 頁面的尺寸／庫存欄位是未渲染模板，讀不到各尺寸庫存；頁面未顯示售完。"
     },
     {
       "id": "js-lspolo",
@@ -12968,7 +13011,7 @@
         "多色"
       ],
       "price": {
-        "sale": 950,
+        "sale": 850,
         "original": 1080,
         "currency": "TWD"
       },
@@ -13309,7 +13352,8 @@
         "compacted": true
       },
       "listed_at": "2026-09-30",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "降價：上月 950 → 850。SHOPLINE 頁面的尺寸／庫存欄位是未渲染模板，讀不到各尺寸庫存；頁面未顯示售完。"
     },
     {
       "id": "js-merino",
@@ -13324,7 +13368,7 @@
         "多色"
       ],
       "price": {
-        "sale": 1062,
+        "sale": 1180,
         "original": 1180,
         "currency": "TWD"
       },
@@ -13465,7 +13509,8 @@
         "compacted": true
       },
       "listed_at": "2026-10-10",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "折扣結束：上月 1,062 → 現原價 1,180。SHOPLINE 頁面的尺寸／庫存欄位是未渲染模板，讀不到各尺寸庫存；頁面未顯示售完。"
     },
     {
       "id": "js-pleatpants",
@@ -13481,7 +13526,7 @@
         "多色"
       ],
       "price": {
-        "sale": 1152,
+        "sale": 1280,
         "original": 1280,
         "currency": "TWD"
       },
@@ -13671,7 +13716,8 @@
         "compacted": true
       },
       "listed_at": "2026-10-10",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "折扣結束：上月 1,152 → 現原價 1,280。SHOPLINE 頁面的尺寸／庫存欄位是未渲染模板，讀不到各尺寸庫存；頁面未顯示售完。"
     },
     {
       "id": "js-knit",
@@ -13686,7 +13732,7 @@
         "多色（含深焙棕）"
       ],
       "price": {
-        "sale": 882,
+        "sale": 880,
         "original": 980,
         "currency": "TWD"
       },
@@ -13791,7 +13837,8 @@
         "items": []
       },
       "listed_at": "2025-10-24",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "880（上月 882）。絕版出清款。SHOPLINE 頁面的尺寸／庫存欄位是未渲染模板，讀不到各尺寸庫存；頁面未顯示售完。"
     },
     {
       "id": "tc-jobs",
@@ -13808,8 +13855,8 @@
         "鈦空灰"
       ],
       "price": {
-        "sale": 790,
-        "original": 880,
+        "sale": 890,
+        "original": 1180,
         "currency": "TWD"
       },
       "fabric": {
@@ -15498,7 +15545,8 @@
         "compacted": true
       },
       "listed_at": "2019-10-28",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "上月 790/880 → 現 890/1,180（原價與售價都標高）。SHOPLINE 頁面的尺寸／庫存欄位是未渲染模板，讀不到各尺寸庫存；頁面未顯示售完。"
     },
     {
       "id": "tc-hide",
@@ -15515,8 +15563,8 @@
         "灰"
       ],
       "price": {
-        "sale": 790,
-        "original": 980,
+        "sale": 890,
+        "original": 1180,
         "currency": "TWD"
       },
       "fabric": {
@@ -17203,7 +17251,8 @@
         "compacted": true
       },
       "listed_at": "2022-10-14",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "上月 790/980 → 現 890/1,180（原價與售價都標高）。SHOPLINE 頁面的尺寸／庫存欄位是未渲染模板，讀不到各尺寸庫存；頁面未顯示售完。"
     },
     {
       "id": "mh-thick",
@@ -17285,7 +17334,7 @@
       "summary": "便宜又厚的白 T，但最大號胸寬都不夠，只適合當內搭。",
       "pairing": "當白邊內搭，外面套黑 T 或敞開的襯衫。",
       "gender": "men",
-      "in_stock": true,
+      "in_stock": false,
       "reviews": {
         "source": "官網沒有評論",
         "lang": "zh",
@@ -17294,7 +17343,8 @@
         "items": []
       },
       "listed_at": "2025-07-06",
-      "listed_source": "商品圖上傳日"
+      "listed_source": "商品圖上傳日",
+      "stock_note": "商品頁 /white-4 已導回首頁（下架）；極厚T 分類頁 /thick-T 沒有價格與尺寸。"
     },
     {
       "id": "mh-henley-ls",
@@ -17311,7 +17361,7 @@
         "黑"
       ],
       "price": {
-        "sale": 624,
+        "sale": 599,
         "original": 780,
         "currency": "TWD"
       },
@@ -17390,7 +17440,8 @@
         "items": []
       },
       "listed_at": "2025-12-24",
-      "listed_source": "商品圖上傳日"
+      "listed_source": "商品圖上傳日",
+      "stock_note": "降價：上月 624 → 599。尺寸 M/L/XL/2XL 都可選，頁面顯示總庫存 5 件，各尺寸數量讀不到。"
     },
     {
       "id": "px-blouson",
@@ -17406,7 +17457,7 @@
         "黑"
       ],
       "price": {
-        "sale": 3120,
+        "sale": 2950,
         "original": 3280,
         "currency": "TWD"
       },
@@ -17488,7 +17539,8 @@
         "items": []
       },
       "listed_at": "2026-08-27",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "降價：上月 3,120 → 2,950（秋冬新品 11% OFF）。SHOPLINE 頁面的尺寸／庫存欄位是未渲染模板，讀不到各尺寸庫存；頁面未顯示售完。"
     },
     {
       "id": "px-pants",
@@ -17506,7 +17558,7 @@
         "霧梅紫"
       ],
       "price": {
-        "sale": 1680,
+        "sale": 1690,
         "original": 1880,
         "currency": "TWD"
       },
@@ -17932,7 +17984,8 @@
         "compacted": true
       },
       "listed_at": "2026-05-22",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "1,690（上月 1,680）。SHOPLINE 頁面的尺寸／庫存欄位是未渲染模板，讀不到各尺寸庫存；頁面未顯示售完。"
     },
     {
       "id": "px-pimatee",
@@ -17948,7 +18001,7 @@
         "未標"
       ],
       "price": {
-        "sale": 1880,
+        "sale": 1761,
         "original": 1980,
         "currency": "TWD"
       },
@@ -17993,7 +18046,8 @@
         "items": []
       },
       "listed_at": "2026-08-19",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "降價：上月 1,880 → 1,761。SHOPLINE 頁面的尺寸／庫存欄位是未渲染模板，讀不到各尺寸庫存；頁面未顯示售完。"
     },
     {
       "id": "cb-polo",
@@ -18058,7 +18112,8 @@
         "items": []
       },
       "listed_at": "2026-09-30",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "頁面正常，沒有售完標示（官網提醒多通路庫存可能不準）；M/L/XL 尺寸在列。"
     },
     {
       "id": "cb-plaid",
@@ -18147,7 +18202,8 @@
         "items": []
       },
       "listed_at": "2026-09-30",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "頁面正常，沒有售完標示；灰/黑兩色 M/L/XL。"
     },
     {
       "id": "cb-denim",
@@ -18236,7 +18292,8 @@
         "items": []
       },
       "listed_at": "2026-09-24",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "頁面正常，沒有售完標示（模板，無法確認各尺寸庫存）；灰/深藍兩色。適用「指定商品第二件 8 折」。"
     },
     {
       "id": "gp-henley",
@@ -18333,7 +18390,8 @@
         "items": []
       },
       "listed_at": "2026-09-22",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "價格不變；庫存讀不到"
     },
     {
       "id": "gp-evdshirt",
@@ -18429,7 +18487,8 @@
         "items": []
       },
       "listed_at": "2026-09-18",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "價格不變；庫存讀不到"
     },
     {
       "id": "pm-PLN3577",
@@ -18529,7 +18588,8 @@
         "items": []
       },
       "new_flag": true,
-      "listed_source": "官網新品分類"
+      "listed_source": "官網新品分類",
+      "stock_note": "plain-me 商品頁 WebFetch 全部回 client_error，讀不到價格與庫存，沿用上月資料"
     },
     {
       "id": "pm-PLN11131",
@@ -18623,7 +18683,8 @@
         "items": []
       },
       "new_flag": true,
-      "listed_source": "官網新品分類"
+      "listed_source": "官網新品分類",
+      "stock_note": "plain-me 商品頁 WebFetch 全部回 client_error，讀不到價格與庫存，沿用上月資料"
     },
     {
       "id": "yg-wcpolo",
@@ -18731,7 +18792,8 @@
         "items": []
       },
       "listed_at": "2026-09-18",
-      "listed_source": "商品 id 建立時間"
+      "listed_source": "商品 id 建立時間",
+      "stock_note": "列表顯示有貨；價格不變。"
     },
     {
       "id": "mo-henley",
@@ -18824,7 +18886,8 @@
         }
       },
       "summary": "NT$590 的亨利領長袖，XL 尺寸幾乎落在範圍內；唯一顧慮是布薄，深色（黑、深咖）比較不透。",
-      "pairing": "深咖色單穿配 GOOPi P1-S 黑褲；12 月外搭 ESPIONAGE Type 1 牛仔夾克敞開。"
+      "pairing": "深咖色單穿配 GOOPi P1-S 黑褲；12 月外搭 ESPIONAGE Type 1 牛仔夾克敞開。",
+      "stock_note": "首頁 SALE「B 區任選 2 件 999」包含此款；M/L/XL、4 色，無售完標示。"
     },
     {
       "id": "mo-suede",
@@ -18902,7 +18965,8 @@
         }
       },
       "summary": "棕色麂皮很襯膚色，但「短寬」是對有肚子身形最不利的比例，不建議。",
-      "pairing": "真的要買就一律敞開，內搭比它長 6cm 以上的深色長 T，下身直筒深色褲。"
+      "pairing": "真的要買就一律敞開，內搭比它長 6cm 以上的深色長 T，下身直筒深色褲。",
+      "stock_note": "頁面正常，無售完標示；黑/灰/咖。"
     },
     {
       "id": "mo-cardigan",
@@ -18980,7 +19044,8 @@
         }
       },
       "summary": "開襟針織是衣櫥缺口，但這件是收口短版，扣起來會勒在肚子上。",
-      "pairing": "只敞開穿，內搭 INSILENCE 黑 T（衣長要比它長），配米色 Wide Officer Pants。"
+      "pairing": "只敞開穿，內搭 INSILENCE 黑 T（衣長要比它長），配米色 Wide Officer Pants。",
+      "stock_note": "頁面正常，無售完標示；黑/白/深藍/卡其，單一尺寸（胸圍 118 一圈）。"
     },
     {
       "id": "cp-london",
@@ -19088,7 +19153,8 @@
         }
       },
       "summary": "2021 年的長賣款，不是新品，但尺寸幾乎完全對上，Sale 價 NT$1,280，是本期長袖上衣裡版型最穩的一件。",
-      "pairing": "黑色單穿配卡其西料畫家長褲；或當內層外搭 PRODESHIRT 白牛津敞開。"
+      "pairing": "黑色單穿配卡其西料畫家長褲；或當內層外搭 PRODESHIRT 白牛津敞開。",
+      "stock_note": "男裝列表未標售完；商品頁尺寸選單為動態載入，無法確認 L 是否有貨。"
     },
     {
       "id": "cp-classic",
@@ -19464,7 +19530,8 @@
         }
       },
       "summary": "布料是重磅 T 的標竿，但版型是合身款，要買到 4XL 才夠胸寬、肩和衣長又太大；你已經有 INSILENCE 黑 T，優先度低。",
-      "pairing": "若想試：3XL 黑色單穿配打褶寬褲，下擺放外面。"
+      "pairing": "若想試：3XL 黑色單穿配打褶寬褲，下擺放外面。",
+      "stock_note": "男裝列表未標售完，標題註明「白色全尺寸已到貨」；黑色 L 庫存無法確認。"
     },
     {
       "id": "tz-zippolo",
@@ -19558,7 +19625,8 @@
       },
       "budget_reason": "超出 63%；本期唯一拉鍊立領的機能長袖 Polo，立領修飾脖子、拉鍊可調通風，高雄門市可先試穿。不急就等官網折扣（AW26 其他新品已 88 折）。",
       "summary": "機能與領型都對，但價格是一般長袖的兩三倍，彈性布也會貼肚子；先到高雄門市試 XL 與 2XL。",
-      "pairing": "黑色（XL 或 2XL，試穿決定）配 plain-me 經典挺拔上班神褲（黑），拉鍊拉到鎖骨下。"
+      "pairing": "黑色（XL 或 2XL，試穿決定）配 plain-me 經典挺拔上班神褲（黑），拉鍊拉到鎖骨下。",
+      "stock_note": "價格不變，孔雀藍／經典黑／經典白 S–2XL 全有貨。"
     },
     {
       "id": "tz-baselayer",
@@ -19575,7 +19643,7 @@
         "土星棕"
       ],
       "price": {
-        "sale": 2886,
+        "sale": 3280,
         "original": 3280,
         "currency": "TWD"
       },
@@ -19648,7 +19716,9 @@
         }
       },
       "summary": "寒流天的內層很實用，但它本來就是貼身款，只能藏在外套裡，不要單穿。",
-      "pairing": "黑色 2XL 當內層，外面 ESPIONAGE Type 1 牛仔夾克或保暖外套拉起來。"
+      "pairing": "黑色 2XL 當內層，外面 ESPIONAGE Type 1 牛仔夾克或保暖外套拉起來。",
+      "stock_note": "上月 2,886 為折扣價，目前無 compare_at、回到原價 3,280；黑／白／土星棕 S–2XL 全有貨。",
+      "budget_reason": "88 折結束後回到原價 NT$3,280，超出上衣預算 9%；100% 聚酯快乾、金屬拉鍊高領，8–20°C 寒流天當外套內層很實用，價差小；能等雙 12 或 Alpine 折扣碼再買更好。"
     },
     {
       "id": "cn-pants",
@@ -19730,7 +19800,2308 @@
         }
       },
       "summary": "NT$780 很便宜，但繭型錐形會讓下半身變短，不是 35 歲感的線條；官網要私訊下單。",
-      "pairing": "只配蓋過褲頭的直筒上衣（如 C.L.A.P London XL），上衣放外面遮抽繩。"
+      "pairing": "只配蓋過褲頭的直筒上衣（如 C.L.A.P London XL），上衣放外面遮抽繩。",
+      "stock_note": "頁面正常、無售完標示（模板無法逐尺寸確認），5 色 S–XL。"
+    },
+    {
+      "id": "gp-teppei",
+      "brand": "goopimade",
+      "label": "GOOPiMADE",
+      "name": "Teppei Katagiri Shirt 可拆式領片・短版寬鬆襯衫",
+      "listed_at": "2026-11-12",
+      "listed_source": "商品圖 image_clips id 6af522ed… 建立時間（備援）",
+      "category": "shirt",
+      "slot": "shirt-over",
+      "url": "https://www.goopi.co/products/teppei-katagiri-shirt-2-colors",
+      "image": "https://img.shoplineapp.com/media/image_clips/6af522edd4bf1e46fe5d0184/original.jpg",
+      "colors": [
+        "D-Gray",
+        "Gray"
+      ],
+      "in_stock": true,
+      "gender": "men",
+      "price": {
+        "sale": 2680,
+        "original": 2680,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "69% Polyester / 27% Rayon / 4% Spandex",
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "短版寬鬆，弧形下擺，可拆領片"
+      },
+      "size_chart": {
+        "1": {
+          "shoulder": 51.5,
+          "chest": 58,
+          "length": 64.5,
+          "sleeve": 59.5
+        },
+        "2": {
+          "shoulder": 53,
+          "chest": 60.5,
+          "length": 67,
+          "sleeve": 61
+        },
+        "3": {
+          "shoulder": 54.5,
+          "chest": 63,
+          "length": 69.5,
+          "sleeve": 62.5
+        }
+      },
+      "size_note": "基準 Size 2：胸 60.5 命中，肩 53 超 2cm（注意），衣長 67 短 1cm（注意，官方稱短版）。Size 3 長 69.5 命中但肩 54.5（+3.5）、胸 63（+2）。建議 2；介意長度選 3。庫存狀態頁面讀不到。",
+      "model": null,
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "experts": {
+        "material": {
+          "score": 3,
+          "comment": "聚酯 69%／嫘縈 27%／彈性 4%，抗皺有彈性但非天然纖維，透氣普通。"
+        },
+        "fit": {
+          "score": 3,
+          "comment": "Size 2 肩 +2、衣長 −1cm，短版弧擺可能露出腰線，對有肚子身形不友善。"
+        },
+        "build": {
+          "score": 3.5,
+          "comment": "可拆領片＋按扣設計，刺繡與印刷品牌標；無評論。"
+        },
+        "care": {
+          "score": 3.5,
+          "comment": "聚酯混紡抗皺易乾，嫘縈 27% 避免高溫烘乾。"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "三種領型可切換，高雄 20–26°C 單穿或敞開外搭。"
+        }
+      },
+      "summary": "深灰色對黃偏黑膚色穩，三種領型能從正式切到休閒，有 35 歲的設計感；缺點是短版，扣起來會停在肚子附近，建議敞開當外搭。",
+      "pairing": "敞開外搭黑色長 T（如 fl-typols），下身 GOOPi P1-S 黑褲或直筒卡其褲。",
+      "budget_reason": null,
+      "temps": [
+        20,
+        26
+      ]
+    },
+    {
+      "id": "gp-artemis",
+      "brand": "goopimade",
+      "label": "GOOPiMADE",
+      "name": "GX7 Artemis Graphic L/S Tee 弓圖像長袖",
+      "listed_at": "2026-11-22",
+      "listed_source": "商品圖 image_clips id 6b02a6e0… 建立時間（備援）；官網註明 11/21 門市、11/28 全球上架",
+      "category": "tee",
+      "slot": "tee-long",
+      "url": "https://www.goopi.co/products/gx7-artemis-graphic-ls-tee-3-colors-1",
+      "image": "https://img.shoplineapp.com/media/image_clips/6b02a6e0bc1d668bc87149b9/original.jpg",
+      "colors": [
+        "Black",
+        "Brown",
+        "White"
+      ],
+      "in_stock": true,
+      "gender": "men",
+      "price": {
+        "sale": 1880,
+        "original": 1880,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "100% Cotton",
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "Ver. Sharp 版型（FIT／BOX／1／2／3）"
+      },
+      "size_chart": {
+        "1": {
+          "shoulder": 54,
+          "chest": 59.5,
+          "length": 68,
+          "sleeve": 61
+        },
+        "2": {
+          "shoulder": 56,
+          "chest": 63.5,
+          "length": 71,
+          "sleeve": 62.5
+        },
+        "3": {
+          "shoulder": 58,
+          "chest": 67.5,
+          "length": 74,
+          "sleeve": 64
+        }
+      },
+      "size_note": "推薦 Size 1（非基準 2）：胸 59.5、長 68 命中，肩 54 超 3cm（警告，落肩）。Size 2 肩 56（+5）、胸 63.5（+3.5）過寬。FIT 太短太小、BOX 短版。庫存狀態頁面讀不到。（官網另有 FIT 合身版與 BOX 短版兩種版型，未列入）",
+      "model": null,
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "experts": {
+        "material": {
+          "score": 3,
+          "comment": "100% 棉，未標磅數。"
+        },
+        "fit": {
+          "score": 3,
+          "comment": "Size 1 胸長命中，但肩 54 超 3cm 屬落肩警告；後袖肘立體活褶。"
+        },
+        "build": {
+          "score": 3.5,
+          "comment": "GOOPiMADE 打版細節（袖肘活褶）；無評論。"
+        },
+        "care": {
+          "score": 3,
+          "comment": "純棉長袖，未標洗滌方式，建議冷洗。"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "16–26°C 單穿或內搭。"
+        }
+      },
+      "summary": "黑色或咖啡色都適合黃偏黑膚色；咖啡色更有 35 歲的質感。落肩 3cm 會讓肩線看起來寬鬆，對肚子有遮掩效果但正式度下降。",
+      "pairing": "咖啡色配黑色直筒褲與深色夾克；黑色配淺灰 Overshirt。",
+      "budget_reason": null,
+      "temps": [
+        16,
+        26
+      ]
+    },
+    {
+      "id": "wd-sherpa",
+      "brand": "wisdom",
+      "label": "WISDOM",
+      "name": "WISDOM® SHERPA JACKET 毛絨外套 BEIGE（26AW）",
+      "listed_at": null,
+      "listed_source": "官網 WISDOM 26AW 新品（商品圖晚於 10/8 上架款；讀不到 published_at）",
+      "category": "outer",
+      "slot": "outer-warm",
+      "url": "https://www.whiterock2008.com.tw/collections/wisdom/products/wisdom-registered-sherpa-jacket-毛絨外套-beige-26aw",
+      "image": "https://cdn.store-assets.com/s/195220/i/112448343.jpeg?width=1024",
+      "colors": [
+        "Beige"
+      ],
+      "in_stock": true,
+      "gender": "men",
+      "price": {
+        "sale": 6280,
+        "original": 6280,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "表布 33% Wool / 28% Nylon / 24% Recycled Wool / 15% Polyester；裡布 100% Polyester",
+        "weight": null,
+        "thickness": "毛絨 3D 空氣層",
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": true,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": "two-way",
+        "fit_name": "Relaxed（鬆緊下擺與袖口）"
+      },
+      "size_chart": {
+        "S": {
+          "chest": 63.5,
+          "length": 62.5,
+          "sleeve": 78.5
+        },
+        "M": {
+          "chest": 66,
+          "length": 65,
+          "sleeve": 80
+        },
+        "L": {
+          "chest": 68.5,
+          "length": 67.5,
+          "sleeve": 81.5
+        },
+        "XL": {
+          "chest": 71,
+          "length": 67.5,
+          "sleeve": 81.5
+        }
+      },
+      "size_note": "未列肩寬。L 胸 68.5 超出 62 上限 6.5cm（警告），衣長 67.5；M 胸 66（+4，警告）但長 65 偏短。外套要罩針織，建議 L。下擺為鬆緊收口（官網描述），下擺寬未列，可能形成收口下擺，請試穿確認。S–XL 皆未標售完。",
+      "model": null,
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "experts": {
+        "material": {
+          "score": 4,
+          "comment": "羊毛 57%（含回收羊毛 24%）＋尼龍，低導熱 3D 空氣層，保暖度高。"
+        },
+        "fit": {
+          "score": 2.5,
+          "comment": "L 胸寬超 6.5cm、鬆緊下擺疑似收口，對肚子不利；雙向拉鍊可敞開下擺化解。"
+        },
+        "build": {
+          "score": 4,
+          "comment": "雙向逆開金屬拉鍊、後袖打褶立體袖、袖口刺繡；做工細。"
+        },
+        "care": {
+          "score": 3,
+          "comment": "羊毛混紡毛絨需乾洗或手洗，回收羊毛短纖可能掉毛（官方說明）。"
+        },
+        "function": {
+          "score": 4,
+          "comment": "雙向拉鍊符合規則；保暖適合寒流 8–18°C，高雄一般冬日偏熱。"
+        }
+      },
+      "summary": "米色毛絨對黃偏黑膚色會顯黃，建議靠深色內搭拉回；質感與雙向拉鍊都好，但鬆緊下擺要拉開下拉鍊穿，避免把肚子框出來。",
+      "pairing": "內搭黑色長 T 或深色針織，下身黑色直筒褲；下拉鍊拉開 10cm。",
+      "budget_reason": "超出外套預算 26%（NT$1,280）：羊毛混紡毛絨＋雙向金屬拉鍊，寒流主力外套。",
+      "temps": [
+        8,
+        18
+      ],
+      "new_flag": true
+    },
+    {
+      "id": "wd-loosejeans",
+      "brand": "wisdom",
+      "label": "WISDOM",
+      "name": "WISDOM® VINTAGE LOOSE STRAIGHT JEANS 水洗丹寧長褲 BLACK（26AW）",
+      "listed_at": null,
+      "listed_source": "官網 WISDOM 26AW 新品（商品圖晚於 10/8 上架款；讀不到 published_at）",
+      "category": "pants",
+      "slot": "pants-denim",
+      "url": "https://www.whiterock2008.com.tw/collections/wisdom/products/wisdom-registered-washed-denim-pants-水洗丹寧長褲-black-26aw",
+      "image": "https://cdn.store-assets.com/s/195220/i/111816222.jpeg?width=720",
+      "colors": [
+        "Black",
+        "Blue"
+      ],
+      "in_stock": true,
+      "gender": "men",
+      "price": {
+        "sale": 5980,
+        "original": 5980,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "Black: 86% Cotton / 14% Lyocell（Blue: 70% Cotton / 30% Lyocell）",
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "Vintage Loose Straight，菱形襠片"
+      },
+      "size_chart": {
+        "S": {
+          "waist": 38,
+          "rise": 30,
+          "thigh": 33.5,
+          "leg_opening": 25,
+          "length": 106
+        },
+        "M": {
+          "waist": 40,
+          "rise": 31,
+          "thigh": 34,
+          "leg_opening": 25,
+          "length": 108.5
+        },
+        "L": {
+          "waist": 42,
+          "rise": 32,
+          "thigh": 34.5,
+          "leg_opening": 26,
+          "length": 111
+        },
+        "XL": {
+          "waist": 44,
+          "rise": 33,
+          "thigh": 35,
+          "leg_opening": 26,
+          "length": 111
+        }
+      },
+      "size_note": "推薦 XL：腰 44、大腿 35 命中，前襠 33（+1，注意）、褲口 26（+3，警告）、褲長 111 超 103 上限 8cm（警告，需改短約 9cm）。L 腰 42 偏緊。尺寸頁未標售完。",
+      "model": null,
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "experts": {
+        "material": {
+          "score": 3.5,
+          "comment": "棉 86%／萊賽爾 14%，比純棉軟、垂墜好；未標盎司。"
+        },
+        "fit": {
+          "score": 3,
+          "comment": "XL 腰臀大腿命中，褲口 26 超 3cm、褲長 111 需改短 8cm 以上。"
+        },
+        "build": {
+          "score": 3.5,
+          "comment": "菱形襠片利於活動，水洗刷色；無評論。"
+        },
+        "care": {
+          "score": 3,
+          "comment": "萊賽爾混紡避免高溫烘乾，黑色水洗會持續褪色。"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "10–30°C 全年可穿，襠片好蹲坐。"
+        }
+      },
+      "summary": "黑色寬直筒對有肚子的身形最友善，改短後褲口 26 會稍微堆在鞋面，屬 35 歲街頭感；價格是預算兩倍，要有改褲預算。",
+      "pairing": "上身 fl-dogls 洗舊深灰長 T 或 wd-techwool，搭白鞋。",
+      "budget_reason": "超出褲子預算 99%（NT$2,980）：萊賽爾混紡寬直筒、有襠片，屬 Robin 缺的黑色寬直筒丹寧；建議等 WHITEROCK 20% off 折扣（25AW/26SS 已有 20% off 前例）再買。",
+      "temps": [
+        10,
+        30
+      ],
+      "new_flag": true
+    },
+    {
+      "id": "fl-typols",
+      "brand": "filter017",
+      "label": "FILTER017",
+      "name": "Culture Supply™｜A.M.C. Vol. 002 稲葉充 Typography Graphic Long Sleeve Tee 圖像長T",
+      "listed_at": "2026-11-23",
+      "listed_source": "商品圖 image_clips id 6b03abb3… 建立時間",
+      "category": "tee",
+      "slot": "tee-long",
+      "url": "https://www.crealivedept.com/products/filter017%C2%AE-culture-supply%E2%84%A2%EF%BD%9Camc-vol-005-%E7%94%BA%E7%94%B0%E3%83%92%E3%83%AD%E3%83%81%E3%82%AB-lets-go-downtown-hoodie-1-1-1",
+      "image": "https://img.shoplineapp.com/media/image_clips/6b03abb32c79e60010eef602/original.jpg",
+      "colors": [
+        "White",
+        "Black"
+      ],
+      "in_stock": true,
+      "gender": "men",
+      "price": {
+        "sale": 1880,
+        "original": 1880,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "100% Cotton",
+        "weight": null,
+        "thickness": null,
+        "origin": "China",
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "微寬鬆（亞洲版型）"
+      },
+      "size_chart": {
+        "S": {
+          "shoulder": 50,
+          "chest": 56,
+          "length": 68,
+          "sleeve": 62
+        },
+        "M": {
+          "shoulder": 52,
+          "chest": 59,
+          "length": 71,
+          "sleeve": 63
+        },
+        "L": {
+          "shoulder": 54,
+          "chest": 62,
+          "length": 74,
+          "sleeve": 64
+        },
+        "XL": {
+          "shoulder": 56,
+          "chest": 65,
+          "length": 77,
+          "sleeve": 65
+        }
+      },
+      "size_note": "推薦 M：胸 59、衣長 71 在範圍內，肩 52 超出 1cm（注意）；L 肩 54（+3）、胸 62（+2）、衣長 74（+3）偏大。預購商品，預計 2027-01-15 出貨；早鳥 9 折至 2027-01-03。網址 slug 與品名不符（官網 SHOPLINE 複製商品造成），頁面標題為本品。",
+      "model": null,
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "experts": {
+        "material": {
+          "score": 3,
+          "comment": "100% 棉，未標磅數與厚度，無法確認是否重磅。"
+        },
+        "fit": {
+          "score": 4,
+          "comment": "M 胸 59／衣長 71 命中範圍，肩 52 只超 1cm；未見連肩或羅紋下擺描述。"
+        },
+        "build": {
+          "score": 3,
+          "comment": "中國製，網印圖像；官網無評論可佐證。"
+        },
+        "care": {
+          "score": 3,
+          "comment": "未標洗滌方式，純棉長 T 有輕微縮水風險，建議冷洗陰乾。"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "長 T 適合高雄 12–2 月 16–26°C 單穿或內搭；1 月中才出貨，趕得上 1–2 月。"
+        }
+      },
+      "summary": "版型數字很貼 Robin（M 幾乎全命中），黑色可壓暗膚色並修飾肚子；字體圖像低調，不會太學生氣，43 歲穿起來偏俐落街頭。選黑色，白色對黃偏黑膚色反差大且透肚。",
+      "pairing": "黑色內搭配淺色 Overshirt 敞開或深色針織外搭；下身直筒卡其褲或深色丹寧。",
+      "budget_reason": null,
+      "temps": [
+        16,
+        26
+      ]
+    },
+    {
+      "id": "fl-dogls",
+      "brand": "filter017",
+      "label": "FILTER017",
+      "name": "Culture Supply™｜A.M.C. Vol. 004 林梣 \"Dog Never Eat Dog\" Long Sleeve Tee 圖像長T",
+      "listed_at": "2026-11-23",
+      "listed_source": "商品圖 image_clips id 6b03ace7… 建立時間",
+      "category": "tee",
+      "slot": "tee-long",
+      "url": "https://www.crealivedept.com/products/filter017%C2%AE-culture-supply%E2%84%A2%EF%BD%9Camc-vol-005-%E7%94%BA%E7%94%B0%E3%83%92%E3%83%AD%E3%83%81%E3%82%AB-lets-go-downtown-hoodie-1-1-1-1",
+      "image": "https://img.shoplineapp.com/media/image_clips/6b03ace7355d640010ff7839/original.jpg",
+      "colors": [
+        "洗舊深灰"
+      ],
+      "in_stock": true,
+      "gender": "men",
+      "price": {
+        "sale": 1880,
+        "original": 1880,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "100% Cotton（洗舊處理）",
+        "weight": null,
+        "thickness": null,
+        "origin": "China",
+        "care": "首次單獨洗，之後與同色系衣物同洗"
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "微寬鬆（亞洲版型）"
+      },
+      "size_chart": {
+        "S": {
+          "shoulder": 50,
+          "chest": 56,
+          "length": 68,
+          "sleeve": 62
+        },
+        "M": {
+          "shoulder": 52,
+          "chest": 59,
+          "length": 71,
+          "sleeve": 63
+        },
+        "L": {
+          "shoulder": 54,
+          "chest": 62,
+          "length": 74,
+          "sleeve": 64
+        },
+        "XL": {
+          "shoulder": 56,
+          "chest": 65,
+          "length": 77,
+          "sleeve": 65
+        }
+      },
+      "size_note": "推薦 M（同 fl-typols 版型）：肩 52 超 1cm，其餘命中。預購，預計 2027-01-15 出貨；早鳥 9 折至 2027-01-03。網址 slug 與品名不符。",
+      "model": null,
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "experts": {
+        "material": {
+          "score": 3,
+          "comment": "100% 棉洗舊，未標磅數；洗舊布通常已預縮。"
+        },
+        "fit": {
+          "score": 4,
+          "comment": "M 胸 59／衣長 71 命中，肩 +1cm；無禁令描述。"
+        },
+        "build": {
+          "score": 3,
+          "comment": "中國製，洗舊每件色差不同；無評論。"
+        },
+        "care": {
+          "score": 3.5,
+          "comment": "洗舊處理已預縮，官方註明首洗單洗；褪色屬設計。"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "適合 16–26°C，單穿或外搭夾克。"
+        }
+      },
+      "summary": "洗舊深灰比純黑柔和、比白色安全，對黃偏黑膚色友善；寬度剛好遮肚不顯胖，帶點 vintage 感能減齡又不幼稚。",
+      "pairing": "配卡其或軍綠 Overshirt 敞開、直筒深色牛仔褲；冷天外加雙向拉鍊夾克。",
+      "budget_reason": null,
+      "temps": [
+        16,
+        26
+      ]
+    },
+    {
+      "id": "fl-downtownsw",
+      "brand": "filter017",
+      "label": "FILTER017",
+      "name": "Culture Supply™｜A.M.C. Vol. 005 町田ヒロチカ \"Let's Go Downtown\" Sweatshirt 圖像大學T",
+      "listed_at": "2026-11-23",
+      "listed_source": "商品圖 image_clips id 6b03a8b7… 建立時間",
+      "category": "knit",
+      "slot": "knit",
+      "url": "https://www.crealivedept.com/products/filter017%C2%AE-culture-supply%E2%84%A2%EF%BD%9Camc-vol-005-%E7%94%BA%E7%94%B0%E3%83%92%E3%83%AD%E3%83%81%E3%82%AB-lets-go-downtown-hoodie-1",
+      "image": "https://img.shoplineapp.com/media/image_clips/6b03a8b74a34fe0012457515/original.jpg",
+      "colors": [
+        "灰綠"
+      ],
+      "in_stock": true,
+      "gender": "men",
+      "price": {
+        "sale": 2880,
+        "original": 2880,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "100% Cotton（魚鱗布，中厚）",
+        "weight": null,
+        "thickness": "中等",
+        "origin": "China",
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": null,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "Relaxed 落肩美式大學T"
+      },
+      "size_chart": {
+        "S": {
+          "shoulder": 51,
+          "chest": 57,
+          "length": 71,
+          "sleeve": 56.5
+        },
+        "M": {
+          "shoulder": 53,
+          "chest": 59,
+          "length": 73,
+          "sleeve": 58
+        },
+        "L": {
+          "shoulder": 55,
+          "chest": 61,
+          "length": 75,
+          "sleeve": 59.5
+        },
+        "XL": {
+          "shoulder": 57,
+          "chest": 63,
+          "length": 77,
+          "sleeve": 61
+        }
+      },
+      "size_note": "尺寸表上 S（肩 51／胸 57／長 71）全落在範圍；M 肩 53（+2）、長 73（+2）屬注意，要外搭或想寬鬆選 M。大學 T 多為羅紋下擺，但官網未列下擺寬，ribbed_hem 未確認。預購，預計 2027-01-15 出貨；早鳥 9 折至 2027-01-03。",
+      "model": null,
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "experts": {
+        "material": {
+          "score": 3.5,
+          "comment": "100% 棉魚鱗布中厚，刺繡圖像，冬天保暖度足。"
+        },
+        "fit": {
+          "score": 3,
+          "comment": "S 全命中、M 肩長各 +2cm；可能為羅紋收口下擺（未證實），會在肚子處形成收束。"
+        },
+        "build": {
+          "score": 3,
+          "comment": "刺繡圖像較耐洗；中國製，無評論。"
+        },
+        "care": {
+          "score": 3,
+          "comment": "純棉魚鱗布會輕微縮水，建議冷洗不烘。"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "高雄 12–2 月 12–22°C 單穿，寒流可內搭在夾克裡。"
+        }
+      },
+      "summary": "灰綠色帶暖調，對黃偏黑膚色比亮灰好；但大學 T 若是羅紋收口，會強調肚子，要先確認下擺。刺繡比網印更有質感，43 歲穿不會太幼。",
+      "pairing": "內搭白邊 T 露出領口，下身深色直筒褲；外搭深色雙向拉鍊夾克。",
+      "budget_reason": null,
+      "temps": [
+        12,
+        22
+      ]
+    },
+    {
+      "colors": [
+        "淺藍",
+        "藍色",
+        "深藍"
+      ],
+      "in_stock": true,
+      "gender": "men",
+      "size_chart": {},
+      "size_note": "尺寸 29–38；官網尺寸表為彈出視窗，WebFetch 讀不到數字。",
+      "model": null,
+      "reviews": {
+        "source": "官網評論（只讀到精選一則）",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 23,
+        "items": [
+          {
+            "size": null,
+            "height": null,
+            "weight": null,
+            "rating": null,
+            "flags": [],
+            "fit": null
+          }
+        ],
+        "compacted": true
+      },
+      "budget_reason": null,
+      "id": "lv-75243",
+      "brand": "lativ",
+      "label": "Lativ",
+      "name": "Regular Fit直筒牛仔褲-男",
+      "listed_at": null,
+      "new_flag": true,
+      "listed_source": "官網 MEN「男裝新品＆熱銷」頁（Lativ 讀不到上架日）",
+      "category": "pants",
+      "slot": "pants-denim",
+      "url": "https://www.lativ.com.tw/product/75243",
+      "image": "https://cdx.lativ.com.tw/upload-v1/08000800Ts959UgAH",
+      "price": {
+        "sale": 650,
+        "original": 690,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": null,
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": "YKK 拉鍊（門襟）",
+        "fit_name": "Regular Fit 經典直筒"
+      },
+      "experts": {
+        "material": {
+          "score": 3,
+          "comment": "成分未標示，只寫棉感、專業水洗；磅數不明。"
+        },
+        "fit": {
+          "score": 3,
+          "comment": "Regular Fit 直筒，非 Slim；前襠、大腿、褲口數字讀不到，34 腰需到貨量。"
+        },
+        "build": {
+          "score": 3,
+          "comment": "23 則評論，只見一則正評；YKK 拉鍊。"
+        },
+        "care": {
+          "score": 3,
+          "comment": "已水洗處理，縮水風險較低，但無洗標資訊。"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "高雄 12–2 月全天可穿，牛仔布擋風；彈性不明。"
+        }
+      },
+      "summary": "NT$650 的直筒牛仔褲，價位極低、可當補位 pants-denim。直筒不收口、深藍色能讓黃偏黑膚色顯乾淨，避開刷破與 Slim 就有 35 歲感。尺寸表讀不到是最大風險。",
+      "pairing": "深藍款配深色重磅 T＋亮色襯衫敞開；或配美麗諾圓領毛衣（lv-74632）。",
+      "temps": [
+        10,
+        30
+      ]
+    },
+    {
+      "colors": [
+        "米白藏青格",
+        "復古黃格",
+        "墨綠格",
+        "卡其棕格",
+        "紅色藏青格",
+        "深藍紅格",
+        "灰色格",
+        "黑色格"
+      ],
+      "in_stock": true,
+      "gender": "men",
+      "size_chart": {},
+      "size_note": "S–XXL；尺寸表讀不到。官網形容偏修身。",
+      "model": null,
+      "reviews": {
+        "source": "官網評論（只讀到精選摘要）",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 72,
+        "items": [
+          {
+            "size": null,
+            "height": null,
+            "weight": null,
+            "rating": null,
+            "flags": [],
+            "fit": null
+          },
+          {
+            "size": null,
+            "height": null,
+            "weight": null,
+            "rating": null,
+            "flags": [],
+            "fit": null
+          },
+          {
+            "size": null,
+            "height": null,
+            "weight": null,
+            "rating": null,
+            "flags": [],
+            "fit": null
+          }
+        ],
+        "compacted": true
+      },
+      "budget_reason": null,
+      "id": "lv-74282",
+      "brand": "lativ",
+      "label": "Lativ",
+      "name": "法蘭絨格紋長袖襯衫-男",
+      "listed_at": null,
+      "new_flag": false,
+      "listed_source": "官網新品＆熱銷頁；商品號 74282 早於 9 月上架的 74345，判定為舊款回架",
+      "category": "shirt",
+      "slot": "shirt-over",
+      "url": "https://www.lativ.com.tw/product/742820110",
+      "image": "https://cdx.lativ.com.tw/upload-v1/08000800hCowBfIAH",
+      "price": {
+        "sale": 450,
+        "original": 499,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "100% 純棉法蘭絨（雙面起毛）",
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "圓弧下擺；官網稱「舒適更修身」"
+      },
+      "experts": {
+        "material": {
+          "score": 3.5,
+          "comment": "100% 棉雙面起毛法蘭絨，保暖；磅數未標。"
+        },
+        "fit": {
+          "score": 2.5,
+          "comment": "官網自稱較修身，尺寸讀不到；需上 XL 才可能進 57–61 胸寬。"
+        },
+        "build": {
+          "score": 3.5,
+          "comment": "72 則評論，精選提到對格精準。"
+        },
+        "care": {
+          "score": 2.5,
+          "comment": "起毛布易起毛球、會縮，建議冷水反面洗、不烘。"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "高雄 16–22°C 當 overshirt 很合適；無彈性。"
+        }
+      },
+      "summary": "NT$450 的法蘭絨格紋襯衫，選墨綠格或深藍紅格可讓黃偏黑膚色更有精神，敞開當外搭比扣滿更年輕。風險是偏修身，一定要升尺寸。",
+      "pairing": "敞開疊深色長袖 T（lv-74431）＋直筒牛仔褲（lv-75243／lv-75321）。",
+      "temps": [
+        16,
+        24
+      ]
+    },
+    {
+      "colors": [
+        "淺藍",
+        "藍色",
+        "深藍"
+      ],
+      "in_stock": true,
+      "gender": "men",
+      "size_chart": {},
+      "size_note": "S–XXL；尺寸表讀不到。",
+      "model": null,
+      "reviews": {
+        "source": "官網評論（未顯示內容）",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 3,
+        "items": []
+      },
+      "budget_reason": null,
+      "id": "lv-74812",
+      "brand": "lativ",
+      "label": "Lativ",
+      "name": "牛仔長袖襯衫-男",
+      "listed_at": null,
+      "new_flag": true,
+      "listed_source": "官網 MEN「男裝新品＆熱銷」頁（Lativ 讀不到上架日）",
+      "category": "shirt",
+      "slot": "shirt-over",
+      "url": "https://www.lativ.com.tw/product/74812",
+      "image": "https://cdx.lativ.com.tw/upload-v1/05000500yAwVx4NAH",
+      "price": {
+        "sale": 490,
+        "original": 590,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "100% 純棉（牛仔布，經水洗）",
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "圓弧下擺，俐落有型"
+      },
+      "experts": {
+        "material": {
+          "score": 3.5,
+          "comment": "100% 棉牛仔布，已水洗定型；磅數未標。"
+        },
+        "fit": {
+          "score": 3,
+          "comment": "版型數字讀不到，只知圓弧下擺；無 Slim 字樣。"
+        },
+        "build": {
+          "score": 2.5,
+          "comment": "只有 3 則評論，樣本太少。"
+        },
+        "care": {
+          "score": 3.5,
+          "comment": "已水洗，縮水風險較低。"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "高雄冬天 18–24°C 敞開外搭剛好；無彈性。"
+        }
+      },
+      "summary": "淺藍牛仔襯衫是最快讓 43 歲看起來年輕的單品之一，淺藍能提亮黃偏黑膚色。NT$490 試錯成本低，但評論只有 3 則、尺寸讀不到。",
+      "pairing": "淺藍款敞開配深灰／黑色重磅 T＋卡其或深藍直筒褲；避免配同色牛仔褲。",
+      "temps": [
+        16,
+        26
+      ]
+    },
+    {
+      "colors": null,
+      "in_stock": true,
+      "gender": "men",
+      "size_chart": {
+        "46": {
+          "shoulder": 47,
+          "chest": 59,
+          "length": 69,
+          "sleeve": 63
+        },
+        "48": {
+          "shoulder": 49,
+          "chest": 61,
+          "length": 71,
+          "sleeve": 65
+        },
+        "50": {
+          "shoulder": 51,
+          "chest": 63,
+          "length": 73,
+          "sleeve": 67
+        }
+      },
+      "size_note": "官網未註明平量或全圍，以胸 59–63 判斷為平量。顯示庫存「ONLY 31 AVAILABLE」，46/48/50 皆有貨。",
+      "model": "180cm／60kg 穿 48",
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "budget_reason": "設計師品牌、尺寸完全合規；但超出 NT$3,000 預算 185%，除非當年度主力單品，否則不建議。",
+      "id": "pe-edge",
+      "brand": "professor-e",
+      "label": "Professor.Ę",
+      "name": "26FW｜Edge Shirt",
+      "listed_at": "2026-11-13",
+      "listed_source": "published_at（Shopify products.json；created_at 2026-11-11）",
+      "category": "shirt",
+      "slot": "shirt-over",
+      "url": "https://professor-e.com/products/26fw-edge-shirt",
+      "image": "https://cdn.shopify.com/s/files/1/0026/7406/5478/files/0Y3A9783.jpg?v=1794390262",
+      "price": {
+        "sale": 8561,
+        "original": 8561,
+        "currency": "TWD",
+        "usd": 260,
+        "basis": "官網美元價 US$260 × 32.927 換算（運費另計）"
+      },
+      "fabric": {
+        "composition": "100% 棉",
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "未標示"
+      },
+      "experts": {
+        "material": {
+          "score": 3.5,
+          "comment": "100% 棉，磅數、產地未標。"
+        },
+        "fit": {
+          "score": 4.5,
+          "comment": "48 號肩 49、胸 61、衣長 71、袖 65，全部落在襯衫範圍 48–51／57–61／68–74 內。"
+        },
+        "build": {
+          "score": 3.5,
+          "comment": "台灣設計師品牌，小量生產；無評論可驗證。"
+        },
+        "care": {
+          "score": 3,
+          "comment": "純棉襯衫，無洗標資訊。"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "高雄 12–2 月可單穿或敞開外搭；無彈性。"
+        }
+      },
+      "summary": "尺寸最貼 Robin 規則的一件（48 號全數合格），但換算約 NT$8,561，超出上衣預算 185%，屬嚴重超支。若要買設計師襯衫當主力單品可考慮，否則看看就好。",
+      "pairing": "敞開配深色重磅 T＋寬版打褶牛仔褲（lv-75321）。",
+      "temps": [
+        16,
+        26
+      ]
+    },
+    {
+      "colors": null,
+      "in_stock": true,
+      "gender": "men",
+      "size_chart": {
+        "46": {
+          "shoulder": 49.5,
+          "chest": 59.5,
+          "length": 59,
+          "sleeve": 53.5
+        },
+        "48": {
+          "shoulder": 52,
+          "chest": 62,
+          "length": 62,
+          "sleeve": 55
+        },
+        "50": {
+          "shoulder": 54.5,
+          "chest": 64.5,
+          "length": 65,
+          "sleeve": 56.5
+        },
+        "52": {
+          "shoulder": 57,
+          "chest": 67,
+          "length": 68,
+          "sleeve": 58
+        }
+      },
+      "size_note": "46 號肩胸合格但衣長 59 太短；要長度到 65 得穿 50，肩 54.5、胸 64.5 都超出。顯示「ONLY 26 AVAILABLE」。",
+      "model": "180cm／60kg 穿 48",
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "budget_reason": "超出上衣預算 207%，且短版不合規，無加價理由。",
+      "id": "pe-agedknit",
+      "brand": "professor-e",
+      "label": "Professor.Ę",
+      "name": "26FW｜Aged Knit",
+      "listed_at": "2026-11-13",
+      "listed_source": "published_at（Shopify products.json；created_at 2026-11-11）",
+      "category": "knit",
+      "slot": "knit",
+      "url": "https://professor-e.com/products/26fw-aged-knit",
+      "image": "https://cdn.shopify.com/s/files/1/0026/7406/5478/files/0Y3A9829.jpg?v=1794390033",
+      "price": {
+        "sale": 9220,
+        "original": 9220,
+        "currency": "TWD",
+        "usd": 280,
+        "basis": "官網美元價 US$280 × 32.927 換算（運費另計）"
+      },
+      "fabric": {
+        "composition": "頁面列兩組：90% 嫘縈＋10% 尼龍；80% 羊毛＋20% 尼龍（未說明對應部位）",
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "未標示（官網分類 Outerwear，可能是開襟）"
+      },
+      "experts": {
+        "material": {
+          "score": 3.5,
+          "comment": "含 80% 羊毛，但另一組為 90% 嫘縈，成分說明不清。"
+        },
+        "fit": {
+          "score": 2,
+          "comment": "46 號衣長 59（短 9cm，短版禁令）；48 號肩超 1cm、胸超 2cm、衣長仍短 6cm。"
+        },
+        "build": {
+          "score": 3,
+          "comment": "無評論可驗證。"
+        },
+        "care": {
+          "score": 2.5,
+          "comment": "羊毛／嫘縈混紡需手洗或乾洗，嫘縈易變形。"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "高雄寒流 8–18°C 可用；開襟或套頭官網未寫。"
+        }
+      },
+      "summary": "短版寬肩的設計款，Robin 有肚子，衣長 59–62 會卡在肚子最寬處，顯胖、不符 35 歲感目標。加上約 NT$9,220、超預算 207%，不建議。",
+      "pairing": "若仍要穿：配高腰打褶寬褲，內搭長於針織的深色 T 做層次。",
+      "temps": [
+        12,
+        22
+      ]
+    },
+    {
+      "colors": null,
+      "in_stock": true,
+      "gender": "men",
+      "size_chart": {
+        "46": {
+          "shoulder": 47.5,
+          "chest": 55.5,
+          "length": 57,
+          "sleeve": 61.5
+        },
+        "48": {
+          "shoulder": 50,
+          "chest": 58,
+          "length": 60,
+          "sleeve": 63
+        },
+        "50": {
+          "shoulder": 52.5,
+          "chest": 60.5,
+          "length": 63,
+          "sleeve": 64.5
+        }
+      },
+      "size_note": "48 號肩 50、胸 58 合格但衣長 60；50 號肩超 1.5cm、胸 60.5 合格、衣長 63。門襟是拉鍊或釦子官網未寫。顯示「ONLY 18 AVAILABLE」。",
+      "model": "180cm／60kg 穿 48",
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "budget_reason": "超出外套預算 150%，設計款且衣長不足，不建議。",
+      "id": "pe-swork",
+      "brand": "professor-e",
+      "label": "Professor.Ę",
+      "name": "26FW｜S&P Work Jacket",
+      "listed_at": "2026-10-02",
+      "listed_source": "published_at（Shopify products.json；created_at 2026-10-01）",
+      "category": "outer",
+      "slot": "outer-light",
+      "url": "https://professor-e.com/products/26fw-s-p-work-jacket",
+      "image": "https://cdn.shopify.com/s/files/1/0026/7406/5478/files/p1_e7b271d1-8542-4db8-b0b4-3182f89fd32c.jpg?v=1790858028",
+      "price": {
+        "sale": 12512,
+        "original": 12512,
+        "currency": "TWD",
+        "usd": 380,
+        "basis": "官網美元價 US$380 × 32.927 換算（運費另計）"
+      },
+      "fabric": {
+        "composition": "100% 棉",
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "未標示（工作夾克）"
+      },
+      "experts": {
+        "material": {
+          "score": 3.5,
+          "comment": "100% 棉工裝布，磅數未標。"
+        },
+        "fit": {
+          "score": 3,
+          "comment": "建議 50：肩 52.5（超 1.5cm）、胸 60.5 合格，衣長 63 偏短（<65）。"
+        },
+        "build": {
+          "score": 3,
+          "comment": "無評論可驗證。"
+        },
+        "care": {
+          "score": 3.5,
+          "comment": "純棉工裝布耐洗，可能小幅縮水。"
+        },
+        "function": {
+          "score": 3,
+          "comment": "高雄 16–24°C 外搭；彈性與門襟形式不明。"
+        }
+      },
+      "summary": "工作夾克輪廓適合中年男性，但衣長偏短、Robin 有肚子時要敞開穿；換算約 NT$12,512，超出外套預算 150%，屬嚴重超支。",
+      "pairing": "敞開配深色長 T＋直筒卡其褲（lv-72951）。",
+      "temps": [
+        16,
+        24
+      ]
+    },
+    {
+      "colors": [
+        "山霧灰",
+        "苔原綠"
+      ],
+      "in_stock": true,
+      "gender": "men",
+      "size_chart": {
+        "L": {
+          "shoulder": 45.7,
+          "chest": 56.8,
+          "length": 73.7,
+          "sleeve": 67.3,
+          "hem_width": 54
+        },
+        "M": {
+          "shoulder": 43.2,
+          "chest": 53,
+          "length": 72.4,
+          "sleeve": 66,
+          "hem_width": 50.2
+        }
+      },
+      "size_note": "官網平量。最大只到 L；Alpine 系列用折扣碼 Alpine5% 為 NT$3,781。",
+      "model": null,
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "budget_reason": "超出 NT$3,000 約 33%（用 Alpine5% 後約 26%）；機能刷毛適合高雄冬季溫差。",
+      "id": "tz-fleececrew",
+      "brand": "tranzend",
+      "label": "TRANZEND",
+      "listed_at": "2026-11-28",
+      "listed_source": "published_at（Shopify products.json；created_at 2026-11-25）",
+      "name": "經典暖絨圓領上衣 - 男款",
+      "category": "tee",
+      "slot": "tee-long",
+      "url": "https://tranzend.co/products/刷毛圓領大學-tee-男款",
+      "image": "https://cdn.shopify.com/s/files/1/0290/1321/3272/files/aw26-abmt-26135-g4902-01.jpg?v=1795871110",
+      "price": {
+        "sale": 3980,
+        "original": 3980,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "81% 聚酯纖維＋19% 萊賽爾，內裡細短刷毛",
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "落肩寬鬆，前短後長下擺"
+      },
+      "experts": {
+        "material": {
+          "score": 3,
+          "comment": "聚酯 81%＋萊賽爾 19% 刷毛，無磅數；不如純棉大學 T 有質感。"
+        },
+        "fit": {
+          "score": 3.5,
+          "comment": "L 肩 45.7（短 2.3cm，落肩設計）、胸 56.8（差 0.2）、衣長 73.7（超 2.7，但前短後長）；下擺 54 比胸寬小 2.8，不算收口。"
+        },
+        "build": {
+          "score": 3,
+          "comment": "新品無評論。"
+        },
+        "care": {
+          "score": 2.5,
+          "comment": "聚酯刷毛面有起毛球風險，建議反面冷洗。"
+        },
+        "function": {
+          "score": 4,
+          "comment": "高雄 14–22°C 單穿或內搭，萊賽爾透氣。"
+        }
+      },
+      "summary": "灰綠與霧灰都偏冷灰，黃偏黑膚色選苔原綠較不顯暗；版型寬鬆不貼肚，前短後長下擺有年輕感。只有到 L、超預算 33%。",
+      "pairing": "配深藍直筒牛仔（lv-75243）或卡其褲；外搭雙向拉鍊夾克。",
+      "temps": [
+        14,
+        22
+      ]
+    },
+    {
+      "colors": [
+        "峽灣藍",
+        "山霧灰",
+        "苔原綠"
+      ],
+      "in_stock": true,
+      "gender": "men",
+      "size_chart": {
+        "L": {
+          "shoulder": 47,
+          "chest": 56.8,
+          "length": 73.7,
+          "sleeve": 67.3,
+          "hem_width": 54
+        },
+        "M": {
+          "shoulder": 44.5,
+          "chest": 53,
+          "length": 72.4,
+          "sleeve": 66,
+          "hem_width": 50.2
+        }
+      },
+      "size_note": "官網平量。最大只到 L；Alpine5% 折扣碼後 NT$4,066。",
+      "model": null,
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "budget_reason": "超出 NT$3,000 約 43%（折扣碼後約 36%）；設計細節加分但非必需。",
+      "id": "tz-hoodie",
+      "brand": "tranzend",
+      "label": "TRANZEND",
+      "listed_at": "2026-11-28",
+      "listed_source": "published_at（Shopify products.json；created_at 2026-11-25）",
+      "name": "交疊刷毛連帽衫 - 男款",
+      "category": "tee",
+      "slot": "tee-long",
+      "url": "https://tranzend.co/products/交疊刷毛帽-teen-男款",
+      "image": "https://cdn.shopify.com/s/files/1/0290/1321/3272/files/aw26-abmt-26137-b4101-01.jpg?v=1795871110",
+      "price": {
+        "sale": 4280,
+        "original": 4280,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "81% 聚酯纖維＋19% 萊賽爾，內裡細短刷毛",
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "落肩寬鬆，交疊帽、大前口袋（套頭）"
+      },
+      "experts": {
+        "material": {
+          "score": 3,
+          "comment": "聚酯 81%＋萊賽爾 19% 刷毛，無磅數。"
+        },
+        "fit": {
+          "score": 3.5,
+          "comment": "L 肩 47（短 1cm）、胸 56.8（差 0.2）、衣長 73.7（超 2.7）；下擺差 2.8 不算收口。"
+        },
+        "build": {
+          "score": 3,
+          "comment": "新品無評論。"
+        },
+        "care": {
+          "score": 2.5,
+          "comment": "聚酯刷毛有起毛球風險。"
+        },
+        "function": {
+          "score": 4,
+          "comment": "高雄 12–22°C 可用，帽體有通風口。"
+        }
+      },
+      "summary": "交疊帽設計比一般帽 T 成熟，峽灣藍可提亮膚色；但帽 T 本身偏休閒，43 歲要穿出 35 歲感須搭俐落長褲。超預算 43%。",
+      "pairing": "峽灣藍配黑色直筒西裝褲（lv-72945）＋白鞋。",
+      "temps": [
+        12,
+        22
+      ]
+    },
+    {
+      "gender": "men",
+      "in_stock": true,
+      "colors": [],
+      "size_chart": {},
+      "reviews": {
+        "source": "官網沒有評論（評論區為未渲染模板）",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "budget_reason": null,
+      "id": "js-merinocrew",
+      "brand": "jerscy",
+      "label": "Jerscy",
+      "name": "100% 粗紡美麗諾羊毛圓領針織衫",
+      "listed_at": "2026-11-26",
+      "listed_source": "商品圖 image_clips id 前 8 碼（上傳時間） 6b07b1af",
+      "category": "knit",
+      "slot": "knit",
+      "url": "https://www.jerscy.com.tw/products/2654102",
+      "image": "https://img.shoplineapp.com/media/image_clips/6b07b1af419cc9a42a7a7d87/original.jpg",
+      "price": {
+        "sale": 2580,
+        "original": 2580,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "美麗諾羊毛 100%（雙股、混色紗）",
+        "weight": null,
+        "thickness": "官網寫紮實保暖，未標數字",
+        "origin": null,
+        "care": "官網只連到通用毛衣洗滌指南"
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": true,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "落肩直筒（領口、袖口、下擺粗羅紋）"
+      },
+      "size_note": "尺寸表是 inffits 彈窗圖片，讀不到；頁面沒有模特兒身高體重，無法給 size_fallback。下擺是粗羅紋，需要確認下擺平量與胸寬差是否 >6cm。",
+      "model": null,
+      "experts": {
+        "material": {
+          "score": 4.5,
+          "comment": "100% 美麗諾羊毛雙股紗，同價位少見純羊毛"
+        },
+        "fit": {
+          "score": 3,
+          "comment": "落肩直筒，但下擺粗羅紋、尺寸表讀不到，是否收口（差 >6cm）未知"
+        },
+        "build": {
+          "score": 3.5,
+          "comment": "官網無評論可驗證，上架僅 4 天"
+        },
+        "care": {
+          "score": 3,
+          "comment": "純羊毛需手洗或洗衣袋冷洗，起毛球風險無數據"
+        },
+        "function": {
+          "score": 4,
+          "comment": "高雄 12–2 月 15–20°C 單穿剛好，寒流可內搭襯衫"
+        }
+      },
+      "summary": "純羊毛圓領，混色紗質感比素面合成纖維更成熟、不顯老；選深灰、海軍藍或燕麥色比黑色更襯黃偏黑膚色。最大風險是羅紋下擺收口在肚子處，買前要看尺寸表確認下擺寬。",
+      "pairing": "內搭白色襯衫露領、外搭雙向拉鍊夾克，配打褶直筒西裝褲（js-pleatpants）。",
+      "temps": [
+        12,
+        22
+      ]
+    },
+    {
+      "gender": "men",
+      "in_stock": true,
+      "colors": [],
+      "size_chart": {},
+      "reviews": {
+        "source": "官網沒有評論（評論區為未渲染模板）",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "budget_reason": null,
+      "id": "js-brushedshirt",
+      "brand": "jerscy",
+      "label": "Jerscy",
+      "name": "純棉內刷絨襯衫外套",
+      "listed_at": "2026-11-11",
+      "listed_source": "商品圖 image_clips id 前 8 碼（上傳時間） 6af3e7a0",
+      "category": "outer",
+      "slot": "shirt-over",
+      "url": "https://www.jerscy.com.tw/products/2631201",
+      "image": "https://img.shoplineapp.com/media/image_clips/6af3e7a0b5f32e000dcdc0aa/original.jpg",
+      "price": {
+        "sale": 1880,
+        "original": 1880,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "棉 100%（內裡刷絨）",
+        "weight": null,
+        "thickness": "官網寫紮實厚度，未標數字",
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "微寬版（可內搭厚 T）"
+      },
+      "size_note": "尺寸表是 inffits 彈窗圖片，讀不到；無模特兒資訊。官網寫微寬版、內搭厚 T 有空間，推 L 但需確認肩寬 48–51。",
+      "model": null,
+      "experts": {
+        "material": {
+          "score": 4,
+          "comment": "純棉內刷絨，比一般 Overshirt 多一層保暖"
+        },
+        "fit": {
+          "score": 3.5,
+          "comment": "微寬版、襯衫下擺，無禁令；實際肩胸尺寸讀不到"
+        },
+        "build": {
+          "score": 3,
+          "comment": "無評論可驗證"
+        },
+        "care": {
+          "score": 3.5,
+          "comment": "純棉可機洗，刷絨內裡洗後可能縮水，無數據"
+        },
+        "function": {
+          "score": 4,
+          "comment": "高雄 16–22°C 敞開當外套，寒流內搭針織"
+        }
+      },
+      "summary": "Overshirt 敞開穿最能遮肚、拉長比例，是 43 歲穿出 35 歲感的穩當單品；選橄欖綠、卡其或深藍格紋都適合黃偏黑膚色。NT$1,880 遠低於外套預算。",
+      "pairing": "深色重磅 T（js-heavytee）＋敞開穿，配卡其或深灰直筒褲。",
+      "temps": [
+        16,
+        24
+      ]
+    },
+    {
+      "gender": "men",
+      "in_stock": true,
+      "colors": [],
+      "size_chart": {},
+      "reviews": {
+        "source": "官網沒有評論（評論區為未渲染模板）",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "budget_reason": null,
+      "id": "js-woolshirtjk",
+      "brand": "jerscy",
+      "label": "Jerscy",
+      "name": "雙面羊毛襯衫外套",
+      "listed_at": "2026-11-23",
+      "listed_source": "商品圖 image_clips id 前 8 碼（上傳時間） 6b044d0e",
+      "category": "outer",
+      "slot": "outer-warm",
+      "url": "https://www.jerscy.com.tw/products/2631301",
+      "image": "https://img.shoplineapp.com/media/image_clips/6b044d0ebcd098847c189830/original.jpg",
+      "price": {
+        "sale": 4280,
+        "original": 4280,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "雙面羊毛呢（羊毛 69%，其餘未標）",
+        "weight": null,
+        "thickness": "官網寫紮實厚度",
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": "拉鍊門襟，未標單／雙向",
+        "fit_name": "落肩微寬（內搭針織有空間）"
+      },
+      "size_note": "尺寸表是 inffits 彈窗圖片，讀不到；無模特兒資訊。拉鍊門襟未標雙向，需確認。",
+      "model": null,
+      "experts": {
+        "material": {
+          "score": 4.5,
+          "comment": "羊毛 69% 雙面呢，此價位含毛量高"
+        },
+        "fit": {
+          "score": 3.5,
+          "comment": "落肩微寬、襯衫領，無禁令；拉鍊是否雙向未知、尺寸讀不到"
+        },
+        "build": {
+          "score": 3.5,
+          "comment": "雙面呢工藝、袖口金屬按扣，無評論驗證"
+        },
+        "care": {
+          "score": 2.5,
+          "comment": "羊毛呢建議乾洗，未標洗標"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "高雄 12–2 月偏厚，適合 10–18°C 寒流；拉鍊單向的話坐下會頂肚"
+        }
+      },
+      "summary": "羊毛呢襯衫領外套比羽絨、運動夾克更成熟有質感，是年輕化又不裝嫩的冬季主外套；駝色、深橄欖或炭灰較襯膚色。高雄真正需要的天數不多，NT$4,280 在外套預算內。",
+      "pairing": "內搭針織（js-merinocrew）或深色長 T，配打褶直筒西裝褲。",
+      "temps": [
+        8,
+        18
+      ]
+    },
+    {
+      "gender": "men",
+      "in_stock": true,
+      "colors": [],
+      "size_chart": {},
+      "reviews": {
+        "source": "官網沒有評論（評論區為未渲染模板）",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "budget_reason": null,
+      "id": "px-woolblouson",
+      "brand": "projext",
+      "label": "PROJEXT",
+      "name": "羊毛混紡布勞森外套 Wool-Blend Blouson Jacket",
+      "listed_at": "2026-11-09",
+      "listed_source": "商品圖 image_clips id 前 8 碼（上傳時間） 6af1a14f",
+      "category": "outer",
+      "slot": "outer-light",
+      "url": "https://tw.projextco.com/products/wool-blend-blouson-jacket",
+      "image": "https://img.shoplineapp.com/media/image_clips/6af1a14fca4490415f02306d/original.jpg",
+      "price": {
+        "sale": 2950,
+        "original": 3280,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "表布 聚酯纖維 60%、醋酸纖維 30%、羊毛 10%；裡布 聚酯纖維 100%",
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": "深色首次先單獨洗、深淺分洗"
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": null,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "短版布勞森（官網關鍵字：短版、拉長比例）"
+      },
+      "size_note": "官網沒有尺寸表文字、沒有模特兒資訊；布勞森多為收口下擺，需確認。",
+      "model": null,
+      "experts": {
+        "material": {
+          "score": 3,
+          "comment": "羊毛只占 10%，主體是聚酯／醋酸，光澤感好但保暖有限"
+        },
+        "fit": {
+          "score": 2.5,
+          "comment": "短版布勞森，下擺多半收口、衣長可能 <65，對肚子不利；尺寸讀不到"
+        },
+        "build": {
+          "score": 3,
+          "comment": "無評論"
+        },
+        "care": {
+          "score": 3,
+          "comment": "醋酸纖維怕高溫與摩擦"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "高雄 16–22°C 輕外套，拉鍊單雙向未標"
+        }
+      },
+      "summary": "細緻光澤的布勞森看起來很都會、有年輕感，但短版收口會把視線帶到腰腹，Robin 要確認衣長與下擺。選深海軍或炭灰較襯膚色。",
+      "pairing": "敞開穿，內搭長版重磅 T 蓋住腰線，配寬直筒褲。",
+      "temps": [
+        16,
+        24
+      ]
+    },
+    {
+      "gender": "men",
+      "in_stock": true,
+      "colors": [],
+      "size_chart": {},
+      "reviews": {
+        "source": "官網沒有評論（評論區為未渲染模板）",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "budget_reason": null,
+      "id": "px-heatherpants",
+      "brand": "projext",
+      "label": "PROJEXT",
+      "name": "麻灰感休閒長褲 Heather Casual Pants",
+      "listed_at": "2026-11-12",
+      "listed_source": "商品圖 image_clips id 前 8 碼（上傳時間） 6af57be7",
+      "category": "pants",
+      "slot": "pants-dress",
+      "url": "https://tw.projextco.com/products/heather-casual-pants",
+      "image": "https://img.shoplineapp.com/media/image_clips/6af57be739b470000e22cabf/original.jpg",
+      "price": {
+        "sale": 2500,
+        "original": 2780,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "聚酯纖維 100%",
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": null,
+        "low_rise": null,
+        "thin_soft": null,
+        "zip": null,
+        "fit_name": "立體剪裁、抗皺（打褶與腰頭未標）"
+      },
+      "size_note": "官網沒有尺寸表文字、沒有模特兒資訊；腰圍、前襠、褲長都需確認。",
+      "model": null,
+      "experts": {
+        "material": {
+          "score": 3,
+          "comment": "100% 聚酯麻灰紗，抗皺好打理但透氣普通"
+        },
+        "fit": {
+          "score": 3,
+          "comment": "立體剪裁，是否打褶、褲型寬窄未標，尺寸讀不到"
+        },
+        "build": {
+          "score": 3,
+          "comment": "無評論"
+        },
+        "care": {
+          "score": 4,
+          "comment": "聚酯抗皺、不易縮水"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "高雄冬天日常、通勤皆可，彈性未標"
+        }
+      },
+      "summary": "麻灰色休閒西裝褲比黑褲柔和、比牛仔褲正式，很適合 43 歲穿出俐落年輕感；灰色在黃偏黑膚色下需要上身用深色或亮色拉對比。",
+      "pairing": "深藏青針織或白襯衫＋深色夾克。",
+      "temps": [
+        10,
+        30
+      ]
+    },
+    {
+      "gender": "men",
+      "in_stock": true,
+      "colors": [],
+      "size_chart": {},
+      "reviews": {
+        "source": "官網沒有評論（評論區為未渲染模板）",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "budget_reason": "超出 NT$3,000 僅 NT$40（1.3%），可湊官網滿 3,600 折 150 抵掉。",
+      "id": "px-dropshirt",
+      "brand": "projext",
+      "label": "PROJEXT",
+      "name": "落肩廓形休閒襯衫外套 Relaxed Drop Shoulder Shirt",
+      "listed_at": "2026-11-06",
+      "listed_source": "商品圖 image_clips id 前 8 碼（上傳時間） 6aecafb6",
+      "category": "shirt",
+      "slot": "shirt-over",
+      "url": "https://tw.projextco.com/products/relaxed-drop-shoulder-shirt",
+      "image": "https://img.shoplineapp.com/media/image_clips/6aecafb6e03f8076b5e1a2ac/original.jpg",
+      "price": {
+        "sale": 3040,
+        "original": 3380,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "萊賽爾 54%、棉 46%",
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": null,
+        "zip": null,
+        "fit_name": "落肩廓形寬鬆"
+      },
+      "size_note": "官網沒有尺寸表文字、沒有模特兒資訊。",
+      "model": null,
+      "experts": {
+        "material": {
+          "score": 3.5,
+          "comment": "萊賽爾 54% 垂墜涼爽，但偏軟，需看實物厚度"
+        },
+        "fit": {
+          "score": 3.5,
+          "comment": "落肩廓形可修飾肩窄、遮肚，尺寸讀不到"
+        },
+        "build": {
+          "score": 3,
+          "comment": "無評論"
+        },
+        "care": {
+          "score": 3,
+          "comment": "萊賽爾怕摩擦起白痕，宜洗衣袋輕洗"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "高雄 20–26°C 單穿或敞開外搭"
+        }
+      },
+      "summary": "廓形襯衫外套敞開穿很有 35 歲的輕鬆感，萊賽爾垂墜不貼肚；選大地色或深藍較襯膚色。售價超出上衣預算 NT$40（1.3%）。",
+      "pairing": "深色 T＋敞開，配麻灰休閒褲（px-heatherpants）。",
+      "temps": [
+        18,
+        26
+      ]
+    },
+    {
+      "id": "cb-bbjeans",
+      "brand": "cubox",
+      "label": "CUBOX",
+      "name": "BURN BRIGHT 丹寧長褲｜藍",
+      "listed_at": "2026-11-09",
+      "listed_source": "商品圖 image_clips id 前 8 碼建立時間（備援；WebFetch 讀不到商品 id）",
+      "category": "pants",
+      "slot": "pants-denim",
+      "url": "https://www.cubox2008.com/products/burn-bright-丹寧長褲-藍-",
+      "image": "https://img.shoplineapp.com/media/image_clips/6af1539000fa2832148d2099/original.jpg",
+      "colors": [
+        "藍",
+        "黑"
+      ],
+      "in_stock": true,
+      "gender": "men",
+      "price": {
+        "sale": 2580,
+        "original": 2580,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "100% 棉（輕磅丹寧）",
+        "weight": null,
+        "thickness": "輕薄（官網稱四季可穿）",
+        "origin": null,
+        "care": "單獨洗、首穿前先洗一次、勿與淺色衣物同洗"
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "寬鬆直筒"
+      },
+      "size_chart": {
+        "S": {
+          "waist": 35.5,
+          "thigh": 34,
+          "leg_opening": 26,
+          "length": 104
+        },
+        "M": {
+          "waist": 38,
+          "thigh": 35,
+          "leg_opening": 27,
+          "length": 105
+        },
+        "L": {
+          "waist": 40,
+          "thigh": 37,
+          "leg_opening": 27.5,
+          "length": 106
+        },
+        "XL": {
+          "waist": 42,
+          "thigh": 39,
+          "leg_opening": 28,
+          "length": 107
+        }
+      },
+      "size_note": "官網手量平量 cm（±2cm）；無前襠數字。XL 腰 42 才進目標 42–44，L 腰 40 偏小 2cm。",
+      "model": null,
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "experts": {
+        "material": {
+          "score": 3,
+          "comment": "100% 棉輕磅丹寧，未標 oz，冬天偏薄但四季可穿。"
+        },
+        "fit": {
+          "score": 2.5,
+          "comment": "推 XL：腰 42 合格，但大腿 39（+3.5）、褲口 28（+5）、褲長 107（+4 需改短），偏寬直筒，前襠未標。"
+        },
+        "build": {
+          "score": 3,
+          "comment": "火焰紋為手繪，設計感強；官網無評論可驗證車工。"
+        },
+        "care": {
+          "score": 3,
+          "comment": "純棉丹寧需單洗、首洗可能褪色與微縮，無評論數據。"
+        },
+        "function": {
+          "score": 3,
+          "comment": "高雄 12–2 月白天可穿，寒流時偏薄；無彈性。"
+        }
+      },
+      "summary": "直筒寬褲＋手繪火焰紋，個性比膠囊基本款強；腰圍 XL 剛好，但褲管偏寬、要改長 4cm 左右。深藍丹寧很襯黃偏黑膚色，但火焰圖案偏街頭，43 歲穿要只搭素色上衣才會顯得年輕而不裝年輕。",
+      "pairing": "深色素 T 或灰針織＋白球鞋，上身保持素色讓褲腳火焰紋當唯一亮點。",
+      "budget_reason": null,
+      "temps": [
+        10,
+        30
+      ]
+    },
+    {
+      "id": "cb-harion",
+      "brand": "cubox",
+      "label": "CUBOX",
+      "name": "APOSTLE-PFW-J03 \"HARION\" Ethos 立領外套（黑）",
+      "listed_at": "2026-11-19",
+      "listed_source": "商品圖 image_clips id 前 8 碼建立時間（備援；WebFetch 讀不到商品 id）",
+      "category": "outer",
+      "slot": "outer-light",
+      "url": "https://www.cubox2008.com/products/apostle-pfw-j03harionethos-stand-collar-jacket-black",
+      "image": "https://img.shoplineapp.com/media/image_clips/6afe797c39743e552e7ee7e1/original.jpg",
+      "colors": [
+        "黑",
+        "灰"
+      ],
+      "in_stock": true,
+      "gender": "men",
+      "price": {
+        "sale": 2280,
+        "original": 2280,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "100% 聚酯纖維（潑水），內裡緞面",
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": true,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": "two-way",
+        "fit_name": "寬短版立領（無肩線）"
+      },
+      "size_chart": {
+        "M": {
+          "chest": 64,
+          "hem_width": 63,
+          "length": 61,
+          "sleeve": 79
+        },
+        "L": {
+          "chest": 66,
+          "hem_width": 65,
+          "length": 63,
+          "sleeve": 81
+        },
+        "XL": {
+          "chest": 68,
+          "hem_width": 67,
+          "length": 65,
+          "sleeve": 83
+        }
+      },
+      "size_note": "無肩線，袖長自領口量；下擺兩側抽繩可收。L 衣長 63 屬短版，XL 才到 65。",
+      "model": "178cm/63kg 穿 L",
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "experts": {
+        "material": {
+          "score": 3.5,
+          "comment": "100% 聚酯潑水面料＋緞面內裡，擋風擋小雨，比棉外套好打理。"
+        },
+        "fit": {
+          "score": 2,
+          "comment": "推 L：胸 66（+4）、衣長 63（短版 <65），無肩線類連肩袖；XL 胸 68（+6）衣長 65 勉強。"
+        },
+        "build": {
+          "score": 3.5,
+          "comment": "雙頭 YKK 拉鍊、內袋拉鍊、內斜插袋，細節到位；無評論。"
+        },
+        "care": {
+          "score": 4,
+          "comment": "聚酯潑水布不易縮不起球，可機洗（官網未寫洗標）。"
+        },
+        "function": {
+          "score": 4,
+          "comment": "雙向拉鍊坐下不卡肚，潑水擋風適合高雄 12–2 月 14–22°C。"
+        }
+      },
+      "summary": "機能和雙向拉鍊很對 Robin 的需求，但寬短版＋無肩線會把上身變方、肚子處落在下擺抽繩附近，43 歲穿容易顯矮壯。黑色對黃偏黑膚色安全。只建議拉鍊敞開、下擺不收繩穿。",
+      "pairing": "敞開穿，內搭長版深色 T 或襯衫露出 3–5cm 下擺，下身直筒深色褲拉長比例。",
+      "budget_reason": null,
+      "temps": [
+        14,
+        22
+      ]
+    },
+    {
+      "id": "mo-linen",
+      "brand": "moos",
+      "label": "MOOS",
+      "name": "膠痕刺繡棉麻長袖襯衫",
+      "listed_at": "2026-10-29",
+      "listed_source": "商品圖 image_clips id 前 8 碼建立時間（備援；WebFetch 讀不到商品 id）",
+      "category": "shirt",
+      "slot": "shirt-over",
+      "url": "https://www.koreamoos.com/products/膠痕刺繡棉麻長袖襯衫",
+      "image": "https://img.shoplineapp.com/media/image_clips/6ae3098843fec20781483738/original.jpg",
+      "colors": [],
+      "in_stock": true,
+      "gender": "men",
+      "price": {
+        "sale": 990,
+        "original": 990,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "棉麻（未標比例）",
+        "weight": null,
+        "thickness": "適中",
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "寬鬆"
+      },
+      "size_chart": {
+        "M": {
+          "shoulder": 56,
+          "chest": 66,
+          "length": 78,
+          "sleeve": 60
+        },
+        "L": {
+          "shoulder": 58,
+          "chest": 68,
+          "length": 80,
+          "sleeve": 60
+        }
+      },
+      "size_note": "描述文字數字為平量（胸 66/68）。M 已全面超出目標，L 更大。顏色選項讀不到。",
+      "model": "181/66 L、180/78 L、177/72 L、174/68 M、170/62 M（皆寬鬆）",
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "experts": {
+        "material": {
+          "score": 3,
+          "comment": "棉麻、厚度適中，未標比例與磅數。"
+        },
+        "fit": {
+          "score": 2,
+          "comment": "推 M：肩 56（+5）、胸 66（+5）、衣長 78（+4），三項都在警告級；L 肩 58（+7）更大。"
+        },
+        "build": {
+          "score": 3,
+          "comment": "胸前刺繡點綴，NT$990 價位車工待實物確認，無評論。"
+        },
+        "care": {
+          "score": 2.5,
+          "comment": "棉麻易皺、可能微縮，無洗標與評論數據。"
+        },
+        "function": {
+          "score": 3,
+          "comment": "高雄 12–2 月當敞開襯衫外搭可用 18–27°C；無彈性。"
+        }
+      },
+      "summary": "超寬鬆襯衫當外搭襯衫可行，長衣長能蓋住肚子，但肩寬多 5cm 落肩感很明顯，偏韓系少年感，43 歲要配挺的直筒褲才不顯邋遢。顏色未讀到，選大地色或深色較襯膚色。",
+      "pairing": "敞開穿，內搭深色重磅 T，下身深色直筒褲或卡其褲。",
+      "budget_reason": null,
+      "temps": [
+        18,
+        27
+      ]
+    },
+    {
+      "id": "mo-harrington",
+      "brand": "moos",
+      "label": "MOOS",
+      "name": "韓系復古格紋哈靈頓外套",
+      "listed_at": "2026-10-29",
+      "listed_source": "商品圖 image_clips id 前 8 碼建立時間（備援；WebFetch 讀不到商品 id）",
+      "category": "outer",
+      "slot": "outer-light",
+      "url": "https://www.koreamoos.com/products/韓系復古格紋哈靈頓外套",
+      "image": "https://img.shoplineapp.com/media/image_clips/6ae2f577131c9adef1dfb2a3/original.jpg",
+      "colors": [
+        "深色",
+        "淺色"
+      ],
+      "in_stock": true,
+      "gender": "men",
+      "price": {
+        "sale": 1280,
+        "original": 1280,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": null,
+        "weight": null,
+        "thickness": "適中",
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "raglan": false,
+        "ribbed_hem": false,
+        "slim": false,
+        "low_rise": false,
+        "thin_soft": false,
+        "zip": null,
+        "fit_name": "寬鬆落肩"
+      },
+      "size_chart": {
+        "M": {
+          "shoulder": 56,
+          "chest": 60,
+          "length": 63,
+          "sleeve": 55
+        },
+        "L": {
+          "shoulder": 58,
+          "chest": 62,
+          "length": 65,
+          "sleeve": 55
+        }
+      },
+      "size_note": "描述文字數字（胸 60/62 為平量）。落肩設計，袖長 55 自落肩點量。M 衣長 63 屬短版。",
+      "model": "181/66 L 小寬鬆、178/74 L 小寬鬆、174/68 L 寬鬆、170/62 M",
+      "reviews": {
+        "source": "官網沒有評論",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "items": []
+      },
+      "experts": {
+        "material": {
+          "score": 2.5,
+          "comment": "細格紋、厚度適中，官網未標成分。"
+        },
+        "fit": {
+          "score": 2.5,
+          "comment": "推 L：胸 62（上限內）、衣長 65（剛及格），但肩 58（+7，警告級落肩）；拉鍊型式未標。"
+        },
+        "build": {
+          "score": 3,
+          "comment": "翻領、左胸內暗袋；無評論可驗證。"
+        },
+        "care": {
+          "score": 2.5,
+          "comment": "成分不明，無洗標與評論數據。"
+        },
+        "function": {
+          "score": 3,
+          "comment": "厚度適中，適合高雄 12–2 月 16–22°C 外搭；寒流不夠。"
+        }
+      },
+      "summary": "哈靈頓夾克屬不退流行的經典款，深色細格紋對黃偏黑膚色友善、能帶出 35 歲感；但落肩 +7cm、衣長剛好 65，肚子處容易外擴，要敞開穿。成分未標，價格便宜但品質要看實物。",
+      "pairing": "深色格紋款敞開，內搭白邊深色 T，下身深色直筒褲＋皮鞋或德訓鞋。",
+      "budget_reason": null,
+      "temps": [
+        16,
+        22
+      ]
     }
   ],
   "brand_scores": {
@@ -19766,7 +22137,7 @@
         "YOBI 抗 UV 外套",
         "CITY BOY 神褲"
       ],
-      "changes_vs_last": "第一期；10/25 第二輪補新品分類的經典挺拔上班神褲（L 號幾乎全中）、燈芯絨狩獵外套。"
+      "changes_vs_last": "官網商品頁這次全部讀不到，沿用上期資料。"
     },
     "goopimade": {
       "metrics": {
@@ -19936,7 +22307,7 @@
         "Loose Fit Tailored Trousers",
         "Vintage Distressed Fades Hoodie"
       ],
-      "changes_vs_last": "10/25 新加入；第二輪加入 9 月新品 White Collar Polo（L 號全中）。"
+      "changes_vs_last": "10/1 後沒有新品（最新一批 9/18）。"
     },
     "professor-e": {
       "metrics": {
@@ -20072,7 +22443,7 @@
         "亨利 40",
         "極厚 T"
       ],
-      "changes_vs_last": "10/25 新加入。"
+      "changes_vs_last": "近 2 個月沒有新衣（最新商品圖 2025-12-24）；極厚 T 本白下架。"
     },
     "taichi": {
       "metrics": {
@@ -20106,7 +22477,7 @@
         "HIDE",
         "庫克 COOK"
       ],
-      "changes_vs_last": "10/25 新加入。"
+      "changes_vs_last": "11 月新款 BECK（短版合身）、JAMES（無袖）都不符規則；JOBS、HIDE 原價調高到 1,180。"
     },
     "cubox": {
       "metrics": {
@@ -20242,7 +22613,7 @@
         "a-｜London 三釦長袖",
         "Horizon 重磅寬版短袖"
       ],
-      "changes_vs_last": "11/3 新加入。"
+      "changes_vs_last": "男裝 18 件沒有新款；新上架的是古著轉賣品，不列入。"
     },
     "clan": {
       "metrics": {
@@ -20276,214 +22647,269 @@
         "重磅五分袖短 T",
         "牛津紡短袖襯衫"
       ],
-      "changes_vs_last": "11/3 新加入。"
+      "changes_vs_last": "官網仍只有 7 件舊款，沒有秋冬新品。"
     }
   },
   "trends": {
     "sources": [
       {
-        "title": "Trendalytics｜Top menswear runway trends Fall/Winter 2026",
-        "url": "https://trendalytics.co/insights/the-top-10-menswear-runway-trends-fall-winter-2026"
+        "title": "Hypebeast — RIP Quiet Luxury: FW26 Wants to Be Seen（2026/3）",
+        "url": "https://hypebeast.com/2026/3/rip-quiet-luxury-fw26-runway-fall-2026-trends"
       },
       {
-        "title": "Trendalytics｜Menswear SS27 trend recap",
-        "url": "https://blog.trendalytics.co/insights/menswear-ss27-trend-recap"
+        "title": "Numéro — 11 trends spotted at the fall-winter 2026-2027 men's fashion week（2026/2）",
+        "url": "https://numero.com/en/fashion/fashion-week-en/11-trends-spotted-at-the-fall-winter-2026-2027-mens-fashion-week/"
+      },
+      {
+        "title": "Hypebeast — The SS27 Trends: What Comes After Fashion's Hottest Season Ever?（2026/7）",
+        "url": "https://hypebeast.com/2026/7/ss27-mens-trends-runway-spring-summer-2027-menswear-info"
+      },
+      {
+        "title": "FashionUnited — Between heatwave and restraint: Menswear trends from Paris（SS27，2026/7）",
+        "url": "https://fashionunited.com/news/fashion/between-heatwave-and-restraint-menswear-trends-from-paris/2026070273253"
       }
     ],
     "this_season": [
       {
-        "title": "經典針織",
-        "why": "秋冬伸展台的主角，市場討論度也最高。",
-        "how_robin": "選胸寬 57–60、下擺不收口的圓領或針織 Polo；你已經有 ECORR 米白與黑色針織 Polo，先用它們。"
+        "title": "紅色取代棕色與酒紅",
+        "detail": "FW26 的主色從前幾季的棕色、酒紅轉向正紅，大多用在外套上（Prada、Balenciaga、Amiri），而且常常只當點綴色。",
+        "how_robin": "黃偏黑膚色適合偏暗的磚紅、酒紅，不建議大面積正紅。可選一件深磚紅的重磅針織或圍巾，搭炭灰單打褶寬直筒褲和海軍藍雙向拉鍊夾克，讓紅色只在臉旁點一下。"
       },
       {
-        "title": "運動學院風（Sports Prep）",
-        "why": "Polo 衫、條紋、學院元素回到主流。",
-        "how_robin": "用窄條紋襯衫（TY 棕條紋）或針織 Polo 表現，避開大 Logo 與粗橫條。"
+        "title": "放大格紋（Tartan）回歸",
+        "detail": "Dior、AMI、Zegna 把格紋放大、加強對比，用在大衣、西裝和休閒單品上。",
+        "how_robin": "選海軍／墨綠底的中大格紋法蘭絨 Overshirt（落肩、直筒下擺），敞開穿在黑色或炭灰重磅 T 外面，下身穿素色深色寬直筒褲。全身只有一件格紋。"
       },
       {
-        "title": "經典西裝與西褲",
-        "why": "標準剪裁、雙排扣回歸。",
-        "how_robin": "不必買整套西裝：單打褶直筒西褲（GOOPi P1-S、Lativ 彈性西裝褲）＋針織就有那個味道。"
-      },
-      {
-        "title": "外套換新：皮革飛行夾克、機能風衣",
-        "why": "飛行夾克與實用風衣是秋冬重點。",
-        "how_robin": "高雄冬天短，皮衣用不到；選雙向拉鍊的輕機能夾克或防水外套，敞開穿。"
+        "title": "運動套裝與 Track Jacket 進入冬季主力",
+        "detail": "Ami、Doublet、Willy Chavarria 把 track jacket 和整套運動服當成冬天的正式穿搭。",
+        "how_robin": "選墨綠或海軍藍的雙向拉鍊 track jacket（硬挺布料、下擺不收羅紋），搭米白重磅 T 和炭灰打褶寬褲，適合高雄 16–22°C。不要穿成上下同色的整套。"
       }
     ],
     "next_season": [
       {
-        "title": "精緻學院風",
-        "why": "2027 春夏延續學院元素，做得更精緻。",
-        "how_robin": "條紋牛津、Rugby 條紋選低彩度；用 Filter017 或 Lativ 牛津襯衫就能跟上。"
+        "title": "藍橘撞色（Aquatic Blues × Orange）",
+        "detail": "SS27 用土耳其藍、天空藍搭血橙、鏽橘（Auralee、Zegna、Dries Van Noten），常出現在襯衫、針織和外套上。",
+        "how_robin": "膚色偏黃黑，避開粉嫩天藍和亮橘。可選鏽橘或焦糖橘的棉麻襯衫，敞開罩在海軍藍重磅 T 外，或穿電光藍細節的深藍襯衫配卡其寬直筒褲。"
       },
       {
-        "title": "機能遇上休閒",
-        "why": "工作褲、Ripstop 外套與輕鬆搭配。",
-        "how_robin": "選口袋少、直筒的工作褲；大側袋會讓臀腿變寬。"
+        "title": "線條極簡＋寬褲、鬆版西裝",
+        "detail": "IM Men、Celine、Dior 用單色長袖上衣配寬褲，西裝外套鬆鬆地套在敞開的襯衫外，整體輪廓簡單、有流動感。",
+        "how_robin": "這個方向最適合 Robin。黑或炭灰同色系：硬挺落肩長袖 T 配同色單打褶寬直筒褲，外加未收腰的海軍藍輕西裝外套，敞開穿。直線條能修飾肚子。"
       },
       {
-        "title": "奶油白與藍綠色",
-        "why": "奶油白搜尋量最高，藍綠色（Teal）討論度上升。",
-        "how_robin": "奶油白放在臉旁提亮膚色；藍綠選深一點的，避開灰綠。"
-      },
-      {
-        "title": "尼龍與輕機能布",
-        "why": "尼龍材質受到關注。",
-        "how_robin": "高雄夏天的外套首選輕量尼龍，順便防曬防潑水。"
+        "title": "運動外套疊在正裝上",
+        "detail": "Saint Laurent、Taakk 把機能、運動外套直接疊在襯衫西褲上，Y-3 的機能背心也是同一個方向。",
+        "how_robin": "橄欖綠或黑色的雙向拉鍊尼龍輕夾克，疊在白色牛津襯衫和炭灰打褶西褲外，適合高雄的雨季和冷氣房。"
       }
     ],
     "timeless": [
       {
-        "title": "白牛津襯衫",
-        "how_robin": "PRODESHIRT 白牛津已在路上；單穿或敞開外搭都成立。"
+        "title": "深色重磅素 T 當基底",
+        "detail": "不管哪一季，乾淨的單色上衣加寬褲都是極簡輪廓的核心（SS27 的 IM Men、Celine 也是這樣），也是膠囊衣櫥的基本盤。",
+        "how_robin": "黑、海軍藍、炭灰、橄欖綠的 250g 以上重磅 T（肩 48–51、胸 57–60、微落肩直筒），單穿或當內搭。白色只當內搭的白邊露出。"
       },
       {
-        "title": "深色直筒牛仔",
-        "how_robin": "褲長修到 100–102、褲口 21–23，比任何潮流都顯年輕。"
+        "title": "海軍藍／炭灰外套與大衣",
+        "detail": "FW26 也提到「長版素色大衣」和經典輪廓回歸（Numéro），深色素面外套不會退流行。",
+        "how_robin": "海軍藍雙向拉鍊夾克，或炭灰羊毛混紡直筒大衣（不收腰），搭米白針織，適合 16°C 以下。"
       },
       {
-        "title": "海軍藍／深色針織",
-        "how_robin": "深色針織＋白 T 露邊，是 35 歲感最省力的組合。"
-      },
-      {
-        "title": "卡其單打褶褲",
-        "how_robin": "西料畫家長褲、Officer Pants 都屬這類，配什麼上衣都成立。"
+        "title": "單打褶微寬直筒褲",
+        "detail": "從 FW26 到 SS27，伸展台都是寬褲、寬鬆西裝這種比例，打褶西褲是穩定的基本款。",
+        "how_robin": "33/34 腰 Short、前襠 30–32 的單打褶寬直筒褲，備炭灰、卡其、黑三色，搭任何上衣都不會顯肚子。"
       }
     ],
     "unfavorable": [
       {
-        "title": "超寬肩 Oversize 與 Boxy 短版",
-        "why": "本期很多候選（plain-me P04、GOOPi 外套）都是這種版型。",
-        "how_robin": "肩寬超過 51cm 會垮、短版會停在肚子最寬處；尺寸表先看肩寬與衣長。"
+        "title": "Micro Jacket／短版貼身外套",
+        "detail": "SS27 的短版貼身外套（Celine、Prada、Junya 的 micro peacoat、短丹寧夾克），衣長很短又合身。",
+        "how_robin": "衣長會停在肚子最寬的地方，又是收身版型，等於把肚子框出來。改穿衣長 68–71、下擺不收口的 Overshirt 或雙向拉鍊夾克。"
       },
       {
-        "title": "薄透與蕾絲的浪漫風",
-        "why": "2027 春夏伸展台的方向之一。",
-        "how_robin": "薄透布料會顯肚，跳過。"
+        "title": "透膚、緞面亮料上衣",
+        "detail": "SS27 的透膚襯衫、西裝（Dior、Kiko Kostadinov）和緞面亮料（Celine、Willy Chavarria）。",
+        "how_robin": "薄透、軟垂的布料會貼在肚子上、反光，在高雄濕熱天氣還容易透汗，也違反「薄軟布」和薄透排雷規則。夏天改穿硬挺的棉麻或泡泡紗襯衫，顏色選鐵灰或橄欖綠。"
       },
       {
-        "title": "低腰大垮褲",
-        "why": "街頭品牌仍很多 Baggy 款。",
-        "how_robin": "選中腰、微寬直筒；褲口超過 25cm 就太拖。"
-      },
-      {
-        "title": "加長褲襠的錐形神褲",
-        "why": "舒適但會讓下半身變短。",
-        "how_robin": "前襠超過 32cm 就跳過；已有的修身褲配長版上衣。"
+        "title": "全身皮革、緊身搖滾風與冬季百慕達短褲",
+        "detail": "FW26 的皮革套裝、Rock-dandy 的窄版剪裁、合身牛仔褲，還有冬天穿的及膝寬短褲（Numéro）。",
+        "how_robin": "在高雄全身穿皮革太熱，窄版又會凸顯腰腹，違反 Slim 褲禁令；及膝寬短褲加上光腿會切斷比例，讓 43 歲的人看起來更顯老。皮革只用在鞋或皮帶上，褲子維持打褶寬直筒。"
       }
     ]
   },
   "discounts": {
-    "updated": "2026-11-03",
+    "updated": "2026-11-30",
     "events": [
       {
-        "name": "蝦皮 11.11",
+        "name": "蝦皮 12.12 狂歡生日慶",
         "brand": "plain-me（蝦皮 plainme 館）、CLAN（蝦皮賣場）等",
-        "start": "2026-10-11",
-        "end": "2026-11-13",
-        "peak": "2026-11-11",
-        "detail": "滿 NT$1,000 折 NT$300 券、指定卡回饋；11/11 全站免運。",
-        "source": "https://shopee.tw/blog/11-11-sale/",
+        "start": "2026-11-26",
+        "end": "2026-12-14",
+        "peak": "2026-12-12",
+        "detail": "已開跑。生日賓果 11/26–12/9 連線可得 12/12 限用全站 999 元券；「全站 12 折」券（低消 1,000、最高折 880）12/7–12/14 限時開搶，12/12 是主檔日。2026 免運門檻與信用卡回饋未公布。",
+        "source": "https://www.cdns.com.tw/articles/1497275",
         "calendar": true
       },
       {
-        "name": "MOOS 11 月免運與包色",
-        "brand": "MOOS",
-        "start": null,
-        "end": "2026-11-06",
-        "detail": "全店滿 NT$1,500 免運（11/6 10:00 截止）；限時包色專區任選 2 件 NT$888／NT$999。",
-        "source": "https://www.koreamoos.com/categories/sale",
+        "name": "Yahoo 購物 雙 12 年末購物節",
+        "brand": "Yahoo 購物中心（Lativ 等品牌館）",
+        "start": "2026-12-01",
+        "end": "2026-12-13",
+        "detail": "12/1 開跑；聯名卡最高 18% 回饋，12/2–12/6 單日滿 2,000 登記送 150 購物金。",
+        "source": "https://tw.news.yahoo.com/yahoo-%E8%B3%BC%E7%89%A9%E9%9B%99-12-%E6%AA%94%E6%9C%9F%E5%84%AA%E6%83%A0%E4%BE%86%E8%A5%B2-%E5%88%B7%E5%8D%A1%E6%9C%80%E9%AB%98%E5%9B%9E%E9%A5%8B-061333216.html",
         "calendar": false
       },
       {
-        "name": "TRANZEND AW26 新品 88 折",
-        "brand": "TRANZEND",
-        "start": "2026-10-23",
-        "end": null,
-        "detail": "AW26 雪季與 Base layer 新品官網 88 折（例：Base layer NT$3,280 → 2,886）；高爾夫長袖 Polo 不在折扣內。",
-        "source": "https://tranzend.co/collections/all",
+        "name": "PChome 24h 1212 年終盛典",
+        "brand": "PChome 24h",
+        "start": "2026-11-27",
+        "end": "2026-12-14",
+        "detail": "12/1–12/12 登記 P 幣回饋；12/10–12/12 神券滿 8,000 最高折 1,212。",
+        "source": "https://www.newspie.com.tw/pchome-24h-1212-20261127/",
         "calendar": false
       },
       {
-        "name": "C.L.A.P Sale 區",
-        "brand": "C.L.A.P",
-        "start": null,
-        "end": null,
-        "detail": "舊款約 7 折（London 三釦長袖 NT$1,880 → 1,280）。",
-        "source": "https://www.claptw.com/categories/specialoffer",
-        "calendar": false
-      },
-      {
-        "name": "plain-me 秋冬限時優惠",
-        "brand": "plain-me",
+        "name": "momo 雙 12（2026 未公布）",
+        "brand": "momo",
         "start": null,
         "end": null,
-        "detail": "指定商品任 2 件 NT$3,280、第二件加購價；會員價 95 折。",
-        "source": "https://www.plain-me.com/men/products/clothes/",
+        "detail": "2026 年日期未公布；2025 年是 12/1 開跑，以回饋為主、沒有滿額券。",
+        "source": "https://corp.momo.com.tw/news/news_page/1641",
         "calendar": false
       },
       {
-        "name": "WHITEROCK 舊款 8 折",
-        "brand": "WISDOM",
-        "start": null,
-        "end": null,
-        "detail": "25AW、26SS 款多數 8 折（例：3 LAYER SHELL JACKET NT$8,640）。",
-        "source": "https://www.whiterock2008.com.tw/collections/wisdom",
+        "name": "MUSINSA 韓國站 무진장 겨울 블프",
+        "brand": "MUSINSA（韓國站）",
+        "start": "2026-11-22",
+        "end": "2026-12-02",
+        "detail": "韓國站冬季黑五，倒數券最高 30%；Global 站是否參加未確認。",
+        "source": "https://www.etnews.com/20261120000177",
         "calendar": false
       },
       {
-        "name": "JERSCY 重磅系列與套裝",
+        "name": "JERSCY 冬季暖身＋黑五",
         "brand": "JERSCY",
         "start": null,
-        "end": null,
-        "detail": "秋季新品任 2 件折 NT$100、3 件折 NT$200；全館滿 NT$999 免運；重磅系列 NT$690 起；輕鬆西裝套裝成套 NT$2,980。",
-        "source": "https://www.jerscy.com.tw/",
+        "end": "2026-12-10",
+        "detail": "全館滿 2,000 折 200（至 12/10）；黑五每滿 1,500 折 100、最高折 300；發熱衣 2 件 999。",
+        "source": "https://www.jerscy.com.tw/categories/main-campaign",
         "calendar": false
       },
       {
-        "name": "Mr. Henley 男士系列 8 折",
-        "brand": "Mr. Henley",
-        "start": null,
-        "end": null,
-        "detail": "亨利衫、極厚 T 多在 8 折（例：舒適版長袖亨利衫 NT$624）。",
-        "source": "https://www.henley.com.tw/",
-        "calendar": false
-      },
-      {
-        "name": "PROJEXT 季末與新品",
+        "name": "PROJEXT 秋冬新品 11% OFF",
         "brand": "PROJEXT",
         "start": null,
-        "end": null,
-        "detail": "26AW 新品上市，秋冬新品 9 折起；全館滿 2 件再折 NT$100；滿 NT$1,500 免運。",
+        "end": "2026-12-01",
+        "detail": "26AW 89 折起，兩件再折 100；滿 3,600 折 150、滿 4,500 折 250（至 12/1）。",
         "source": "https://tw.projextco.com/categories/men",
         "calendar": false
       },
       {
-        "name": "YANGI 夏季款折扣",
-        "brand": "YANGI",
-        "start": null,
-        "end": null,
-        "detail": "部分夏季款約 8 折（例：Loose Fit Tailored Trousers NT$4,940、Knit Polo NT$3,100）。",
-        "source": "https://www.yangiofficial.com/products",
+        "name": "TAICHI 黑色星期五",
+        "brand": "TAICHI",
+        "start": "2026-11-26",
+        "end": "2026-11-30",
+        "detail": "全館 66–84 折，今天最後一天。",
+        "source": "https://www.taichi-t.com",
         "calendar": false
       },
       {
-        "name": "CUBOX 指定商品 5 折起",
+        "name": "Filter017 A.M.C. 秋冬預購早鳥 9 折",
+        "brand": "Filter017",
+        "start": null,
+        "end": "2027-01-03",
+        "detail": "A.M.C. 秋冬新品預購 9 折（1/15 出貨）；全店滿 3,300 送 2027 桌曆；指定分類滿 5,000 免運。",
+        "source": "https://www.crealivedept.com/categories/filter017",
+        "calendar": false
+      },
+      {
+        "name": "plain-me 新品分類部分 6 折",
+        "brand": "plain-me",
+        "start": null,
+        "end": null,
+        "detail": "新品分類部分品項 40–43% OFF，其餘會員價約 95 折。",
+        "source": "https://www.plain-me.com/men/products/new/new-clothes",
+        "calendar": false
+      },
+      {
+        "name": "WHITEROCK 舊季 8 折",
+        "brand": "WISDOM",
+        "start": null,
+        "end": null,
+        "detail": "25AW、26SS 8 折（3 LAYER SHELL 10,800→8,640）；26AW 新品原價。",
+        "source": "https://www.whiterock2008.com.tw/collections/wisdom",
+        "calendar": false
+      },
+      {
+        "name": "Lativ 任選與零碼",
+        "brand": "Lativ",
+        "start": null,
+        "end": null,
+        "detail": "新品任選 590 起、任 2 件省 200、零碼 5 折；App 超取滿 680 免運。",
+        "source": "https://www.lativ.com.tw/onsale/26FW/MEN",
+        "calendar": false
+      },
+      {
+        "name": "Mr. Henley 全館 69 折起",
+        "brand": "Mr. Henley",
+        "start": null,
+        "end": null,
+        "detail": "全館最低 69 折（舒適版長袖亨利衫 NT$599）；滿 2,026 免運。",
+        "source": "https://www.henley.com.tw",
+        "calendar": false
+      },
+      {
+        "name": "YANGI Off Season Sale",
+        "brand": "YANGI",
+        "start": null,
+        "end": null,
+        "detail": "過季款約 8 折。",
+        "source": "https://www.yangiofficial.com/categories/off-season-sale",
+        "calendar": false
+      },
+      {
+        "name": "CUBOX 第二件 8 折",
         "brand": "CUBOX",
         "start": null,
         "end": null,
-        "detail": "指定商品單件 5 折起（多為舊款）。",
+        "detail": "指定商品第二件 8 折、單件 5 折起、日常系列 2 件以上每件 1,200。",
         "source": "https://www.cubox2008.com/products",
         "calendar": false
       },
       {
-        "name": "雙 12（預估）",
+        "name": "MOOS 包色專區",
+        "brand": "MOOS",
+        "start": null,
+        "end": null,
+        "detail": "任選 2 件 888／999（竹節棉亨利領在 999 區）；11 月滿 1,500 免運到 11/30。",
+        "source": "https://www.koreamoos.com/categories/sale",
+        "calendar": false
+      },
+      {
+        "name": "C.L.A.P 任選三件 5 折",
+        "brand": "C.L.A.P",
+        "start": null,
+        "end": null,
+        "detail": "指定商品任選 3 件 5 折；London 三釦長袖 1,880→1,280。",
+        "source": "https://www.claptw.com/promotions/6aa2577d1d432f00156203d8",
+        "calendar": false
+      },
+      {
+        "name": "TRANZEND Alpine 95 折",
+        "brand": "TRANZEND",
+        "start": null,
+        "end": null,
+        "detail": "早鳥 9 折已於 11/29 結束；Alpine 雪季系列折扣碼 Alpine5% 95 折。",
+        "source": "https://tranzend.co/collections/alpine",
+        "calendar": false
+      },
+      {
+        "name": "雙 12",
         "brand": "各品牌",
         "start": "2026-12-12",
         "end": "2026-12-12",
-        "detail": "距今 39 天；各品牌雙 12 檔期還沒公布，11/15 那期再確認細節。",
+        "detail": "各平台雙 12 主檔日；品牌官網雙 12 活動多在 12/8 前後公布。",
         "source": null,
         "calendar": true
       }
@@ -20498,6 +22924,16 @@
         "brand": "Filter017",
         "detail": "滿 NT$5,000 本島免運。",
         "source": "https://www.crealivedept.com/categories/filter017"
+      },
+      {
+        "brand": "JERSCY",
+        "detail": "會員 92 折＋3% 購物金；LINE 新會員 NT$100（需登入，未驗證）。",
+        "source": "https://www.jerscy.com.tw"
+      },
+      {
+        "brand": "TAICHI",
+        "detail": "LINE 好友 NT$50 折扣碼、新會員 NT$100 購物金。",
+        "source": "https://www.taichi-t.com/coupon_center"
       }
     ]
   },
@@ -20705,34 +23141,39 @@
   },
   "self_review": [
     {
-      "area": "品牌",
-      "finding": "Robin 11/3 指定新增 MONS、CLAN、TRANZEND；MONS 找不到對應的男裝品牌，Robin 改為去除 MONS、加入 MOOS 與 C.L.A.P。",
-      "change": "CLAN（clan.com.tw）、TRANZEND（tranzend.co）、MOOS（koreamoos.com）、C.L.A.P（claptw.com）寫進 config/brands.json，四家都確認有官網，標 verified。品牌數 16 → 20（其中 verified 16）。"
+      "area": "執行時間",
+      "finding": "本次在 11/30 觸發（不是 15 日），月份仍是 2026-11，覆寫 11/3 加跑的結果；未來 3 個月仍是 12–2 月。",
+      "change": "沿用 2026-11 候選檔，重新確認價格與庫存並補 11 月新品；run-log 另記一筆。"
     },
     {
-      "area": "資料來源",
-      "finding": "CLAN 新品主要在蝦皮，蝦皮店要登入才能看；官網商品頁按鈕是「請聯絡我們」。",
-      "change": "只分析官網 7 件（全是 2026-04 上架）；不登入蝦皮。brands.json 註明，網站品牌頁會顯示。"
+      "area": "上月待改進",
+      "finding": "CLAN 新品在蝦皮要登入、C.L.A.P 近 2 個月沒有新品、MOOS／TRANZEND 沒有評論。",
+      "change": "再確認：CLAN 官網仍只有 7 件舊款、C.L.A.P 新上架的是古著轉賣品（不列入）；MOOS、TRANZEND 仍無評論，維持「到貨確認」。不登入蝦皮。"
     },
     {
-      "area": "上架日",
-      "finding": "TRANZEND 是 Shopify。",
-      "change": "用 /products.json 的 published_at 判斷上架日，新品是 9/24 高爾夫長袖 Polo 與 10/23 AW26 雪季系列；女款、配件、雪褲不列入。"
+      "area": "抓取方式",
+      "finding": "這次在雲端執行，沒有 Robin 電腦的內建瀏覽器；工作區 shell 對品牌網站的連線也被代理擋下。",
+      "change": "全部改用 WebFetch。影響：Lativ 尺寸表與評論、JERSCY／PROJEXT 的圖片尺寸表、Shopline 各尺寸庫存都讀不到；新候選尺寸表留空（網站顯示到貨試穿為準），庫存讀不到的保留上期狀態並寫 stock_note。"
     },
     {
-      "area": "尺寸表",
-      "finding": "C.L.A.P 尺寸表與試穿報告都是商品描述裡的圖片；MOOS 寫在描述文字裡、胸圍標成「胸圍」但其實是平量（開襟針織則是一圈）。",
-      "change": "C.L.A.P 圖片逐張判讀；MOOS 依數字大小判斷平量或一圈，開襟針織胸圍 118、下擺 95 換算成平量 59／47.5，觸發收口下擺警告。"
+      "area": "資料品質",
+      "finding": "GOOPi Artemis 尺寸表把 FIT（合身版）與 BOX（短版）兩種版型和 Size 1/2/3 混在同一表，會讓尺寸 A 誤挑。",
+      "change": "只保留 Size 1/2/3，另外兩版寫進 size_note。"
     },
     {
-      "area": "季節",
-      "finding": "這次是 11/3 加跑，climate_horizon 依執行日取「之後 3 個月」＝12 月–2 月。",
-      "change": "照規則執行，不另外改；11/15 定期分析也是同一個範圍。夏季短 T 因此多半只對到 1 個月。"
+      "area": "尺寸推估",
+      "finding": "Lativ 三件新品的 size_fallback 只是依 Robin 基準推估，沒有官方實穿者或版型依據，違反 PLAYBOOK 6.2「沒有依據就不寫」。",
+      "change": "拿掉 size_fallback；Lativ 74282 法蘭絨襯衫商品號早於 9 月款，判定舊款回架，不標新品。"
     },
     {
       "area": "購買紀錄",
-      "finding": "Gmail 10/25 之後沒有新的訂單確認信，只有 10/24 兩筆 MUSINSA 訂單的出貨通知。",
-      "change": "data/orders.json 不變。"
+      "finding": "MUSINSA 10/24 兩張訂單：PRODESHIRT D-300 牛津襯衫 11/3 退款；其餘 11 件 11/2–11/5 出貨、11/7–11/11 發放購物點數。",
+      "change": "orders.json：D-300 改 refunded，其餘 11 件改 delivered（加 status_note）。11/3 之後沒有新服飾訂單。"
+    },
+    {
+      "area": "價格與庫存",
+      "finding": "WISDOM 長袖半門襟 L 售完（只剩 M）、Mr. Henley 極厚 T 商品頁下架；JERSCY 美麗諾、打褶褲折扣結束；TAICHI 原價調高。",
+      "change": "兩件設 in_stock=false（自動列剔除）；18 件更新價格。"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
- "updated": "2026-10-25",
+ "updated": "2026-11-30",
  "source_note": "從 Gmail 訂單信匯入（MUSINSA Global、plain-me 官網、蝦皮 plainme 賣場）。不寫訂單編號、收件人、地址、電話。measurements 為該尺寸的官方實測平量（cm，MUSINSA 從商品實測尺寸 API 取得），沒有就留 null，到貨後可再量。image 是商品圖網址（訂單信或官網）。",
  "items": [
   {
    "id": "o-20261024-01",
    "date": "2026-10-24",
    "shop": "MUSINSA Global",
-   "status": "ordered",
+   "status": "delivered",
    "brand": "BESLOW",
    "name": "[ORIGINALS] Comfy Single Pleated Selvage Denim Pants",
    "color": "Indigo",
@@ -32,13 +32,14 @@
    "verdict": "styling",
    "verdict_reason": "官方實測 32 號腰平量 43.5cm，在 42–44 範圍內，不用換大一號。褲長 107cm 要修到 101–103；前襠 34.3cm 比範圍深 2.3cm，單打褶會稍垂，上衣放外面蓋住。",
    "image": "https://image.msscdn.net/images/goods_img/20210122/1759490/1759490_17286235200959_500.jpg",
-   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量"
+   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量",
+   "status_note": "11/2–11/5 出貨並由 DPEX 送抵台灣，11/7–11/11 MUSINSA 發放購物點數（購買確認），判定已到貨。"
   },
   {
    "id": "o-20261024-02",
    "date": "2026-10-24",
    "shop": "MUSINSA Global",
-   "status": "ordered",
+   "status": "delivered",
    "brand": "ESPIONAGE",
    "name": "Wide Officer Pants",
    "color": "Beige",
@@ -64,13 +65,14 @@
    "verdict": "ok",
    "verdict_reason": "官方實測 M 號褲長 102、腰 42、大腿 35、前襠 30、褲口 22，五項都在範圍內，直接穿。",
    "image": "https://image.msscdn.net/images/goods_img/20210824/2084435/2084435_1_500.jpg",
-   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量"
+   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量",
+   "status_note": "11/2–11/5 出貨並由 DPEX 送抵台灣，11/7–11/11 MUSINSA 發放購物點數（購買確認），判定已到貨。"
   },
   {
    "id": "o-20261024-03",
    "date": "2026-10-24",
    "shop": "MUSINSA Global",
-   "status": "ordered",
+   "status": "refunded",
    "brand": "PRODESHIRT",
    "name": "[Regular] D-300 Oxford Shirt",
    "color": "White",
@@ -95,13 +97,14 @@
    "verdict": "styling",
    "verdict_reason": "官方實測 L(50) 肩 49.5、胸 57.5 都對，但衣長 77.5 比範圍長 3.5cm：敞開當外搭，或紮進褲子。",
    "image": "https://image.msscdn.net/images/goods_img/20220110/2299263/2299263_1_500.jpg",
-   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量"
+   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量",
+   "status_note": "2026-11-03 MUSINSA 退款確認信（退款 NT$3,238）。"
   },
   {
    "id": "o-20261024-04",
    "date": "2026-10-24",
    "shop": "MUSINSA Global",
-   "status": "ordered",
+   "status": "delivered",
    "brand": "MUSINSA STANDARD",
    "name": "[City Workers] Tapered Cotton Pants",
    "color": "Navy",
@@ -127,13 +130,14 @@
    "verdict": "ok",
    "verdict_reason": "官方實測 33 號腰 43.75、大腿 34.6、前襠 31.5、褲口 22.5、褲長 103，全部在範圍內；錐形但褲口不窄，直接穿。",
    "image": "https://image.msscdn.net/images/goods_img/20240620/4210127/4210127_17242005983720_500.jpg",
-   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量"
+   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量",
+   "status_note": "11/2–11/5 出貨並由 DPEX 送抵台灣，11/7–11/11 MUSINSA 發放購物點數（購買確認），判定已到貨。"
   },
   {
    "id": "o-20261024-05",
    "date": "2026-10-24",
    "shop": "MUSINSA Global",
-   "status": "ordered",
+   "status": "delivered",
    "brand": "ESPIONAGE",
    "name": "Selvedge Relaxed Denim Pants",
    "color": "Dark Indigo",
@@ -159,13 +163,14 @@
    "verdict": "ok",
    "verdict_reason": "官方實測 L 號腰 42、前襠 31 對；大腿 37（多 1.5）、褲口 25（多 2）、褲長 104（多 1），寬直筒可接受，褲長可修 1–2cm。",
    "image": "https://image.msscdn.net/images/goods_img/20240903/4398163/4398163_17254995675022_500.jpg",
-   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量"
+   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量",
+   "status_note": "11/2–11/5 出貨並由 DPEX 送抵台灣，11/7–11/11 MUSINSA 發放購物點數（購買確認），判定已到貨。"
   },
   {
    "id": "o-20261024-06",
    "date": "2026-10-24",
    "shop": "MUSINSA Global",
-   "status": "ordered",
+   "status": "delivered",
    "brand": "INSILENCE",
    "name": "[2 PACK] Supima Cotton Premium T-Shirt",
    "color": "Black ×2",
@@ -191,13 +196,14 @@
    "verdict": "ok",
    "verdict_reason": "官方實測 M 號衣長 69.5、胸 59 對，肩 52 只多 1cm，直接穿。",
    "image": "https://image.msscdn.net/images/goods_img/20230404/3206068/3206068_17750203068431_500.jpg",
-   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量"
+   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量",
+   "status_note": "11/2–11/5 出貨並由 DPEX 送抵台灣，11/7–11/11 MUSINSA 發放購物點數（購買確認），判定已到貨。"
   },
   {
    "id": "o-20261024-07",
    "date": "2026-10-24",
    "shop": "MUSINSA Global",
-   "status": "ordered",
+   "status": "delivered",
    "brand": "MUSINSA STANDARD",
    "name": "Wool Blend Oversized Short Balmacaan Coat",
    "color": "Black",
@@ -223,13 +229,14 @@
    "verdict": "styling",
    "verdict_reason": "官方實測 L 號胸寬 65（比外套範圍多 3）、衣長 65 偏短、連肩剪裁：一定敞開穿，裡面放長版上衣。",
    "image": "https://image.msscdn.net/images/goods_img/20230712/3405547/3405547_16964760456668_500.jpg",
-   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量"
+   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量",
+   "status_note": "11/2–11/5 出貨並由 DPEX 送抵台灣，11/7–11/11 MUSINSA 發放購物點數（購買確認），判定已到貨。"
   },
   {
    "id": "o-20261024-08",
    "date": "2026-10-24",
    "shop": "MUSINSA Global",
-   "status": "ordered",
+   "status": "delivered",
    "brand": "ECORR",
    "name": "Merino Wool 100 Basic Crew Neck Knit",
    "color": "Ivory",
@@ -255,13 +262,14 @@
    "verdict": "styling",
    "verdict_reason": "官方實測 2(L) 肩 50、胸 57、衣長 69 都對，但下擺 44 比胸寬小 13cm（羅紋收口）：下擺往上推鬆，或內搭比它長的 T。",
    "image": "https://image.msscdn.net/images/goods_img/20240909/4419402/4419402_17895205301113_500.jpg",
-   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量"
+   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量",
+   "status_note": "11/2–11/5 出貨並由 DPEX 送抵台灣，11/7–11/11 MUSINSA 發放購物點數（購買確認），判定已到貨。"
   },
   {
    "id": "o-20261024-09",
    "date": "2026-10-24",
    "shop": "MUSINSA Global",
-   "status": "ordered",
+   "status": "delivered",
    "brand": "ESPIONAGE",
    "name": "Type 1 Selvedge Denim Trucker Jacket",
    "color": "Dark Indigo",
@@ -286,13 +294,14 @@
    "verdict": "styling",
    "verdict_reason": "官方實測 L 號肩 55（多 4）、胸 63（多 1）、衣長 65：短版寬肩，一定敞開，配直筒褲。",
    "image": "https://image.msscdn.net/images/goods_img/20250814/5327171/5327171_17563639027276_500.jpg",
-   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量"
+   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量",
+   "status_note": "11/2–11/5 出貨並由 DPEX 送抵台灣，11/7–11/11 MUSINSA 發放購物點數（購買確認），判定已到貨。"
   },
   {
    "id": "o-20261024-10",
    "date": "2026-10-24",
    "shop": "MUSINSA Global",
-   "status": "ordered",
+   "status": "delivered",
    "brand": "TY",
    "name": "All Day Stripe Shirt",
    "color": "Brown",
@@ -317,13 +326,14 @@
    "verdict": "styling",
    "verdict_reason": "官方實測 L 號胸 64.5（多 3.5）、衣長 76（多 2）、肩 51 剛好：寬鬆款，當外搭敞開或下擺放外面。",
    "image": "https://image.msscdn.net/images/goods_img/20250903/5396110/5396110_17691493642605_500.jpg",
-   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量"
+   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量",
+   "status_note": "11/2–11/5 出貨並由 DPEX 送抵台灣，11/7–11/11 MUSINSA 發放購物點數（購買確認），判定已到貨。"
   },
   {
    "id": "o-20261024-11",
    "date": "2026-10-24",
    "shop": "MUSINSA Global",
-   "status": "ordered",
+   "status": "delivered",
    "brand": "MUSINSA STANDARD",
    "name": "Washable Supima Cotton Henley Neck Knit",
    "color": "Medium Gray",
@@ -348,13 +358,14 @@
    "verdict": "ok",
    "verdict_reason": "官方實測 L 號衣長 69、肩 49、胸 58，三項都在範圍內，直接穿。",
    "image": "https://image.msscdn.net/images/goods_img/20251029/5662175/5662175_17682913181289_500.jpg",
-   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量"
+   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量",
+   "status_note": "11/2–11/5 出貨並由 DPEX 送抵台灣，11/7–11/11 MUSINSA 發放購物點數（購買確認），判定已到貨。"
   },
   {
    "id": "o-20261024-12",
    "date": "2026-10-24",
    "shop": "MUSINSA Global",
-   "status": "ordered",
+   "status": "delivered",
    "brand": "MUSINSA STANDARD",
    "name": "Washable Supima Cotton Long Sleeve Knitted Polo Shirt",
    "color": "Black",
@@ -380,7 +391,8 @@
    "verdict": "styling",
    "verdict_reason": "官方實測 L 號肩 49、胸 58、衣長 69 都對，但下擺 46 比胸寬小 12cm（羅紋收口）：不要拉低卡在肚子最寬處，往上推鬆穿。",
    "image": "https://image.msscdn.net/images/goods_img/20251029/5662177/5662177_17682917703829_500.jpg",
-   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量"
+   "measurements_source": "MUSINSA 官方實測（goods-detail actual-size），到貨後可再量",
+   "status_note": "11/2–11/5 出貨並由 DPEX 送抵台灣，11/7–11/11 MUSINSA 發放購物點數（購買確認），判定已到貨。"
   },
   {
    "id": "o-20250331-01",

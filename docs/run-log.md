@@ -2,6 +2,31 @@
 
 最新的在最上面。每次執行在這裡加一筆：日期、模型、數量、自我審查改了什麼、待改進。
 
+## 2026-11-30　排程執行（雲端，無內建瀏覽器）
+
+- 模型：claude-opus-5-5
+- 執行日 11/30，月份仍是 2026-11（覆寫 11/3 加跑）；未來 3 個月 12–2 月。
+- 結果：候選 95（新增 25 件 10–11 月新品）、入選 84、剔除 11（新增 WISDOM 半門襟 L 售完、Mr. Henley 極厚 T 下架、Professor.Ę 三件新品超預算 > 100%）。
+- 前三名不變：GOOPi P1-S 黑褲 2 號、JERSCY 長袖超級重磅 TEE L、JERSCY 厚磅紋理長袖 Polo L。11 月新品最高：JERSCY 純棉內刷絨襯衫外套 #10、雙面羊毛襯衫外套 #12。
+- 購買紀錄：MUSINSA D-300 牛津襯衫 11/3 退款；其餘 11 件已到貨（出貨＋DPEX 抵台＋購物點數）。11/3 後無新服飾訂單。清單 Issue：無。
+- 折扣：蝦皮 12.12（11/26–12/14）進行中、Yahoo 雙 12 12/1 開跑、JERSCY 滿 2,000 折 200 到 12/10；新建日曆「[Ccloth] 蝦皮 12.12 全站 12 折券開搶」（12/7）。
+- 潮流：換成 FW26／SS27 四個來源（Hypebeast ×2、Numéro、FashionUnited）。
+
+### 自我審查
+
+- 工作區 shell 連品牌網站被代理擋、沒有內建瀏覽器 → 全部改 WebFetch；庫存讀不到的保留上期狀態並寫 `stock_note`。
+- GOOPi Artemis 尺寸表混了 FIT／BOX 兩種版型，只留 Size 1/2/3。
+- Lativ 新品原本寫了沒有依據的 size_fallback，依 PLAYBOOK 拿掉；74282 法蘭絨判定舊款回架。
+- TRANZEND Base layer 折扣結束、超預算 9%，補 budget_reason。
+
+### 待改進
+
+- plain-me 商品頁 WebFetch 全部失敗，價格與庫存沿用上期；下次有內建瀏覽器時重抓，或改讀蝦皮 plainme 館公開頁。
+- 新品尺寸表（JERSCY、PROJEXT 圖片；Lativ 彈窗）都沒讀到，10 件新候選只能「到貨試穿為準」。排程時讓電腦與 Claude 桌面 App 保持開著，才能用內建瀏覽器。
+- Shopline 逐尺寸庫存沒讀到（頁面是未渲染模板）；可改用 `shopline_new.js` 在瀏覽器裡讀。
+- 雙向拉鍊輕夾克仍沒有合格款。
+- 2027 年 1 月要更新 `rules.json → climate.recent`。
+
 ## 2026-11-03　加跑：新增 CLAN、TRANZEND、MOOS、C.L.A.P
 
 - 模型：claude-opus-5-5
