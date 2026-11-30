@@ -1,8 +1,8 @@
 {
   "month": "2026-11",
-  "generated_at": "2026-11-30T18:51+08:00",
+  "generated_at": "2026-12-01T07:57+08:00",
   "model": "claude-opus-5-5",
-  "summary": "11/30 重跑：候選 95 件（新增 25 件 10–11 月新品）、入選 84、剔除 11。前三名仍是 GOOPi P1-S 黑褲 Size 2、JERSCY 長袖超級重磅 TEE L、JERSCY 厚磅紋理長袖 Polo L；11 月新品最高是 JERSCY 純棉內刷絨襯衫外套（11/11，NT$1,880，#10）與雙面羊毛襯衫外套（11/23，#12），但尺寸表是圖片、這次讀不到，要到貨試穿。Filter017 A.M.C. 長袖 T 三款 M 號幾乎全中，但要預購到 1/15 才出貨。衣櫥仍缺合格的雙向拉鍊輕夾克（CUBOX HARION 有雙向 YKK，但 L 衣長 63 偏短）。這次在雲端執行，沒有內建瀏覽器：Lativ 尺寸與評論、各 Shopline 品牌逐尺寸庫存與圖片尺寸表都沒讀到；plain-me 商品頁全部讀不到，價格沿用上期。",
+  "summary": "11/30 重跑：候選 95 件（新增 25 件 10–11 月新品）、入選 84、剔除 11。前三名仍是 GOOPi P1-S 黑褲 Size 2、JERSCY 長袖超級重磅 TEE L、JERSCY 厚磅紋理長袖 Polo L；11 月新品最高是 JERSCY 純棉內刷絨襯衫外套（11/11，NT$1,880，#10）與雙面羊毛襯衫外套（11/23，#12），但尺寸表是圖片、這次讀不到，要到貨試穿。Filter017 A.M.C. 長袖 T 三款 M 號幾乎全中，但要預購到 1/15 才出貨。衣櫥仍缺合格的雙向拉鍊輕夾克（CUBOX HARION 有雙向 YKK，但 L 衣長 63 偏短）。這次在雲端執行，沒有內建瀏覽器：Lativ 尺寸與評論、各 Shopline 品牌逐尺寸庫存與圖片尺寸表都沒讀到；plain-me 商品頁全部讀不到，價格沿用上期。 12/1 加入 Levi's：5 件入選，505 Performance Warm 標準直筒黑色牛仔褲版型最接近你要的直筒（要改褲長約 10cm、超預算 53%，等新品 2 件 8 折）；經典長袖 Tee 黑色最安全。半拉鍊大學 T、哈靈頓、飛行夾克都是羅紋或鬆緊下擺。Levi's 官網沒有成衣尺寸表，尺寸都要到門市試穿。",
   "fx": {
     "date": "2026-11-30",
     "rates": {
@@ -12,11 +12,11 @@
     "source": "https://wise.com/gb/currency-converter/usd-to-twd-rate"
   },
   "counts": {
-    "candidates": 95,
-    "picked": 84,
+    "candidates": 100,
+    "picked": 89,
     "excluded": 11,
-    "new": 41,
-    "season_ok": 76
+    "new": 44,
+    "season_ok": 81
   },
   "climate": {
     "from": "2026-11-30",
@@ -6268,6 +6268,180 @@
       "prev_rank": 24
     },
     {
+      "brand": "levis",
+      "label": "Levi's",
+      "url": "https://www.levis.com.tw/SalePage/Index/12136989",
+      "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12136989/0/639310658673670000?v=1",
+      "gender": "men",
+      "in_stock": true,
+      "listed_source": "官網 ListingStartDateTime（91APP 商品 API）",
+      "stock_note": "12/1 官網頁面 S–XXL 都可選。",
+      "id": "le-505warm",
+      "name": "Performance Warm 505™ 標準直筒中腰牛仔褲（黑）",
+      "category": "pants",
+      "slot": "pants-denim",
+      "colors": [
+        "黑"
+      ],
+      "price": {
+        "sale": 4590,
+        "original": 4590,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "棉 69%、保暖中空纖維 23%、聚酯 6%、彈性纖維 2%",
+        "weight": null,
+        "thickness": "保暖",
+        "origin": "中國",
+        "care": null
+      },
+      "features": {
+        "fit_name": "505 標準直筒、中腰"
+      },
+      "size_fallback": {
+        "size": "34腰34褲長",
+        "reason": "你腰圍約 87cm（34\"），Levi's 34 腰只有 34 褲長（內長約 86cm），換算總長約 112cm，比目標 99–103 長約 10cm，要改褲長。官網沒有成衣尺寸表，前襠、大腿、褲口都無法對照。"
+      },
+      "size_note": "官網只有尺碼，沒有成衣尺寸；33／34 腰都只有 34 褲長",
+      "temps": [
+        10,
+        22
+      ],
+      "listed_at": "2026-09-07",
+      "budget_reason": "超出 53%；本期唯一內含保暖中空纖維的直筒牛仔褲，505 是 Levi's 最寬的經典直筒，寒流天比一般牛仔褲暖。12/1–12/28 新品 2 件 8 折可壓到 NT$3,672。",
+      "experts": {
+        "material": {
+          "score": 3.5,
+          "comment": "棉為主加 23% 中空保暖纖維，比一般丹寧暖；2% 彈性好活動。"
+        },
+        "fit": {
+          "score": 3,
+          "comment": "505 標準直筒中腰，是 Levi's 最接近「微寬直筒」的版型；沒有尺寸表，34 褲長要改短約 10cm。"
+        },
+        "build": {
+          "score": 4,
+          "comment": "505 是 Levi's 長銷版型，車工穩定。"
+        },
+        "care": {
+          "score": 3.5,
+          "comment": "黑色丹寧會退色，反面冷水洗。"
+        },
+        "function": {
+          "score": 4,
+          "comment": "10–22°C 保暖，高雄 12–2 月剛好。"
+        }
+      },
+      "summary": "版型最接近你要的直筒，保暖機能也實用；但要先改褲長，價格也超預算，等新品 2 件 8 折再買。",
+      "pairing": "配 Levi's 黑色長 T 或 JERSCY 長袖超級重磅 TEE；褲腳改到鞋面剛好一摺。",
+      "size": {
+        "a": {
+          "size": null,
+          "reason": "沒有尺寸表"
+        },
+        "b": {
+          "n": 0,
+          "votes": {},
+          "reactions": {
+            "big": 0,
+            "normal": 0,
+            "small": 0
+          }
+        },
+        "final": "34腰34褲長",
+        "final_reason": "官網沒有可讀的尺寸表，也沒有同身形評論；你腰圍約 87cm（34\"），Levi's 34 腰只有 34 褲長（內長約 86cm），換算總長約 112cm，比目標 99–103 長約 10cm，要改褲長。官網沒有成衣尺寸表，前襠、大腿、褲口都無法對照。到貨試穿為準。"
+      },
+      "review_stats": {
+        "source": "官網評價 0 則",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "fetched": 0,
+        "body_matched": 0,
+        "counts": {
+          "defects": 0,
+          "shrink": 0,
+          "pilling": 0,
+          "collar": 0,
+          "tight": 0,
+          "sheer": 0
+        },
+        "body_counts": {
+          "defects": 0,
+          "shrink": 0,
+          "pilling": 0,
+          "collar": 0,
+          "tight": 0,
+          "sheer": 0
+        },
+        "defect_pct": null,
+        "body_defect_pct": null,
+        "tight_pct": null,
+        "sheer_pct": null,
+        "size_votes": {},
+        "fit_reactions": {
+          "big": 0,
+          "normal": 0,
+          "small": 0
+        },
+        "thickness_label": null
+      },
+      "alerts": [
+        {
+          "key": "budget",
+          "level": 2,
+          "level_name": "警告",
+          "label": "超出預算",
+          "detail": "NT$4,590 比上限 NT$3,000 多 53%"
+        },
+        {
+          "key": "no_chart",
+          "level": 1,
+          "level_name": "注意",
+          "label": "沒有尺寸表",
+          "detail": "官網尺寸表不是文字或沒提供時，建議尺寸只能參考實穿者與版型說明"
+        },
+        {
+          "key": "small_sample",
+          "level": 1,
+          "level_name": "注意",
+          "label": "評論數或同身形樣本太少",
+          "detail": "評論 0 則、同身形 0 則（門檻 10／3）"
+        },
+        {
+          "key": "new_arrival",
+          "level": 1,
+          "level_name": "注意",
+          "label": "不是近 2 個月上架",
+          "detail": "2026-09-07 上架，已 84 天（> 62 天）；依據：官網 ListingStartDateTime（91APP 商品 API）"
+        }
+      ],
+      "penalty": 0.6,
+      "overall": 3.48,
+      "avg5": 3.6,
+      "rank_score": 2.88,
+      "budget": {
+        "limit": 3000,
+        "price_twd": 4590.0,
+        "basis": "台灣售價",
+        "over_pct": 53.0,
+        "status": "超出 53%"
+      },
+      "premium_pct": null,
+      "arrival": {
+        "is_new": false,
+        "listed_at": "2026-09-07",
+        "days": 84,
+        "source": "官網 ListingStartDateTime（91APP 商品 API）"
+      },
+      "season_months": [
+        12,
+        1,
+        2
+      ],
+      "rank": 34,
+      "prev_rank": null
+    },
+    {
       "colors": [
         "淺藍",
         "藍色",
@@ -6430,7 +6604,7 @@
         1,
         2
       ],
-      "rank": 34,
+      "rank": 35,
       "prev_rank": null
     },
     {
@@ -6617,8 +6791,174 @@
         "source": "商品 id 建立時間"
       },
       "season_months": [],
-      "rank": 35,
+      "rank": 36,
       "prev_rank": 21
+    },
+    {
+      "brand": "levis",
+      "label": "Levi's",
+      "url": "https://www.levis.com.tw/SalePage/Index/12137007",
+      "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12137007/0/639316635507670000?v=1",
+      "gender": "men",
+      "in_stock": true,
+      "listed_source": "官網 ListingStartDateTime（91APP 商品 API）",
+      "stock_note": "12/1 官網頁面 S–XXL 都可選。",
+      "id": "le-lstee",
+      "name": "經典長袖 Tee（黑）",
+      "category": "tee",
+      "slot": "tee-long",
+      "colors": [
+        "黑"
+      ],
+      "price": {
+        "sale": 1990,
+        "original": 1990,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "棉 100%",
+        "weight": null,
+        "thickness": null,
+        "origin": "中國",
+        "care": null
+      },
+      "features": {
+        "fit_name": "標準版、小 Logo"
+      },
+      "size_fallback": {
+        "size": "M",
+        "reason": "Levi's 官網沒有成衣尺寸表，只有身形對照（上衣 M 胸 38–40\"、腰 32–34\"；L 胸 41–43\"、腰 35–37\"）。你胸圍約 96cm（38\"），落在 M；韓版 L（100）約等於 Levi's 美規 M。不因腰圍改大一號，到門市試 M／L。"
+      },
+      "size_note": "官網沒有成衣尺寸表；商品照看起來是標準直筒、下擺不收口",
+      "temps": [
+        16,
+        24
+      ],
+      "listed_at": "2026-09-07",
+      "experts": {
+        "material": {
+          "score": 3,
+          "comment": "100% 棉，磅數沒標，從照片看是中厚。"
+        },
+        "fit": {
+          "score": 3,
+          "comment": "照片是直筒不收口，但沒有成衣尺寸，肩寬、衣長都無法對照。"
+        },
+        "build": {
+          "score": 3.5,
+          "comment": "官網新品評價 0 則，車工只能看商品照與 Levi's 一貫水準，到貨檢查車線。"
+        },
+        "care": {
+          "score": 3,
+          "comment": "純棉第一次洗會縮，冷水反面洗、平放晾。"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "16–24°C 單穿，12–2 月高雄白天剛好。"
+        }
+      },
+      "summary": "款式最安全的一件：黑色、直筒、小 Logo，價格在預算內；缺點是沒有尺寸表，要到門市試 M／L。",
+      "pairing": "單穿配 GOOPi P1-S 黑褲；寒流天外搭 ESPIONAGE Type 1 牛仔夾克敞開。",
+      "size": {
+        "a": {
+          "size": null,
+          "reason": "沒有尺寸表"
+        },
+        "b": {
+          "n": 0,
+          "votes": {},
+          "reactions": {
+            "big": 0,
+            "normal": 0,
+            "small": 0
+          }
+        },
+        "final": "M",
+        "final_reason": "官網沒有可讀的尺寸表，也沒有同身形評論；Levi's 官網沒有成衣尺寸表，只有身形對照（上衣 M 胸 38–40\"、腰 32–34\"；L 胸 41–43\"、腰 35–37\"）。你胸圍約 96cm（38\"），落在 M；韓版 L（100）約等於 Levi's 美規 M。不因腰圍改大一號，到門市試 M／L。到貨試穿為準。"
+      },
+      "review_stats": {
+        "source": "官網評價 0 則",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "fetched": 0,
+        "body_matched": 0,
+        "counts": {
+          "defects": 0,
+          "shrink": 0,
+          "pilling": 0,
+          "collar": 0,
+          "tight": 0,
+          "sheer": 0
+        },
+        "body_counts": {
+          "defects": 0,
+          "shrink": 0,
+          "pilling": 0,
+          "collar": 0,
+          "tight": 0,
+          "sheer": 0
+        },
+        "defect_pct": null,
+        "body_defect_pct": null,
+        "tight_pct": null,
+        "sheer_pct": null,
+        "size_votes": {},
+        "fit_reactions": {
+          "big": 0,
+          "normal": 0,
+          "small": 0
+        },
+        "thickness_label": null
+      },
+      "alerts": [
+        {
+          "key": "no_chart",
+          "level": 1,
+          "level_name": "注意",
+          "label": "沒有尺寸表",
+          "detail": "官網尺寸表不是文字或沒提供時，建議尺寸只能參考實穿者與版型說明"
+        },
+        {
+          "key": "small_sample",
+          "level": 1,
+          "level_name": "注意",
+          "label": "評論數或同身形樣本太少",
+          "detail": "評論 0 則、同身形 0 則（門檻 10／3）"
+        },
+        {
+          "key": "new_arrival",
+          "level": 1,
+          "level_name": "注意",
+          "label": "不是近 2 個月上架",
+          "detail": "2026-09-07 上架，已 84 天（> 62 天）；依據：官網 ListingStartDateTime（91APP 商品 API）"
+        }
+      ],
+      "penalty": 0.3,
+      "overall": 3.12,
+      "avg5": 3.2,
+      "rank_score": 2.82,
+      "budget": {
+        "limit": 3000,
+        "price_twd": 1990.0,
+        "basis": "台灣售價",
+        "over_pct": null,
+        "status": "預算內"
+      },
+      "premium_pct": null,
+      "arrival": {
+        "is_new": false,
+        "listed_at": "2026-09-07",
+        "days": 84,
+        "source": "官網 ListingStartDateTime（91APP 商品 API）"
+      },
+      "season_months": [
+        12,
+        1,
+        2
+      ],
+      "rank": 37,
+      "prev_rank": null
     },
     {
       "id": "wd-sherpa",
@@ -6815,7 +7155,7 @@
         1,
         2
       ],
-      "rank": 36,
+      "rank": 38,
       "prev_rank": null
     },
     {
@@ -7010,7 +7350,7 @@
         1,
         2
       ],
-      "rank": 37,
+      "rank": 39,
       "prev_rank": 26
     },
     {
@@ -7203,7 +7543,7 @@
         1,
         2
       ],
-      "rank": 38,
+      "rank": 40,
       "prev_rank": 27
     },
     {
@@ -7373,7 +7713,7 @@
         1,
         2
       ],
-      "rank": 39,
+      "rank": 41,
       "prev_rank": 28
     },
     {
@@ -7557,7 +7897,7 @@
         1,
         2
       ],
-      "rank": 40,
+      "rank": 42,
       "prev_rank": null
     },
     {
@@ -7737,7 +8077,7 @@
       "season_months": [
         12
       ],
-      "rank": 41,
+      "rank": 43,
       "prev_rank": 25
     },
     {
@@ -7927,7 +8267,7 @@
         1,
         2
       ],
-      "rank": 42,
+      "rank": 44,
       "prev_rank": null
     },
     {
@@ -8105,7 +8445,7 @@
         1,
         2
       ],
-      "rank": 43,
+      "rank": 45,
       "prev_rank": null
     },
     {
@@ -8289,7 +8629,7 @@
         1,
         2
       ],
-      "rank": 44,
+      "rank": 46,
       "prev_rank": 29
     },
     {
@@ -8450,7 +8790,7 @@
         1,
         2
       ],
-      "rank": 45,
+      "rank": 47,
       "prev_rank": null
     },
     {
@@ -8645,7 +8985,7 @@
         1,
         2
       ],
-      "rank": 46,
+      "rank": 48,
       "prev_rank": null
     },
     {
@@ -8831,7 +9171,7 @@
         1,
         2
       ],
-      "rank": 47,
+      "rank": 49,
       "prev_rank": null
     },
     {
@@ -9018,7 +9358,7 @@
         1,
         2
       ],
-      "rank": 48,
+      "rank": 50,
       "prev_rank": null
     },
     {
@@ -9203,7 +9543,7 @@
         1,
         2
       ],
-      "rank": 49,
+      "rank": 51,
       "prev_rank": null
     },
     {
@@ -9393,7 +9733,7 @@
         1,
         2
       ],
-      "rank": 50,
+      "rank": 52,
       "prev_rank": 31
     },
     {
@@ -9578,7 +9918,7 @@
         1,
         2
       ],
-      "rank": 51,
+      "rank": 53,
       "prev_rank": 32
     },
     {
@@ -9761,7 +10101,7 @@
         1,
         2
       ],
-      "rank": 52,
+      "rank": 54,
       "prev_rank": 33
     },
     {
@@ -9955,7 +10295,7 @@
         1,
         2
       ],
-      "rank": 53,
+      "rank": 55,
       "prev_rank": null
     },
     {
@@ -10154,7 +10494,7 @@
         1,
         2
       ],
-      "rank": 54,
+      "rank": 56,
       "prev_rank": 30
     },
     {
@@ -10335,7 +10675,7 @@
         1,
         2
       ],
-      "rank": 55,
+      "rank": 57,
       "prev_rank": 35
     },
     {
@@ -10536,7 +10876,7 @@
         1,
         2
       ],
-      "rank": 56,
+      "rank": 58,
       "prev_rank": null
     },
     {
@@ -10733,7 +11073,7 @@
         1,
         2
       ],
-      "rank": 57,
+      "rank": 59,
       "prev_rank": 37
     },
     {
@@ -10937,8 +11277,175 @@
         1,
         2
       ],
-      "rank": 58,
+      "rank": 60,
       "prev_rank": 38
+    },
+    {
+      "brand": "levis",
+      "label": "Levi's",
+      "url": "https://www.levis.com.tw/SalePage/Index/12276927",
+      "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12276927/0/639316635507670000?v=1",
+      "gender": "men",
+      "in_stock": true,
+      "listed_source": "官網 ListingStartDateTime（91APP 商品 API）",
+      "stock_note": "12/1 官網頁面 S–XXL 都可選。",
+      "id": "le-harrington",
+      "name": "立領哈靈頓外套（卡其）",
+      "category": "outer",
+      "slot": "outer-light",
+      "colors": [
+        "卡其"
+      ],
+      "price": {
+        "sale": 4390,
+        "original": 4390,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "棉 38.5%、聚酯 46%、天絲 11%、萊卡 4.5%",
+        "weight": null,
+        "thickness": null,
+        "origin": "中國",
+        "care": null
+      },
+      "features": {
+        "fit_name": "短版、立領、鬆緊下擺",
+        "ribbed_hem": true
+      },
+      "size_fallback": {
+        "size": "M",
+        "reason": "Levi's 外套身形對照 S 胸 38–41\"、M 41–44\"；你胸圍約 38\" 在 S 下限，但外套要內搭大學 T 或針織，取 M。官網沒有成衣尺寸表，到門市試穿為準。"
+      },
+      "size_note": "官網沒有成衣尺寸表；背面照下擺是鬆緊收口、衣長只到腰。拉鍊是否雙向官網沒寫",
+      "temps": [
+        17,
+        25
+      ],
+      "listed_at": "2026-11-02",
+      "experts": {
+        "material": {
+          "score": 3.5,
+          "comment": "棉混天絲、萊卡，有垂感也有彈性。"
+        },
+        "fit": {
+          "score": 2,
+          "comment": "短版加鬆緊下擺，正好收在肚子最寬處；肩線是正肩，這點不錯。"
+        },
+        "build": {
+          "score": 3,
+          "comment": "官網新品評價 0 則，車工只能看商品照與 Levi's 一貫水準，到貨檢查車線。"
+        },
+        "care": {
+          "score": 3.5,
+          "comment": "混紡不易縮皺。"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "17–25°C 的薄外套，高雄 12 月白天與 2 月回暖都用得到。"
+        }
+      },
+      "summary": "經典哈靈頓，卡其色好搭；但收口短版對有肚子不友善，要買就一律敞開穿。",
+      "pairing": "敞開，內搭比外套長 8cm 以上的黑色長 T，下身直筒深色褲。",
+      "size": {
+        "a": {
+          "size": null,
+          "reason": "沒有尺寸表"
+        },
+        "b": {
+          "n": 0,
+          "votes": {},
+          "reactions": {
+            "big": 0,
+            "normal": 0,
+            "small": 0
+          }
+        },
+        "final": "M",
+        "final_reason": "官網沒有可讀的尺寸表，也沒有同身形評論；Levi's 外套身形對照 S 胸 38–41\"、M 41–44\"；你胸圍約 38\" 在 S 下限，但外套要內搭大學 T 或針織，取 M。官網沒有成衣尺寸表，到門市試穿為準。到貨試穿為準。"
+      },
+      "review_stats": {
+        "source": "官網評價 0 則",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "fetched": 0,
+        "body_matched": 0,
+        "counts": {
+          "defects": 0,
+          "shrink": 0,
+          "pilling": 0,
+          "collar": 0,
+          "tight": 0,
+          "sheer": 0
+        },
+        "body_counts": {
+          "defects": 0,
+          "shrink": 0,
+          "pilling": 0,
+          "collar": 0,
+          "tight": 0,
+          "sheer": 0
+        },
+        "defect_pct": null,
+        "body_defect_pct": null,
+        "tight_pct": null,
+        "sheer_pct": null,
+        "size_votes": {},
+        "fit_reactions": {
+          "big": 0,
+          "normal": 0,
+          "small": 0
+        },
+        "thickness_label": null
+      },
+      "alerts": [
+        {
+          "key": "ribbed_hem",
+          "level": 2,
+          "level_name": "警告",
+          "label": "羅紋下擺",
+          "detail": "商品頁標示或照片可見"
+        },
+        {
+          "key": "no_chart",
+          "level": 1,
+          "level_name": "注意",
+          "label": "沒有尺寸表",
+          "detail": "官網尺寸表不是文字或沒提供時，建議尺寸只能參考實穿者與版型說明"
+        },
+        {
+          "key": "small_sample",
+          "level": 1,
+          "level_name": "注意",
+          "label": "評論數或同身形樣本太少",
+          "detail": "評論 0 則、同身形 0 則（門檻 10／3）"
+        }
+      ],
+      "penalty": 0.5,
+      "overall": 2.98,
+      "avg5": 3.1,
+      "rank_score": 2.48,
+      "budget": {
+        "limit": 5000,
+        "price_twd": 4390.0,
+        "basis": "台灣售價",
+        "over_pct": null,
+        "status": "預算內"
+      },
+      "premium_pct": null,
+      "arrival": {
+        "is_new": true,
+        "listed_at": "2026-11-02",
+        "days": 28,
+        "source": "官網 ListingStartDateTime（91APP 商品 API）"
+      },
+      "season_months": [
+        12,
+        1,
+        2
+      ],
+      "rank": 61,
+      "prev_rank": null
     },
     {
       "id": "cb-denim",
@@ -11120,7 +11627,7 @@
         1,
         2
       ],
-      "rank": 59,
+      "rank": 62,
       "prev_rank": 34
     },
     {
@@ -11294,7 +11801,7 @@
         1,
         2
       ],
-      "rank": 60,
+      "rank": 63,
       "prev_rank": 40
     },
     {
@@ -11483,7 +11990,7 @@
         1,
         2
       ],
-      "rank": 61,
+      "rank": 64,
       "prev_rank": null
     },
     {
@@ -11688,7 +12195,7 @@
       "season_months": [
         12
       ],
-      "rank": 62,
+      "rank": 65,
       "prev_rank": null
     },
     {
@@ -11857,7 +12364,7 @@
         1,
         2
       ],
-      "rank": 63,
+      "rank": 66,
       "prev_rank": null
     },
     {
@@ -12047,8 +12554,175 @@
         1,
         2
       ],
-      "rank": 64,
+      "rank": 67,
       "prev_rank": 41
+    },
+    {
+      "brand": "levis",
+      "label": "Levi's",
+      "url": "https://www.levis.com.tw/SalePage/Index/12276925",
+      "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12276925/0/639310658820230000?v=1",
+      "gender": "men",
+      "in_stock": true,
+      "listed_source": "官網 ListingStartDateTime（91APP 商品 API）",
+      "stock_note": "12/1 官網頁面 S–XXL 都可選。",
+      "id": "le-halfzip",
+      "name": "四分之一拉鍊上衣（酒紅、植絨 Logo）",
+      "category": "knit",
+      "slot": "knit",
+      "colors": [
+        "酒紅"
+      ],
+      "price": {
+        "sale": 2690,
+        "original": 2690,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "棉 100%（大學 T 布）",
+        "weight": null,
+        "thickness": null,
+        "origin": null,
+        "care": null
+      },
+      "features": {
+        "fit_name": "半拉鍊立領、寬鬆",
+        "ribbed_hem": true
+      },
+      "size_fallback": {
+        "size": "M",
+        "reason": "Levi's 官網沒有成衣尺寸表，只有身形對照（上衣 M 胸 38–40\"、腰 32–34\"；L 胸 41–43\"、腰 35–37\"）。你胸圍約 96cm（38\"），落在 M；韓版 L（100）約等於 Levi's 美規 M。不因腰圍改大一號，到門市試 M／L。"
+      },
+      "size_note": "官網沒有成衣尺寸表；照片下擺是羅紋收口。同款綠色撞色條紋（10/27 上架）胸前橫條會把上身拉寬，不列入",
+      "temps": [
+        15,
+        22
+      ],
+      "listed_at": "2026-11-02",
+      "experts": {
+        "material": {
+          "score": 3,
+          "comment": "100% 棉大學 T 布，保暖但磅數沒標。"
+        },
+        "fit": {
+          "score": 2.5,
+          "comment": "落肩寬鬆、半拉鍊立領修飾脖子；但下擺是羅紋收口，會停在肚子上。"
+        },
+        "build": {
+          "score": 3,
+          "comment": "官網新品評價 0 則，車工只能看商品照與 Levi's 一貫水準，到貨檢查車線。"
+        },
+        "care": {
+          "score": 3,
+          "comment": "大學 T 布易起毛球，反面洗、不烘。"
+        },
+        "function": {
+          "score": 3.5,
+          "comment": "15–22°C 單穿，拉鍊可調；12–2 月最常用到。"
+        }
+      },
+      "summary": "酒紅色很襯黃偏黑膚色，立領也好看；但羅紋下擺加上胸前大 Logo，35 歲感會打折。",
+      "pairing": "下擺拉出不塞，配直筒深色牛仔褲；內搭白 T 從領口露一點。",
+      "size": {
+        "a": {
+          "size": null,
+          "reason": "沒有尺寸表"
+        },
+        "b": {
+          "n": 0,
+          "votes": {},
+          "reactions": {
+            "big": 0,
+            "normal": 0,
+            "small": 0
+          }
+        },
+        "final": "M",
+        "final_reason": "官網沒有可讀的尺寸表，也沒有同身形評論；Levi's 官網沒有成衣尺寸表，只有身形對照（上衣 M 胸 38–40\"、腰 32–34\"；L 胸 41–43\"、腰 35–37\"）。你胸圍約 96cm（38\"），落在 M；韓版 L（100）約等於 Levi's 美規 M。不因腰圍改大一號，到門市試 M／L。到貨試穿為準。"
+      },
+      "review_stats": {
+        "source": "官網評價 0 則",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "fetched": 0,
+        "body_matched": 0,
+        "counts": {
+          "defects": 0,
+          "shrink": 0,
+          "pilling": 0,
+          "collar": 0,
+          "tight": 0,
+          "sheer": 0
+        },
+        "body_counts": {
+          "defects": 0,
+          "shrink": 0,
+          "pilling": 0,
+          "collar": 0,
+          "tight": 0,
+          "sheer": 0
+        },
+        "defect_pct": null,
+        "body_defect_pct": null,
+        "tight_pct": null,
+        "sheer_pct": null,
+        "size_votes": {},
+        "fit_reactions": {
+          "big": 0,
+          "normal": 0,
+          "small": 0
+        },
+        "thickness_label": null
+      },
+      "alerts": [
+        {
+          "key": "ribbed_hem",
+          "level": 2,
+          "level_name": "警告",
+          "label": "羅紋下擺",
+          "detail": "商品頁標示或照片可見"
+        },
+        {
+          "key": "no_chart",
+          "level": 1,
+          "level_name": "注意",
+          "label": "沒有尺寸表",
+          "detail": "官網尺寸表不是文字或沒提供時，建議尺寸只能參考實穿者與版型說明"
+        },
+        {
+          "key": "small_sample",
+          "level": 1,
+          "level_name": "注意",
+          "label": "評論數或同身形樣本太少",
+          "detail": "評論 0 則、同身形 0 則（門檻 10／3）"
+        }
+      ],
+      "penalty": 0.5,
+      "overall": 2.9,
+      "avg5": 3.0,
+      "rank_score": 2.4,
+      "budget": {
+        "limit": 3000,
+        "price_twd": 2690.0,
+        "basis": "台灣售價",
+        "over_pct": null,
+        "status": "預算內"
+      },
+      "premium_pct": null,
+      "arrival": {
+        "is_new": true,
+        "listed_at": "2026-11-02",
+        "days": 28,
+        "source": "官網 ListingStartDateTime（91APP 商品 API）"
+      },
+      "season_months": [
+        12,
+        1,
+        2
+      ],
+      "rank": 68,
+      "prev_rank": null
     },
     {
       "id": "pm-PLN3573",
@@ -12242,7 +12916,7 @@
       "season_months": [
         12
       ],
-      "rank": 65,
+      "rank": 69,
       "prev_rank": 39
     },
     {
@@ -12432,7 +13106,7 @@
         1,
         2
       ],
-      "rank": 66,
+      "rank": 70,
       "prev_rank": 42
     },
     {
@@ -12610,7 +13284,7 @@
         "source": "商品 id 建立時間"
       },
       "season_months": [],
-      "rank": 67,
+      "rank": 71,
       "prev_rank": 36
     },
     {
@@ -12796,7 +13470,7 @@
         1,
         2
       ],
-      "rank": 68,
+      "rank": 72,
       "prev_rank": 44
     },
     {
@@ -12972,7 +13646,7 @@
         1,
         2
       ],
-      "rank": 69,
+      "rank": 73,
       "prev_rank": 45
     },
     {
@@ -13155,8 +13829,174 @@
         1,
         2
       ],
-      "rank": 70,
+      "rank": 74,
       "prev_rank": 46
+    },
+    {
+      "brand": "levis",
+      "label": "Levi's",
+      "url": "https://www.levis.com.tw/SalePage/Index/12276928",
+      "image": "https://img.91app.com/webapi/imagesV3/Original/SalePage/12276928/0/639316635507670000?v=1",
+      "gender": "men",
+      "in_stock": true,
+      "listed_source": "官網 ListingStartDateTime（91APP 商品 API）",
+      "stock_note": "12/1 官網頁面 S–XXL 都可選。",
+      "id": "le-bomber",
+      "name": "鋪棉飛行夾克（軍綠）",
+      "category": "outer",
+      "slot": "outer-warm",
+      "colors": [
+        "軍綠"
+      ],
+      "price": {
+        "sale": 4390,
+        "original": 4390,
+        "currency": "TWD"
+      },
+      "fabric": {
+        "composition": "聚酯 100%（鋪棉）",
+        "weight": null,
+        "thickness": "鋪棉",
+        "origin": "中國",
+        "care": null
+      },
+      "features": {
+        "fit_name": "飛行夾克、羅紋下擺",
+        "ribbed_hem": true
+      },
+      "size_fallback": {
+        "size": "M",
+        "reason": "Levi's 外套身形對照 S 胸 38–41\"、M 41–44\"；你胸圍約 38\" 在 S 下限，但外套要內搭大學 T 或針織，取 M。官網沒有成衣尺寸表，到門市試穿為準。"
+      },
+      "size_note": "官網沒有成衣尺寸表；照片是羅紋袖口與下擺、短版。拉鍊是否雙向官網沒寫",
+      "temps": [
+        10,
+        18
+      ],
+      "listed_at": "2026-11-02",
+      "experts": {
+        "material": {
+          "score": 2.5,
+          "comment": "100% 聚酯鋪棉，保暖但沒有天然纖維。"
+        },
+        "fit": {
+          "score": 2,
+          "comment": "飛行夾克的羅紋下擺加短版，會把肚子框出來；落肩倒是寬鬆。"
+        },
+        "build": {
+          "score": 3,
+          "comment": "官網新品評價 0 則，車工只能看商品照與 Levi's 一貫水準，到貨檢查車線。"
+        },
+        "care": {
+          "score": 4,
+          "comment": "聚酯好洗、不縮。"
+        },
+        "function": {
+          "score": 3,
+          "comment": "10–18°C 寒流天才用得到，高雄一季大約 10–20 天。"
+        }
+      },
+      "summary": "軍綠飛行夾克是潮流款，但羅紋短版正好踩到你的禁區，寒流天數也少，不建議。",
+      "pairing": "真的要穿就敞開，配長版深色 T 與直筒褲。",
+      "size": {
+        "a": {
+          "size": null,
+          "reason": "沒有尺寸表"
+        },
+        "b": {
+          "n": 0,
+          "votes": {},
+          "reactions": {
+            "big": 0,
+            "normal": 0,
+            "small": 0
+          }
+        },
+        "final": "M",
+        "final_reason": "官網沒有可讀的尺寸表，也沒有同身形評論；Levi's 外套身形對照 S 胸 38–41\"、M 41–44\"；你胸圍約 38\" 在 S 下限，但外套要內搭大學 T 或針織，取 M。官網沒有成衣尺寸表，到門市試穿為準。到貨試穿為準。"
+      },
+      "review_stats": {
+        "source": "官網評價 0 則",
+        "lang": "zh",
+        "has_ratings": false,
+        "total_on_site": 0,
+        "fetched": 0,
+        "body_matched": 0,
+        "counts": {
+          "defects": 0,
+          "shrink": 0,
+          "pilling": 0,
+          "collar": 0,
+          "tight": 0,
+          "sheer": 0
+        },
+        "body_counts": {
+          "defects": 0,
+          "shrink": 0,
+          "pilling": 0,
+          "collar": 0,
+          "tight": 0,
+          "sheer": 0
+        },
+        "defect_pct": null,
+        "body_defect_pct": null,
+        "tight_pct": null,
+        "sheer_pct": null,
+        "size_votes": {},
+        "fit_reactions": {
+          "big": 0,
+          "normal": 0,
+          "small": 0
+        },
+        "thickness_label": null
+      },
+      "alerts": [
+        {
+          "key": "ribbed_hem",
+          "level": 2,
+          "level_name": "警告",
+          "label": "羅紋下擺",
+          "detail": "商品頁標示或照片可見"
+        },
+        {
+          "key": "no_chart",
+          "level": 1,
+          "level_name": "注意",
+          "label": "沒有尺寸表",
+          "detail": "官網尺寸表不是文字或沒提供時，建議尺寸只能參考實穿者與版型說明"
+        },
+        {
+          "key": "small_sample",
+          "level": 1,
+          "level_name": "注意",
+          "label": "評論數或同身形樣本太少",
+          "detail": "評論 0 則、同身形 0 則（門檻 10／3）"
+        }
+      ],
+      "penalty": 0.5,
+      "overall": 2.77,
+      "avg5": 2.9,
+      "rank_score": 2.27,
+      "budget": {
+        "limit": 5000,
+        "price_twd": 4390.0,
+        "basis": "台灣售價",
+        "over_pct": null,
+        "status": "預算內"
+      },
+      "premium_pct": null,
+      "arrival": {
+        "is_new": true,
+        "listed_at": "2026-11-02",
+        "days": 28,
+        "source": "官網 ListingStartDateTime（91APP 商品 API）"
+      },
+      "season_months": [
+        1,
+        2
+      ],
+      "rank": 75,
+      "prev_rank": null
     },
     {
       "id": "js-merino",
@@ -13348,7 +14188,7 @@
         1,
         2
       ],
-      "rank": 71,
+      "rank": 76,
       "prev_rank": 47
     },
     {
@@ -13547,7 +14387,7 @@
         1,
         2
       ],
-      "rank": 72,
+      "rank": 77,
       "prev_rank": 43
     },
     {
@@ -13724,7 +14564,7 @@
         1,
         2
       ],
-      "rank": 73,
+      "rank": 78,
       "prev_rank": null
     },
     {
@@ -13920,7 +14760,7 @@
         1,
         2
       ],
-      "rank": 74,
+      "rank": 79,
       "prev_rank": 48
     },
     {
@@ -14094,7 +14934,7 @@
         1,
         2
       ],
-      "rank": 75,
+      "rank": 80,
       "prev_rank": null
     },
     {
@@ -14280,7 +15120,7 @@
         1,
         2
       ],
-      "rank": 76,
+      "rank": 81,
       "prev_rank": 49
     },
     {
@@ -14464,7 +15304,7 @@
         1,
         2
       ],
-      "rank": 77,
+      "rank": 82,
       "prev_rank": 50
     },
     {
@@ -14654,7 +15494,7 @@
         1,
         2
       ],
-      "rank": 78,
+      "rank": 83,
       "prev_rank": 51
     },
     {
@@ -14853,7 +15693,7 @@
         1,
         2
       ],
-      "rank": 79,
+      "rank": 84,
       "prev_rank": 52
     },
     {
@@ -15018,7 +15858,7 @@
         1,
         2
       ],
-      "rank": 80,
+      "rank": 85,
       "prev_rank": null
     },
     {
@@ -15190,7 +16030,7 @@
         1,
         2
       ],
-      "rank": 81,
+      "rank": 86,
       "prev_rank": null
     },
     {
@@ -15367,7 +16207,7 @@
         1,
         2
       ],
-      "rank": 82,
+      "rank": 87,
       "prev_rank": 54
     },
     {
@@ -15562,7 +16402,7 @@
         1,
         2
       ],
-      "rank": 83,
+      "rank": 88,
       "prev_rank": 55
     },
     {
@@ -15781,7 +16621,7 @@
       "season_months": [
         12
       ],
-      "rank": 84,
+      "rank": 89,
       "prev_rank": 56
     }
   ],
@@ -16466,6 +17306,78 @@
           "id": "gp-plaidutility",
           "name": "Plaid Utility Jacket",
           "rank_score": 1.68
+        }
+      ]
+    },
+    {
+      "id": "levis",
+      "name": "Levi's",
+      "origin": "美國（台灣官方旗艦店，經典丹寧）",
+      "status": "verified",
+      "store": "https://www.levis.com.tw/v2/official/SalePageCategory/194497?sortMode=Newest",
+      "notes": "商品 API：/webapi/SalePageV2/GetSalePageV2Info/18793/{id}（ListingStartDateTime＝上架日、ShortDescription＝成分產地、CategoryLevelName 分男女）。官網沒有成衣尺寸表，只能用 Levi's 官方身形對照。部分舊款會重新上架、上架日變新，要看商品編號批次。",
+      "size_system": "上衣 XS–XXL（美規）；褲子 腰圍×褲長（吋），33／34 腰只有 34 褲長",
+      "metrics": {
+        "material": {
+          "score": 3.5,
+          "basis": "成分標示清楚；丹寧有保暖中空纖維、Performance Cool 涼感等機能線。"
+        },
+        "fit": {
+          "score": 2.5,
+          "basis": "官網沒有成衣尺寸表，只有美規身形對照；褲子 33／34 腰只有 34 褲長，要改褲長。"
+        },
+        "build": {
+          "score": 3.5,
+          "basis": "505、501 等長銷版型車工穩定；新品評價 0 則。"
+        },
+        "care": {
+          "score": 3.5,
+          "basis": "丹寧耐穿；純棉上衣會縮。"
+        },
+        "function": {
+          "score": 3.5,
+          "basis": "保暖丹寧、涼感丹寧適合高雄。"
+        }
+      },
+      "overall": {
+        "material_first": 3.4
+      },
+      "overall_change": null,
+      "strengths": "經典丹寧（501、505、555）與工作服夾克；Performance Warm／Cool 機能丹寧。",
+      "features": "台灣官網是 91APP；12/1–12/28 新品 2 件 8 折、3 件 75 折，指定商品滿 8,800 折 800。全台門市多，可試穿與改褲長。",
+      "fits_robin": "505 標準直筒最接近你要的版型（要改褲長）；新品上衣多是羅紋下擺的大學 T、飛行夾克，不建議。2018 年曾在官網買過兩條 511 修身窄管，都退貨。",
+      "price_band": "T 恤 NT$1,290–1,990；牛仔褲 NT$4,390–5,690；外套 NT$4,390 起",
+      "signature_items": [
+        "505™ 標準直筒",
+        "Type III 牛仔外套",
+        "501® Original"
+      ],
+      "changes_vs_last": "12/1 新加入。",
+      "picks": [
+        {
+          "id": "le-505warm",
+          "name": "Performance Warm 505™ 標準直筒中腰牛仔褲（黑）",
+          "rank_score": 2.88
+        },
+        {
+          "id": "le-lstee",
+          "name": "經典長袖 Tee（黑）",
+          "rank_score": 2.82
+        },
+        {
+          "id": "le-harrington",
+          "name": "立領哈靈頓外套（卡其）",
+          "rank_score": 2.48
+        },
+        {
+          "id": "le-halfzip",
+          "name": "四分之一拉鍊上衣（酒紅、植絨 Logo）",
+          "rank_score": 2.4
+        },
+        {
+          "id": "le-bomber",
+          "name": "鋪棉飛行夾克（軍綠）",
+          "rank_score": 2.27
         }
       ]
     },
@@ -17239,6 +18151,15 @@
         "calendar": true
       },
       {
+        "name": "Levi's 週年慶＋雙 12",
+        "brand": "Levi's",
+        "start": "2026-12-01",
+        "end": "2026-12-28",
+        "detail": "新品 2 件 8 折、3 件 75 折（至 12/28）；指定商品滿 8,800 折 800、滿 15,000 折 1,800（至 12/28）；雙 12 限搶 2 件折 300、3 件折 600（至 12/15）；滿 6,000 送絨毛吊飾。",
+        "source": "https://www.levis.com.tw/V2/Promotion/List",
+        "calendar": false
+      },
+      {
         "name": "Yahoo 購物 雙 12 年末購物節",
         "brand": "Yahoo 購物中心（Lativ 等品牌館）",
         "start": "2026-12-01",
@@ -17661,6 +18582,11 @@
       "area": "價格與庫存",
       "finding": "WISDOM 長袖半門襟 L 售完（只剩 M）、Mr. Henley 極厚 T 商品頁下架；JERSCY 美麗諾、打褶褲折扣結束；TAICHI 原價調高。",
       "change": "兩件設 in_stock=false（自動列剔除）；18 件更新價格。"
+    },
+    {
+      "area": "品牌",
+      "finding": "Robin 12/1 指示加入 Levi's 評估。台灣官網 levis.com.tw 是 91APP，商品頁沒有成衣尺寸表、新品評價 0 則。",
+      "change": "brands.json 加入 levis（verified）。上架日用 91APP 商品 API 的 ListingStartDateTime；尺寸只能用 Levi's 官方身形對照寫 size_fallback。Polo 與 Logo T（12/1 重新上架、夏季款）不列入；BEAMS／Sacai 聯名價格超預算 2 倍以上不列入；綠色撞色半拉鍊與 Baggy Drop Barrel 繭型褲版型不合不列入。"
     }
   ],
   "orders_check": {

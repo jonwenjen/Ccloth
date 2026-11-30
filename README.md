@@ -1,6 +1,6 @@
 # Ccloth
 
-Robin 的台灣男裝選物系統。每月 15 日自動分析 20 個品牌的購物網站（plain-me、GOOPiMADE、WISDOM、Filter017、MIXFIT、1973、Resurrection、Lativ，2026-10-25 加入的 YANGI、Professor.Ę、JERSCY、PROJEXT、Mr. Henley、TAICHI、VOUX、CUBOX，以及 2026-11-03 加入的 CLAN、TRANZEND、MOOS、C.L.A.P），依身形（175cm／75kg，肩 44、胸 48、腰 43.5，有點肚子）、黃偏黑膚色、「43 歲穿出 35 歲感」的目標與膠囊衣櫥缺口挑選單品，結果發布成手機優先的網站。
+Robin 的台灣男裝選物系統。每月 15 日自動分析 21 個品牌的購物網站（plain-me、GOOPiMADE、WISDOM、Filter017、MIXFIT、1973、Resurrection、Lativ，2026-10-25 加入的 YANGI、Professor.Ę、JERSCY、PROJEXT、Mr. Henley、TAICHI、VOUX、CUBOX，2026-11-03 加入的 CLAN、TRANZEND、MOOS、C.L.A.P，以及 2026-12-01 加入的 Levi's），依身形（175cm／75kg，肩 44、胸 48、腰 43.5，有點肚子）、黃偏黑膚色、「43 歲穿出 35 歲感」的目標與膠囊衣櫥缺口挑選單品，結果發布成手機優先的網站。
 
 網站：<https://jonwenjen.github.io/Ccloth/>
 
@@ -22,7 +22,7 @@ Robin 的台灣男裝選物系統。每月 15 日自動分析 20 個品牌的購
 
 ```
 config/rules.json        所有選品規則（改規則只改這裡）
-config/brands.json       20 個品牌的賣場網址與狀態（verified = 選品；needs_url = 還沒找到賣場；closing = 品牌退場）
+config/brands.json       21 個品牌的賣場網址與狀態（verified = 選品；needs_url = 還沒找到賣場；closing = 品牌退場）
 data/candidates/M.json   每月候選單品原始資料（評論只留統計欄位）
 data/report.json         網站讀的最新月報；data/history/ 保留每一期
 data/orders.json         購買紀錄（不含訂單編號、收件資料）

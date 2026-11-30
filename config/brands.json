@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-03",
+  "updated": "2026-12-01",
   "notes": "status: verified = 已確認官方賣場，每月分析；needs_url = 還沒找到可以下單的官方賣場；closing = 品牌已宣布退場或售後停止。後兩者每月跳過並在網站「品牌」標示。",
   "brands": [
     {
@@ -401,6 +401,30 @@
       "order_mail_hints": [
         "claptw",
         "c.l.a.p"
+      ]
+    },
+    {
+      "id": "levis",
+      "name": "Levi's",
+      "origin": "美國（台灣官方旗艦店，經典丹寧）",
+      "status": "verified",
+      "added": "2026-12-01",
+      "store": "https://www.levis.com.tw/v2/official/SalePageCategory/194497?sortMode=Newest",
+      "platform": "91APP",
+      "categories": {
+        "new": "https://www.levis.com.tw/v2/official/SalePageCategory/194497?sortMode=Newest",
+        "tops": "https://www.levis.com.tw/v2/official/SalePageCategory/211087?sortMode=Newest",
+        "outer": "https://www.levis.com.tw/v2/official/SalePageCategory/211094",
+        "shirts": "https://www.levis.com.tw/v2/official/SalePageCategory/218112?sortMode=Newest"
+      },
+      "product_url_pattern": "https://www.levis.com.tw/SalePage/Index/{id}",
+      "size_system": "上衣 XS–XXL（美規）；褲子 腰圍×褲長（吋），33／34 腰只有 34 褲長",
+      "reviews": "91APP 評價模組；新品多為 0 則。",
+      "notes": "商品 API：/webapi/SalePageV2/GetSalePageV2Info/18793/{id}（ListingStartDateTime＝上架日、ShortDescription＝成分產地、CategoryLevelName 分男女）。官網沒有成衣尺寸表，只能用 Levi's 官方身形對照。部分舊款會重新上架、上架日變新，要看商品編號批次。",
+      "order_mail_hints": [
+        "levis",
+        "Levis官方旗艦店",
+        "servicetw@91app.com"
       ]
     }
   ],

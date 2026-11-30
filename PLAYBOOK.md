@@ -91,7 +91,7 @@ Gmail 搜尋（從 `data/orders.json` 的 `updated` 日期之後）：
 
 ### 6.1 範圍
 
-- 只看 `config/brands.json` 裡 `status: verified` 的品牌（目前 16 個：plain-me、GOOPiMADE、WISDOM、Filter017、Lativ、YANGI、Professor.Ę、JERSCY、PROJEXT、Mr. Henley、TAICHI、CUBOX、CLAN、TRANZEND、MOOS、C.L.A.P）。`needs_url` 的品牌在 run-log 提醒 Robin 補網址；`closing`（VOUX）不選品。
+- 只看 `config/brands.json` 裡 `status: verified` 的品牌（目前 17 個：plain-me、GOOPiMADE、WISDOM、Filter017、Lativ、YANGI、Professor.Ę、JERSCY、PROJEXT、Mr. Henley、TAICHI、CUBOX、CLAN、TRANZEND、MOOS、C.L.A.P、Levi's）。`needs_url` 的品牌在 run-log 提醒 Robin 補網址；`closing`（VOUX）不選品。
 - 每個品牌先掃近 2 個月新品，挑男裝上衣、褲子、外套中適合未來 3 個月的 2–4 件；品牌近 2 個月沒有新衣服就在 brand_scores 的 `changes_vs_last` 寫明。
 - 上月入選單品若還在賣，價格與庫存要重新確認（候選檔可沿用，但 listed_at 不變，會自動變成舊款）。
 - 先算衣櫥缺口（12 格：已購＋清單），缺的格子優先找；每格都至少找 1–2 件候選。
@@ -107,6 +107,7 @@ Gmail 搜尋（從 `data/orders.json` 的 `updated` 日期之後）：
   - PROJEXT：描述區最後一張 1080×1620 的圖（Size Reference）。
   - C.L.A.P：描述區圖片是懶載入，讀 `img[data-src]`；尺寸表（白底「尺寸表」）、試穿報告、模特資訊各一張，衣長常寫「前／後」兩個數字，取後片並在 size_note 註明。
 - **尺寸寫在描述文字的品牌**：MOOS 用「肩寬／胸圍／袖長／衣長」，胸圍 50–65 是平量、100 以上是一圈（÷2）；TRANZEND 尺寸表在商品頁 HTML 的 `<table>`（高爾夫 Polo 有前／後身長，取後身長）；CLAN 腰圍寫鬆緊範圍（取中段，size_note 寫原始範圍）。
+- **Levi's（91APP）**：新品列表 `levis.com.tw/v2/official/SalePageCategory/194497?sortMode=Newest` 捲到底收集商品編號，再逐件讀 `/webapi/SalePageV2/GetSalePageV2Info/18793/{編號}`（`ListingStartDateTime` 上架日、`CategoryLevelName` 分男女、`ShortDescription` 成分產地、`ImageList` 商品圖）。內建瀏覽器在背景時 `setTimeout` 會被節流，請用 `Promise.all` 每批 8 件一次讀完。官網沒有成衣尺寸表，用 Levi's 官方身形對照寫 `size_fallback`；33／34 腰只有 34 褲長（總長約 112cm），要寫改褲長。舊款重新上架時上架日會變新，對照商品編號批次判斷。
 - **CLAN**：新品主要在蝦皮，蝦皮店要登入才能看，不登入；只看官網 clan.com.tw（官網商品頁要私訊下單）。
   - 長圖或要裁一段時，用 `https://images.weserv.nl/?url=<圖片網址去掉 https://>&cx=0&cy=<上>&cw=1080&ch=<高>` 只看那一段（內建瀏覽器在背景時，捲動後截圖可能不會更新，開新網址才會重繪）。
   - 讀不到時寫 `size_fallback`：`{"size": "L", "reason": "官方實穿者 177／71 穿 L…"}`，沒有依據就不寫（網站會顯示「到貨試穿為準」）。
