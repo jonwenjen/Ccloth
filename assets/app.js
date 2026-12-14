@@ -285,7 +285,8 @@
         ${it.budget.basis && it.budget.basis !== '台灣售價' ? `<dt>換算</dt><dd>${esc(it.budget.basis)}</dd>` : ''}
         <dt>預算</dt><dd>上限 NT$${num(it.budget.limit)}，${esc(it.budget.status)}</dd>
         ${it.premium_pct != null ? `<dt>代購溢價</dt><dd>${fmt(it.premium_pct)}%</dd>` : ''}
-        ${it.budget_reason ? `<dt>加價理由</dt><dd>${esc(it.budget_reason)}</dd>` : ''}</dl></div>
+        ${it.budget_reason ? `<dt>加價理由</dt><dd>${esc(it.budget_reason)}</dd>` : ''}
+        ${it.stock_note ? `<dt>價格確認</dt><dd>${esc(it.stock_note)}</dd>` : ''}</dl></div>
       <div class="block"><h4>材質與保養</h4>
         <dl class="kv"><dt>成分</dt><dd>${esc(f.composition || '未標示')}</dd><dt>產地</dt><dd>${esc(f.origin || '未標示')}</dd>
         <dt>洗滌</dt><dd>${esc(f.care || '未標示')}</dd><dt>適穿溫度</dt><dd>${it.temps ? `${it.temps[0]}–${it.temps[1]}°C` : '—'}</dd>

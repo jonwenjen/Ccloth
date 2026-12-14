@@ -86,7 +86,7 @@ Gmail 搜尋（從 `data/orders.json` 的 `updated` 日期之後）：
   3. Lativ：首則評論日（評論 API）；還沒有評論就寫 `new_flag: true` 並說明。
   4. plain-me：在「新品服飾」分類（`/men/products/new/new-clothes`）就寫 `new_flag: true`，`listed_source: "官網新品分類"`。
   5. Mr. Henley：商品圖網址裡的上傳日期。
-- **高雄未來 3 個月氣候**在 `rules.json → climate`（中央氣象署高雄站平年值＋近 5 年同月實測）。每年 1 月更新一次 `recent`（把去年 11–2 月的實測加進去、刪掉最舊的一年）：中央氣象署「每月氣象」頁的資料檔是 `/V8/C/C/Statistics/MonthlyData/MOD/{年}_{月}.html`，可在 cwa.gov.tw 頁面用 fetch 讀。
+- **高雄未來 3 個月氣候**在 `rules.json → climate`（中央氣象署高雄站平年值＋近 5 年同月實測）。每年 1 月更新一次 `recent`（把去年 11–4 月的實測加進去、刪掉最舊的一年；12 月執行時未來 3 個月會看到 3 月、1 月執行會看到 4 月，缺的月份 score.py 只用平年值）：中央氣象署「每月氣象」頁的資料檔是 `/V8/C/C/Statistics/MonthlyData/MOD/{年}_{月}.html`，可在 cwa.gov.tw 頁面用 fetch 讀。
 - `score.py` 會算出未來 3 個月每月常見氣溫與溫度帶，單品 `temps` 與那個月重疊 ≥ 2°C 才算穿得到；3 個月都用不到標警告、只對到 1 個月標注意。所以 `temps` 要認真填（短袖重磅 T 約 24–34、長 T 16–26、針織 12–22、輕外套 16–24）。
 
 ### 6.1 範圍
@@ -100,6 +100,7 @@ Gmail 搜尋（從 `data/orders.json` 的 `updated` 日期之後）：
 ### 6.2 抓資料
 
 - **一般品牌**：WebFetch 類別頁拿商品列表，再 WebFetch 商品頁拿尺寸表、成分、產地、洗標、版型描述、模特兒資訊、評論。同一個網站一次只抓一頁（GOOPi 會限流）。
+- **排程無人值守時的抓取限制（2026-12-15 起）**：WebFetch 讀 repo 裡寫的品牌網址要先經使用者即時核准，排程時沒人能按，會回 `PROVENANCE_REQUIRED` 且不能重試。能讀的是「出現在 WebSearch 搜尋結果裡的網址」：先用 WebSearch（`allowed_domains` 限定品牌網域、搜「品牌名 新品」）找到新品分類頁再讀。從那一頁連出去的商品頁有時仍會被擋；被擋的品牌沿用上期資料，每件寫 `stock_note`（網站「價格確認」會顯示），並在推播第一行說明。要徹底解決，需要 Robin 在排程設定裡允許這些網域，或讓電腦開著改用內建瀏覽器。
 - **尺寸表是圖片的品牌**：用內建瀏覽器打開圖片網址，用 `zoom` 放大表格判讀。
   - TAICHI：商品描述最後幾張（尺寸表、模特兒資訊、試穿報告、商品資訊）。
   - Mr. Henley：商品圖最後一張；極厚 T 官方說與舒適版亨利衫同尺寸。
